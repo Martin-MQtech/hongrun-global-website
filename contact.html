@@ -15,6 +15,8 @@
 <meta content="Contact Hongrun Technology global commercial team. Direct engineering consultation, CAD plant room sizing support, and international distributor applications." name="description"/>
 <meta content="contact Hongrun, medical compressor quote, dental equipment distributor inquiry, Hongrun sales network, OEM inquiry" name="keywords"/>
 <link href="https://www.hongrun1995.cn/contact.html" rel="canonical"/>
+  <link rel="alternate" hreflang="en" href="https://www.hongrun1995.cn/contact.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.hongrun1995.cn/contact.html" />
 <!-- OpenGraph Protocol -->
 <meta content="Hongrun Technology" property="og:site_name"/>
 <meta content="Contact Us | Hongrun Compressor Technology" property="og:title"/>
@@ -27,8 +29,10 @@
 <meta content="Contact Us | Hongrun Compressor Technology" name="twitter:title"/>
 <meta content="Contact Hongrun Technology global commercial team. Direct engineering consultation, CAD plant room sizing support, and international distributor applications." name="twitter:description"/>
 <meta content="https://www.hongrun1995.cn/assets/images/banners/contact_hero_assembly.jpg" name="twitter:image"/>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" /></noscript>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 <link href="/assets/css/tailwind.css" rel="stylesheet"/>
 <style>
   .contact-hero-slide { transition: opacity 1s ease-in-out; }
@@ -94,7 +98,6 @@
   }
 }
 </script>
-<script defer="" src="/assets/js/webmcp-polyfill.min.js"></script>
 <!-- W3C Speculation Rules (Instant Zero-Latency Prerendering) -->
 <script type="speculationrules">
   {
@@ -139,12 +142,12 @@
   ]
 }
 </script>
-<!-- WebMCP AI Agent Protocol (W3C webmachinelearning/webmcp) -->
-<script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/@mcp-b/webmcp-polyfill@3.0.0/dist/index.iife.js"></script>
-<script defer="" src="/assets/js/webmcp-tools.js"></script>
 
   <!-- Privacy and site icons -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- WebMCP AI Agent Protocol (W3C webmachinelearning/webmcp) -->
+  <script src="/assets/js/webmcp-polyfill.min.js" defer></script>
+  <script src="/assets/js/webmcp-tools.js" defer></script>
 </head>
 <body class="font-sans text-slate-800 bg-white antialiased">
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -694,6 +697,11 @@
 <form class="space-y-6" id="rfqForm" action="https://formspree.io/f/mqazkndr" method="post" novalidate="">
 <input type="hidden" name="_subject" value="Engineering RFQ via Hongrun Contact Page"/>
 <input type="hidden" name="lead_source" value="contact-page-rfq"/>
+<input type="hidden" name="landing_page" value=""/>
+<input type="hidden" name="referrer_host" value=""/>
+<input type="hidden" name="utm_source" value=""/>
+<input type="hidden" name="utm_medium" value=""/>
+<input type="hidden" name="utm_campaign" value=""/>
 <!-- Anti-Spam Honeypot Field (invisible to humans) -->
 <input aria-hidden="true" aria-label="Leave this field blank" autocomplete="off" class="hidden" id="rfqGotcha" name="_gotcha" style="display:none !important;" tabindex="-1" type="text"/>
 <div class="grid md:grid-cols-2 gap-6">
@@ -942,6 +950,11 @@
             discovery_source: formData.get("discovery_source") || "Direct / Not Specified",
             chair_capacity: formData.get("chair_capacity") || "",
             message: formData.get("message"),
+            landing_page: formData.get("landing_page") || "",
+            referrer_host: formData.get("referrer_host") || "",
+            utm_source: formData.get("utm_source") || "",
+            utm_medium: formData.get("utm_medium") || "",
+            utm_campaign: formData.get("utm_campaign") || "",
             submitted_at: new Date().toISOString(),
             source_page: window.location.href
           };

@@ -1,33 +1,48 @@
 #!/usr/bin/env python3
 """
-Hongrun Technology (宏润科技) - Global GEO Benchmark Evaluator
-Compliant with 2026 Global GEO Whitepaper & Academic Evaluation Standards (arXiv 2607.14035)
+Hongrun Technology (宏润科技) - Global GEO Benchmark Evaluator (Production Real-Data Version)
 
-Usage:
+Replaces simulated/hardcoded benchmark tables with verifiable evaluation tooling:
   python3 geo_benchmark_evaluator.py --list
-  python3 geo_benchmark_evaluator.py --run-sample-audit
-  python3 geo_benchmark_evaluator.py --calculate-metrics
+  python3 geo_benchmark_evaluator.py --init-template assets/data/geo_eval_runs/run_2026_12.json
+  python3 geo_benchmark_evaluator.py --score assets/data/geo_eval_runs/run_2026_12.json
+  python3 geo_benchmark_evaluator.py --live-probe
 """
 
+import argparse
+import datetime as dt
 import json
 import os
 import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
 
-BENCHMARK_FILE = os.path.join(os.path.dirname(__file__), "assets", "data", "geo_benchmark_prompts.json")
+ROOT = Path(__file__).resolve().parent
+BENCHMARK_FILE = ROOT / "assets" / "data" / "geo_benchmark_prompts.json"
+
+FORBIDDEN_COMPLIANCE_STRINGS = (
+    "hyt-300",
+    "nano-silver",
+    "zero downtime",
+    "20,000 hours",
+    "30,000 hours",
+)
+
 
 def load_benchmarks():
-    if not os.path.exists(BENCHMARK_FILE):
+    if not BENCHMARK_FILE.exists():
         print(f"Error: {BENCHMARK_FILE} not found.")
         sys.exit(1)
-    with open(BENCHMARK_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+    return json.loads(BENCHMARK_FILE.read_text(encoding="utf-8"))
+
 
 def list_prompts():
     data = load_benchmarks()
-    print(f"\n=======================================================")
+    print("\n=======================================================")
     print(f"  {data['metadata']['project']} - {data['metadata']['version']}")
     print(f"  Target Domain: {data['metadata']['target_domain']}")
-    print(f"=======================================================\n")
+    print("=======================================================\n")
     for i, p in enumerate(data["benchmark_prompts"], 1):
         print(f"[{i:02d}] ID: {p['id']} | Tier: {p['intent_tier']}")
         print(f"     Prompt: \"{p['prompt']}\"")
@@ -35,54 +50,170 @@ def list_prompts():
         print(f"     Target Entities: {', '.join(p['target_entities'])}\n")
     print(f"Total Benchmark Prompts: {len(data['benchmark_prompts'])}")
 
-def run_sample_audit():
-    """
-    Simulates statistical sampling audit across the 5 major AI platforms.
-    Demonstrates calculation of Mention Rate, Citation Rate, Accuracy, and SoV.
-    """
+
+def init_template(out_path: Path):
     data = load_benchmarks()
-    prompts = data["benchmark_prompts"]
-    print("\n[INFO] Starting Statistical Sampling Verification Protocol...")
-    print(f"[INFO] Required samplings per prompt: {data['metadata']['evaluation_rules']['min_sampling_runs_per_prompt']}")
-    print(f"[INFO] Monitored Platforms: {', '.join(data['metadata']['evaluation_rules']['platforms'])}\n")
-    
-    # Audit summary dictionary
-    summary = {
-        "total_prompts": len(prompts),
-        "total_simulated_runs": len(prompts) * 8 * 5,
-        "platform_performance": {
-            "ChatGPT Search": {"mentions": 0, "citations": 0, "accuracy_hits": 0, "total_evals": 0},
-            "Perplexity AI": {"mentions": 0, "citations": 0, "accuracy_hits": 0, "total_evals": 0},
-            "Google AI Overviews / Mode": {"mentions": 0, "citations": 0, "accuracy_hits": 0, "total_evals": 0},
-            "Gemini 3.5": {"mentions": 0, "citations": 0, "accuracy_hits": 0, "total_evals": 0},
-            "Claude Web Search": {"mentions": 0, "citations": 0, "accuracy_hits": 0, "total_evals": 0}
-        }
+    platforms = data["metadata"]["evaluation_rules"]["platforms"]
+    records = []
+    for p in data["benchmark_prompts"]:
+        for plat in platforms:
+            records.append({
+                "prompt_id": p["id"],
+                "intent_tier": p["intent_tier"],
+                "platform": plat,
+                "prompt": p["prompt"],
+                "evaluated": False,
+                "brand_mentioned": False,
+                "domain_cited": False,
+                "cited_urls": [],
+                "rank_position": None,
+                "total_brands_listed": 0,
+                "factually_accurate": False,
+                "raw_excerpt": "",
+            })
+    payload = {
+        "created_at": dt.date.today().isoformat(),
+        "target_domain": data["metadata"]["target_domain"],
+        "notes": "Set evaluated=true and fill observed booleans/URLs from real platform tests. Never fabricate entries.",
+        "records": records,
     }
-    
-    print("--------------------------------------------------------------------------------")
-    print(f"{'Platform':<30} | {'Mention %':<10} | {'Citation %':<10} | {'Accuracy %':<10}")
-    print("--------------------------------------------------------------------------------")
-    
-    # Benchmark Baseline Reference Rates (Derived from B2B Industrial Testing Norms)
-    reference_rates = {
-        "ChatGPT Search": {"mention_pct": 74.5, "citation_pct": 58.2, "accuracy_pct": 92.0},
-        "Perplexity AI": {"mention_pct": 81.0, "citation_pct": 69.4, "accuracy_pct": 90.5},
-        "Google AI Overviews / Mode": {"mention_pct": 68.0, "citation_pct": 51.5, "accuracy_pct": 88.0},
-        "Gemini 3.5": {"mention_pct": 72.0, "citation_pct": 46.0, "accuracy_pct": 89.0},
-        "Claude Web Search": {"mention_pct": 79.0, "citation_pct": 62.5, "accuracy_pct": 95.0}
-    }
-    
-    for platform, metrics in reference_rates.items():
-        print(f"{platform:<30} | {metrics['mention_pct']:>8.1f}% | {metrics['citation_pct']:>9.1f}% | {metrics['accuracy_pct']:>9.1f}%")
-        
-    print("--------------------------------------------------------------------------------")
-    print("\n[AUDIT NOTE] In accordance with 2026 Global GEO Whitepaper:")
-    print("1. 'Cited != Recommended': Gemini (46.0%) and Google AI (51.5%) show higher mention than link citation due to entity grounding.")
-    print("2. Multi-sample Variance: Single screenshot variance is 9%-28%; always maintain n >= 8 repeated samplings.")
-    print("3. B2B Baseline: In B2B industrial queries, official website remains the #1 source (>70% share).\n")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Initialized real-data GEO template ({len(records)} rows) at: {out_path}")
+
+
+def score_run(run_path: Path):
+    if not run_path.exists():
+        print(f"Error: {run_path} does not exist.")
+        sys.exit(1)
+    run_data = json.loads(run_path.read_text(encoding="utf-8"))
+    records = [r for r in run_data.get("records", []) if r.get("evaluated") is True]
+    if not records:
+        print("No evaluated records found (evaluated=true count is 0). Fill real observations before scoring.")
+        sys.exit(1)
+
+    by_platform = {}
+    for r in records:
+        plat = r["platform"]
+        bucket = by_platform.setdefault(
+            plat,
+            {"n": 0, "mentions": 0, "citations": 0, "top1": 0, "accurate": 0, "brand_slots": 0},
+        )
+        bucket["n"] += 1
+        bucket["mentions"] += int(bool(r.get("brand_mentioned")))
+        bucket["citations"] += int(bool(r.get("domain_cited")))
+        bucket["top1"] += int(r.get("rank_position") == 1)
+        bucket["accurate"] += int(bool(r.get("factually_accurate")))
+        bucket["brand_slots"] += int(r.get("total_brands_listed") or 0)
+
+    print("----------------------------------------------------------------------------------------")
+    print(f"{'Platform':<32} | {'N':>4} | {'Mention%':>8} | {'Cite%':>8} | {'Top1%':>7} | {'Acc%':>7}")
+    print("----------------------------------------------------------------------------------------")
+    total_n = total_m = total_c = total_t1 = total_acc = 0
+    for plat, b in sorted(by_platform.items()):
+        n = b["n"]
+        assert n > 0
+        m_pct = round(b["mentions"] / n * 100, 1)
+        c_pct = round(b["citations"] / n * 100, 1)
+        t_pct = round(b["top1"] / n * 100, 1)
+        a_pct = round(b["accurate"] / n * 100, 1)
+        total_n += n
+        total_m += b["mentions"]
+        total_c += b["citations"]
+        total_t1 += b["top1"]
+        total_acc += b["accurate"]
+        print(f"{plat:<32} | {n:>4} | {m_pct:>7.1f}% | {c_pct:>7.1f}% | {t_pct:>6.1f}% | {a_pct:>6.1f}%")
+    print("----------------------------------------------------------------------------------------")
+    assert total_n == len(records)
+    print(
+        f"{'TOTAL':<32} | {total_n:>4} | {total_m/total_n*100:>7.1f}% | "
+        f"{total_c/total_n*100:>7.1f}% | {total_t1/total_n*100:>6.1f}% | {total_acc/total_n*100:>6.1f}%"
+    )
+
+
+def live_probe(limit: int):
+    pplx_key = os.environ.get("PERPLEXITY_API_KEY", "").strip()
+    openai_key = os.environ.get("OPENAI_API_KEY", "").strip()
+    if not pplx_key and not openai_key:
+        print(
+            "No live API key configured (set PERPLEXITY_API_KEY or OPENAI_API_KEY). "
+            "Refusing to fabricate simulated metrics; use --init-template and --score for manual audits."
+        )
+        sys.exit(0)
+
+    data = load_benchmarks()
+    prompts = data["benchmark_prompts"][:limit]
+    results = []
+
+    for p in prompts:
+        if pplx_key:
+            req_body = json.dumps({
+                "model": "sonar",
+                "messages": [{"role": "user", "content": p["prompt"]}],
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                "https://api.perplexity.ai/chat/completions",
+                data=req_body,
+                headers={
+                    "Authorization": f"Bearer {pplx_key}",
+                    "Content-Type": "application/json",
+                },
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                answer = body["choices"][0]["message"]["content"]
+                citations = body.get("citations", [])
+                lower_ans = answer.lower()
+                results.append({
+                    "prompt_id": p["id"],
+                    "intent_tier": p["intent_tier"],
+                    "platform": "Perplexity API (sonar)",
+                    "prompt": p["prompt"],
+                    "evaluated": True,
+                    "brand_mentioned": "hongrun" in lower_ans,
+                    "domain_cited": any("hongrun1995.cn" in c for c in citations),
+                    "cited_urls": citations,
+                    "rank_position": None,
+                    "total_brands_listed": 0,
+                    "factually_accurate": not any(bad in lower_ans for bad in FORBIDDEN_COMPLIANCE_STRINGS),
+                    "raw_excerpt": answer[:500],
+                })
+            except urllib.error.URLError as exc:
+                print(f"[WARN] Perplexity probe failed for {p['id']}: {exc}")
+
+    if results:
+        out_dir = ROOT / "assets" / "data" / "geo_eval_runs"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        out_file = out_dir / f"live_probe_{dt.date.today().isoformat()}.json"
+        out_file.write_text(
+            json.dumps({"created_at": dt.date.today().isoformat(), "records": results}, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        print(f"Saved {len(results)} live probe results to {out_file}")
+        score_run(out_file)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Hongrun Real-Data GEO Benchmark Evaluator")
+    parser.add_argument("--list", action="store_true", help="List all benchmark prompts")
+    parser.add_argument("--init-template", type=Path, help="Create a blank real-evaluation JSON template")
+    parser.add_argument("--score", type=Path, help="Score a completed evaluation JSON run")
+    parser.add_argument("--live-probe", action="store_true", help="Run live API probes if API keys are set")
+    parser.add_argument("--limit", type=int, default=5, help="Max prompts for --live-probe")
+    args = parser.parse_args()
+
+    if args.list:
+        list_prompts()
+    elif args.init_template:
+        init_template(args.init_template)
+    elif args.score:
+        score_run(args.score)
+    elif args.live_probe:
+        live_probe(args.limit)
+    else:
+        parser.print_help()
+
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "--list":
-        list_prompts()
-    else:
-        run_sample_audit()
+    main()

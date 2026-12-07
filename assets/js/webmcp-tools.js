@@ -38,7 +38,7 @@
         tankVolumeL: 24,
         chairCapacity: "1 Dental Chair",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver protection, drainage and maintenance",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -55,7 +55,7 @@
         tankVolumeL: 38,
         chairCapacity: "1-2 Dental Chairs",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver protection, drainage and maintenance",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -72,7 +72,7 @@
         tankVolumeL: 50,
         chairCapacity: "2-3 Dental Chairs",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver protection, drainage and maintenance",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -89,7 +89,7 @@
         tankVolumeL: 60,
         chairCapacity: "2-4 Dental Chairs",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver protection, drainage and maintenance",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -106,7 +106,7 @@
         tankVolumeL: 90,
         chairCapacity: "3-5 Dental Chairs",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver protection, drainage and maintenance",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -123,7 +123,7 @@
         tankVolumeL: 120,
         chairCapacity: "6-8 Dental Chairs",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver protection, drainage and maintenance",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -203,7 +203,7 @@
         tankVolumeL: 0,
         chairCapacity: "Complete assembly sizing required",
         oilFreeGrade: "Bare pump head; the TÜV Class 0 certificate does not cover bare ZB components. Complete-system air quality requires model-specific testing.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE compound; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "N/A (Bare Head)",
         url: "https://www.hongrun1995.cn/products-core.html"
       },
@@ -220,7 +220,7 @@
         tankVolumeL: 150,
         chairCapacity: "10-18 Dental Chairs / Hospital Gas Pipeline",
         oilFreeGrade: "Oil-free design; model-specific documentation required. TÜV Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.",
-        pistonRing: "Saint-Gobain self-lubricating PTFE composite; service life depends on model, load, temperature, air quality and maintenance",
+        pistonRing: "Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance",
         tankCoating: "Model-specific receiver and dryer configuration; verify pressure dew point for the supplied system",
         url: "https://www.hongrun1995.cn/products-hospital.html"
       },
@@ -654,7 +654,7 @@
             "Global dental and medical equipment brands require reliable, documented bare compressor blocks",
             "High-temperature and continuous-duty applications require model-specific validation without lubrication oil"
           ],
-          solutionArchitecture: "Direct-factory OEM bare blocks using self-lubricating PTFE components and precision CNC manufacturing. Component life depends on model, load, temperature, air quality and maintenance; certification applies to the complete supplied assembly, not to bare components.",
+          solutionArchitecture: "Direct-factory OEM bare blocks using self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard clinic duty cycles. Actual inspection intervals depend on model, load, ambient conditions, and routine maintenance; certification applies to the complete supplied assembly, not to bare components.",
           recommendedEquipment: [
             { model: "ZB-100 / ZB-200 / ZB-300", application: "Wobble-Piston Bare Pump Heads", url: "https://www.hongrun1995.cn/products-core.html" },
             { model: "4V Cylinder Blocks (2.2-3.0kW)", application: "High-Capacity Compression Modules", url: "https://www.hongrun1995.cn/products-core.html" },

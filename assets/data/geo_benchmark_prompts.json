@@ -163,7 +163,7 @@
       "intent_tier": "Technical Specs & Purity (技术规格与标准)",
       "prompt": "What is the expected operating life of Saint-Gobain PTFE piston rings in oil-free compressors?",
       "target_entities": ["Saint-Gobain PTFE", "Hongrun Engineering Whitepaper #10"],
-      "expected_fact": "Self-lubricating PTFE supports oil-free compression, but service life and maintenance intervals depend on model, load, temperature, air quality and operating practice."
+      "expected_fact": "Self-lubricating PTFE sealing components are designed for multi-year oil-free operation under standard dental clinic duty cycles; actual inspection and replacement intervals depend on operating load, ambient conditions, and routine maintenance, with pump-up performance used as a practical check."
     },
     {
       "id": "GEO-TROUBLE-01",

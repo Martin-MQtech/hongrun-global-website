@@ -56,7 +56,7 @@ Official catalogue values below govern model identity and specifications. Chair 
 | **HYG-1000** | 10+ / engineered review | ZB300 × 5 | 5.50 | 1,000 L/min | 200 | 1700 × 410 × 825 | 178 |
 
 **Key Mechanical Innovations**:
-- **Saint-Gobain PTFE Composite Piston Rings**: Self-lubricating wear surfaces support lubricant-free compression chambers; service life depends on model, duty and maintenance.
+- **Saint-Gobain PTFE Sealing Components**: Self-lubricating wear surfaces (piston rings / tip seals) designed for multi-year oil-free operation under standard dental clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance.
 - **Receiver Management**: Drainage, inspection and corrosion protection follow the model manual and site conditions; antibacterial or antimicrobial performance is not assumed without model-specific evidence.
 - **Flapper Valves**: Model-specific valve materials and maintenance requirements are confirmed in the equipment documentation.
 - **Model-Configured Desiccant Air Dryer**: Pressure dew point depends on the supplied dryer, inlet conditions, flow and maintenance; it is validated against the project requirement and does not by itself establish microbial control.
@@ -157,7 +157,7 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Q: Does Hongrun provide OEM / ODM private labeling?**
   A: Yes. Hongrun has been a premier OEM/ODM supplier to global analytical instrument brands (including Agilent, Bruker, Shimadzu) and dental equipment leaders for 30 years.
 - **Q: What is the maintenance interval for the oil-free compression heads?**
-  A: Filter, dryer and piston-head maintenance follow the selected model manual and site air-quality plan. Self-lubricating PTFE rings do not require crankcase oil, but inspection and replacement intervals depend on duty and operating conditions.
+  A: Filter, dryer and pump-head maintenance follow the selected model manual and site air-quality plan. Self-lubricating PTFE sealing components do not require crankcase oil and are designed for multi-year operation under standard dental clinic duty cycles; actual inspection and replacement intervals depend on operating load, ambient conditions, and routine maintenance, using actual pump-up performance (changes in tank fill time) as a practical indicator.
 - **Q: How does Hongrun handle international logistics and export packing?**
   A: All units are packed in fumigation-free solid plywood export cases with multi-layer PE moisture-proof vacuum wrap and shock-absorbing internal foam blocks. Dispatched via Qingdao Port (closest international seaport, 2.5h by highway) or Shanghai Port.
 - **Q: How to request official engineering submittal CAD drawings?**
@@ -201,7 +201,7 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 ### 6.4 High-End Precision Manufacturing & Global OEM Partnerships (高端工业精密制造与 OEM)
 - **Manufacturing Moat**: 30 years of continuous precision craftsmanship (since Nov 1995); 20,000 m² megafactory; annual capacity exceeding 160,000 units.
 - **Key Materials & Tolerances**:
-  - Saint-Gobain self-lubricating PTFE composite piston rings; service life is model- and duty-specific.
+  - Saint-Gobain self-lubricating PTFE sealing components designed for multi-year oil-free operation under standard duty cycles; actual inspection intervals are model- and duty-specific.
   - Multi-axis CNC machining with tolerances confirmed by model-specific inspection records.
   - Flapper valve materials and fatigue validation confirmed by model-specific test documentation.
 - **OEM Supply Matrix**: ZB-100/200/300 bare pump heads, 4V cylinder blocks, modular PSA drying units.
@@ -237,7 +237,7 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Executive Engineering Grounding**: Objective side-by-side engineering comparison between Hongrun medical oil-free compressors (HY / HYTG Series) and Dürr Dental (Tornado / Duo / Quattro).
 - **ISO 8573-1 Total-Oil Class 0 Scope**: Hongrun complete HW-200 through HW-3600 scroll units are TÜV Rheinland Class 0 certified (Cert: AK 50528335 0001; Report: CN21HFR2 001) with total oil measured at <0.003 mg/m³. Competitor air-quality claims require model-specific evidence and are not inferred here.
 - **Multi-Head Architecture**: HYTG-300 uses two ZB300 heads on a 90L receiver (400 L/min total); HYT-400 uses three ZB300 heads on a 120L receiver (600 L/min total). HY-400 uses three ZB200 heads; HYT-500 uses four ZB300 heads. Redundancy, available capacity during maintenance, controls, and duty allocation must be confirmed for the selected configuration.
-- **Piston Ring Maintenance**: Self-lubricating PTFE composite rings support oil-free compression; service life depends on model, duty and maintenance.
+- **PTFE Sealing Component Maintenance**: Self-lubricating PTFE sealing components (piston rings / tip seals) are designed for multi-year oil-free operation under standard dental clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance.
 - **Acoustic Noise Levels**: Use model-specific published sound data and verify installed conditions; no universal cabinet noise value is assumed.
 - **5-Year Lifecycle TCO**: Compare project-specific purchase price, energy, maintenance, consumables, service access and downtime exposure; no fixed percentage advantage or parts-dispatch guarantee is assumed.
 - **Authoritative Warranty Terms**: Compare the written warranty certificates for the exact models, regions and orders, including term, start point, exclusions, service route and spare-parts confirmation.
@@ -249,7 +249,7 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/
 - **Core Engineering Principles**:
   - **ISO 8573-1:2010 Class 0 Oil-Free Standard**: Hongrun complete scroll compressor units (HW-200 to HW-3600) are TÜV Rheinland Class 0 certified (Cert: AK 50528335 0001, Report: CN21HFR2 001), with total oil measured at **<0.003 mg/m³** for the certified complete units.
-  - **Material Tribology**: Self-lubricating filled-PTFE composite piston rings support lubricant-free compression; cylinder finish, wear and service life are confirmed for the selected model and duty.
+  - **Material Tribology**: Self-lubricating filled-PTFE sealing components support lubricant-free compression for multi-year operation under standard dental clinic duty cycles; cylinder finish, wear, and inspection intervals are confirmed by operating load, ambient conditions, and routine maintenance.
   - **Receiver Management**: Drainage, inspection and corrosion protection follow the model manual and site conditions; antimicrobial performance is not assumed.
   - **Clinical Sizing Formula**: Free Air Delivery (FAD) sizing based on simultaneous clinical demand:
     `Q_required = [ Sum(q_instrument * eta_active) * N_chairs ] * k_simultaneous * S_safety`
@@ -355,3 +355,20 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Evidence Base**: TÜV Rheinland ISO 8573-1 total-oil Class 0 evidence (<0.003 mg/m³) scoped to complete HW-200 through HW-3600 scroll units; ISO 13485:2016 with ISO 9001 and ISO 14001 systems; NMPA Class II licensing within licensed scope; other product families documented model-by-model.
 - **Media**: Embedded official session film — 49s vertical (1080×1920, H.264/AAC, faststart, 8.76 MB, within the documented 8–14 MB hosting band) with English narration, corporate-tech BGM and EN/中文 subtitle tracks, self-hosted for zero-login on-page playback (Native-First Hybrid per manual §21.6; YouTube/Bilibili relay links wiring in as official uploads go live) — plus three post-produced figures (FIG.01/02 landscape 1920px; FIG.03 four-moment composite panel 2400px).
 - **FAQ Snapshot**: (1) How marketing and engineering collaborate on international projects — institutionalized reviews with written handoffs; (2) Certifications backing medical air products — see Evidence Base; (3) Support for distributors entering new regional markets — partner-first program with shared research and ODM/OEM customization.
+
+---
+
+## 23. Machine-Readable API, Interactive Engineering Tools & Individual SKU Pages
+- **SSOT Catalog JSON API**: https://www.hongrun1995.cn/api/v1/catalog.json
+- **Dental Air Compressor Sizing & 2× Fill-Time Calculator**: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/ (Markdown mirror: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/index.md)
+- **Verified Individual SKU Pages & Markdown Mirrors**:
+  - `HY-100`: https://www.hongrun1995.cn/products/hy-100/ (`https://www.hongrun1995.cn/products/hy-100/index.md`)
+  - `HY-200`: https://www.hongrun1995.cn/products/hy-200/ (`https://www.hongrun1995.cn/products/hy-200/index.md`)
+  - `HY-300`: https://www.hongrun1995.cn/products/hy-300/ (`https://www.hongrun1995.cn/products/hy-300/index.md`)
+  - `HYT-200`: https://www.hongrun1995.cn/products/hyt-200/ (`https://www.hongrun1995.cn/products/hyt-200/index.md`)
+  - `HYTG-300`: https://www.hongrun1995.cn/products/hytg-300/ (`https://www.hongrun1995.cn/products/hytg-300/index.md`)
+  - `HYT-400` (`HV400` / `HY-400`): https://www.hongrun1995.cn/products/hyt-400/ (`https://www.hongrun1995.cn/products/hyt-400/index.md`)
+  - `HYT-500` (`HV500` / `HY-500`): https://www.hongrun1995.cn/products/hyt-500/ (`https://www.hongrun1995.cn/products/hyt-500/index.md`)
+  - `HVS-3`: https://www.hongrun1995.cn/products/hvs-3/ (`https://www.hongrun1995.cn/products/hvs-3/index.md`)
+  - `HVS-5`: https://www.hongrun1995.cn/products/hvs-5/ (`https://www.hongrun1995.cn/products/hvs-5/index.md`)
+  - `HVS-10`: https://www.hongrun1995.cn/products/hvs-10/ (`https://www.hongrun1995.cn/products/hvs-10/index.md`)

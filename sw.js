@@ -2,12 +2,13 @@
  * Hongrun Technology - Offline catalog and sizing service worker.
  * Only same-origin, successful basic GET responses are cached.
  */
-const CACHE_NAME = "hongrun-cache-v7";
+const CACHE_NAME = "hongrun-cache-v8";
 const PRECACHE_ASSETS = [
   "/",
   "/404.html",
   "/products.html",
   "/solutions.html",
+  "/tools/dental-air-compressor-calculator/",
   "/contact.html",
   "/about.html",
   "/news.html",
@@ -19,6 +20,7 @@ const PRECACHE_ASSETS = [
   "/assets/js/lightbox.js",
   "/assets/js/mobile-nav.js",
   "/assets/js/cookie-consent.js",
+  "/assets/js/webmcp-polyfill.min.js",
   "/assets/js/webmcp-tools.js",
   "/assets/images/logo_transparent.webp",
   "/assets/images/favicon/favicon-32.png",

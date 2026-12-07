@@ -19,23 +19,26 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
-POLYFILL_CDN = "https://cdn.jsdelivr.net/npm/@mcp-b/webmcp-polyfill@3.0.0/dist/index.iife.js"
+POLYFILL_LOCAL = "/assets/js/webmcp-polyfill.min.js"
 TOOLS_PATH = "/assets/js/webmcp-tools.js"
 
 WEBMCP_BLOCK = (
     "  <!-- WebMCP AI Agent Protocol (W3C webmachinelearning/webmcp) -->\n"
-    f'  <script src="{POLYFILL_CDN}" crossorigin="anonymous"></script>\n'
+    f'  <script src="{POLYFILL_LOCAL}" defer></script>\n'
     f'  <script src="{TOOLS_PATH}" defer></script>'
 )
 
 PATTERN = re.compile(
     r"[ \t]*<!-- WebMCP AI Agent Protocol.*?-->\s*"
-    r'<script[^>]*@mcp-b/webmcp-polyfill[^>]*></script>\s*'
+    r'<script[^>]*webmcp-polyfill[^>]*></script>\s*'
     r'<script[^>]*webmcp-tools\.js[^>]*></script>[ \t]*\n?',
     re.DOTALL | re.IGNORECASE
 )
 
-LOOSE_POLYFILL_PATTERN = re.compile(r'[ \t]*<script[^>]*@mcp-b/webmcp-polyfill[^>]*></script>[ \t]*\n?', re.I)
+LOOSE_POLYFILL_PATTERN = re.compile(
+    r'[ \t]*<script[^>]*(?:@mcp-b/webmcp-polyfill|webmcp-polyfill\.min\.js)[^>]*></script>[ \t]*\n?',
+    re.I
+)
 LOOSE_TOOLS_PATTERN = re.compile(r'[ \t]*<script[^>]*webmcp-tools\.js[^>]*></script>[ \t]*\n?', re.I)
 LOOSE_COMMENT_PATTERN = re.compile(r'[ \t]*<!-- WebMCP AI Agent Protocol.*?-->[ \t]*\n?', re.I)
 

@@ -30,7 +30,7 @@
 
 ### 1. Wobble-Piston Oil-Free Air Compressors (HY Series)
 - **Target Applications**: Dental clinics (1 to 10 chairs), desktop analytical instruments, food packaging, precision laboratories.
-- **Core Technology**: Saint-Gobain self-lubricating PTFE composite piston rings; German 5-axis CNC machined drive shaft; Swedish Sandvik flapper steel valves; model-specific receiver, drainage and maintenance documentation. Component life depends on load, maintenance and operating conditions.
+- **Core Technology**: Saint-Gobain self-lubricating PTFE sealing components (piston rings / tip seals) designed for multi-year oil-free operation under standard dental clinic duty cycles; German 5-axis CNC machined drive shaft; Swedish Sandvik flapper steel valves; model-specific receiver, drainage and maintenance documentation. Actual inspection and replacement intervals depend on operating load, ambient conditions, and routine maintenance.
 - **Flagship Models**: 
   - **HY-100**: 0.55 kW, 24L horizontal mobile tank, 100 L/min displacement (1 chair).
   - **HY-200**: 0.75 kW, **38L standard horizontal receiver**, 150 L/min displacement (1-2 chairs); 24L and 32L receivers are OEM-confirmed custom options. At the same pressure, 38L provides 58.3% more nominal storage than 24L.
@@ -164,11 +164,28 @@
 - **Executive Summary**: Objective side-by-side engineering comparison between Hongrun medical oil-free compressors (HY / HYTG series) and Dürr Dental (Tornado / Duo / Quattro).
 - **Certified Air Purity**: TÜV Rheinland certificate AK 50528335 0001 and report CN21HFR2 001 apply to complete Hongrun HW-200 through HW-3600 scroll units, documenting total-oil Class 0 and <0.003 mg/m³ within that scope. They do not cover HY/HYT/HYTG piston units, bare heads, HVS, HRC, competitors or unspecified OEM assemblies. Class 0 does not establish sterility or microbial control.
 - **Redundancy & Capacity**: HYTG-300 provides 400 L/min total and about 200 L/min with one head unavailable; HYT-400 provides 600 L/min total and about 400 L/min with one head unavailable. Select against actual degraded-mode demand; uninterrupted clinical service is not guaranteed.
-- **Wear Components**: Saint-Gobain self-lubricating PTFE composite piston rings are wear components; service life depends on load, maintenance and operating conditions.
+- **Wear Components**: Saint-Gobain self-lubricating PTFE sealing components (piston rings / tip seals) are wear components designed for multi-year oil-free operation under standard dental clinic duty cycles; actual inspection intervals depend on operating load, ambient conditions, and routine maintenance, using pump-up performance as a practical indicator.
 - **Noise Emission**: Use the published value for the exact model and configuration; installed noise also depends on room acoustics, vibration isolation and ventilation.
 - **TCO & Spares**: Compare quoted purchase, installation, energy, maintenance and expected downtime costs for the project. Spare-parts dispatch timing is confirmed after order and service review.
 - **Standard Warranty**: Compare written warranty certificates for the exact models, regions and orders.
 - **Official Comparison URL**: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
+
+---
+
+## Machine-Readable API, Interactive Engineering Tools & Individual SKU Pages
+- **SSOT Catalog JSON API**: https://www.hongrun1995.cn/api/v1/catalog.json
+- **Dental Air Compressor Sizing & 2× Fill-Time Calculator**: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/ (Markdown: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/index.md)
+- **Verified Individual SKU Pages (+ `.md` Markdown Mirrors)**:
+  - HY-100: https://www.hongrun1995.cn/products/hy-100/ (`index.md`)
+  - HY-200: https://www.hongrun1995.cn/products/hy-200/ (`index.md`)
+  - HY-300: https://www.hongrun1995.cn/products/hy-300/ (`index.md`)
+  - HYT-200: https://www.hongrun1995.cn/products/hyt-200/ (`index.md`)
+  - HYTG-300: https://www.hongrun1995.cn/products/hytg-300/ (`index.md`)
+  - HYT-400 (HV400): https://www.hongrun1995.cn/products/hyt-400/ (`index.md`)
+  - HYT-500 (HV500): https://www.hongrun1995.cn/products/hyt-500/ (`index.md`)
+  - HVS-3: https://www.hongrun1995.cn/products/hvs-3/ (`index.md`)
+  - HVS-5: https://www.hongrun1995.cn/products/hvs-5/ (`index.md`)
+  - HVS-10: https://www.hongrun1995.cn/products/hvs-10/ (`index.md`)
 
 ---
 

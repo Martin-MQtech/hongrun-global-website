@@ -66,9 +66,54 @@
     if (value === "accepted") requestAnalytics();
   }
 
+  function captureSessionAttribution() {
+    const ATTR_KEY = "hr_seo_entry_v1";
+    let existing = null;
+    try {
+      const raw = sessionStorage.getItem(ATTR_KEY);
+      if (raw) existing = JSON.parse(raw);
+    } catch (err) {}
+
+    if (!existing) {
+      let refHost = "direct";
+      try {
+        if (document.referrer) {
+          refHost = new URL(document.referrer).hostname || "direct";
+        }
+      } catch (err) {}
+      const params = new URLSearchParams(window.location.search || "");
+      existing = {
+        landing_page: window.location.pathname || "/",
+        referrer_host: refHost,
+        utm_source: params.get("utm_source") || "",
+        utm_medium: params.get("utm_medium") || "",
+        utm_campaign: params.get("utm_campaign") || "",
+        utm_term: params.get("utm_term") || ""
+      };
+      try {
+        sessionStorage.setItem(ATTR_KEY, JSON.stringify(existing));
+      } catch (err) {}
+    }
+    return existing;
+  }
+
+  function populateAttributionForms() {
+    const attr = captureSessionAttribution();
+    const fields = ["landing_page", "referrer_host", "utm_source", "utm_medium", "utm_campaign"];
+    document.querySelectorAll("form").forEach(function(form) {
+      fields.forEach(function(name) {
+        const input = form.querySelector('input[name="' + name + '"]');
+        if (input && !input.value && attr[name]) {
+          input.value = attr[name];
+        }
+      });
+    });
+  }
+
   window.hrCookieConsent = {
     getState: function() { return consent; },
-    setConsent: setConsent
+    setConsent: setConsent,
+    getAttribution: captureSessionAttribution
   };
 
   function track(eventName, params) {
@@ -270,10 +315,14 @@
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function() {
+      captureSessionAttribution();
+      populateAttributionForms();
       bindConversionTracking();
       mountConsentBanner();
     });
   } else {
+    captureSessionAttribution();
+    populateAttributionForms();
     bindConversionTracking();
     mountConsentBanner();
   }

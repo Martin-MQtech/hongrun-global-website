@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="yandex-verification" content="e998580dfb4c996e" />
+  <meta name="msvalidate.01" content="6CB32A6B15E1111CA13C138053971828" />
+  <meta name="google-site-verification" content="6jSfneuss2ZWdiFsCAH0cTCQnOGi_gYVczNariqLqo8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Air Compressor Sizing Calculator | Hongrun Engineering Tools</title>
+  <meta name="description" content="Free dental air compressor sizing calculator (L/min & CFM), one-head-out redundancy check, medical air unit converter, and 2x PTFE fill-time diagnostic." />
+  <meta name="keywords" content="dental air compressor sizing calculator, CFM to L/min converter, dental chair airflow calculator, one-head-out redundancy, 2x fill-time check, Hongrun Technology" />
+  <link rel="canonical" href="https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/" />
+  <link rel="alternate" hreflang="en" href="https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/" />
+  <link rel="alternate" type="text/markdown" href="https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/index.md" title="Dental Compressor Calculator Markdown Guide" />
+
+  <meta property="og:site_name" content="Hongrun Technology" />
+  <meta property="og:title" content="Dental Air Compressor Sizing Calculator | Hongrun Engineering Tools" />
+  <meta property="og:description" content="Calculate preliminary dental clinic airflow, verify one-head-out pump redundancy, convert CFM/L-min/Bar/PSI, and run the 2x PTFE fill-time maintenance check." />
+  <meta property="og:image" content="https://www.hongrun1995.cn/assets/images/products/hy-family-portfolio.jpg" />
+  <meta property="og:url" content="https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/" />
+  <meta property="og:type" content="website" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dental Air Compressor Sizing Calculator | Hongrun Engineering Tools" />
+  <meta name="twitter:description" content="Calculate preliminary dental clinic airflow, verify one-head-out pump redundancy, convert CFM/L-min/Bar/PSI, and run the 2x PTFE fill-time maintenance check." />
+  <meta name="twitter:image" content="https://www.hongrun1995.cn/assets/images/products/hy-family-portfolio.jpg" />
+
+  <link rel="icon" type="image/png" href="/assets/images/favicon/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" /></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="/assets/css/tailwind.css" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#0284C7" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="/assets/js/mobile-nav.js" defer></script>
+  <script src="/assets/js/cookie-consent.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.hongrun1995.cn/"},
+          {"@type": "ListItem", "position": 2, "name": "Solutions & Sizing", "item": "https://www.hongrun1995.cn/solutions.html"},
+          {"@type": "ListItem", "position": 3, "name": "Dental Air Compressor Sizing Calculator", "item": "https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/"}
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/#app",
+        "name": "Hongrun Dental Air Compressor Sizing & Diagnostic Calculator",
+        "url": "https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/",
+        "applicationCategory": "EngineeringApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "isAccessibleForFree": true,
+        "creator": {"@id": "https://www.hongrun1995.cn/#organization"},
+        "description": "Interactive clinic compressed air sizing calculator (Q = chairs × 50 L/min × k), one-head-out degraded capacity checker, CFM/L-min/Bar/PSI unit converter, and 2x fill-time PTFE preventive maintenance check."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you calculate compressed air flow for a dental clinic?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Preliminary clinic air planning uses Q = chairs × 50 L/min × 0.70, where 0.70 is a planning diversity assumption rather than an ISO or NFPA mandate. For example, 4, 6, and 8 chairs yield 140, 210, and 280 L/min respectively; always verify CAD/CAM milling demand, pipe pressure drops, and duty cycle before final selection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why must dual- and multi-head dental compressors be checked at one-head-out capacity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If one pump head goes offline for maintenance, remaining capacity drops proportionally: HYTG-300 drops from 400 L/min to ~200 L/min (covering 140 L/min for 4 chairs, but not 280 L/min for 8 chairs), whereas HYT-400 retains ~400 L/min with one of three heads offline. Redundancy must be validated against actual degraded demand, receiver storage, controls, and complete installation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the 2x Fill-Time Check detect PTFE seal wear?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During non-working hours, isolate the main outlet valve, drain the receiver until the compressor starts, close the drain valve, and record the fill time to auto cut-off. When fill time reaches twice (2.0x) the new-machine baseline, preventive inspection or replacement of the PTFE sealing components is recommended."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ISO 8573-1 Class 0 cover all Hongrun HY dental piston compressors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. TÜV Rheinland ISO 8573-1 total-oil Class 0 certificate AK 50528335 0001 (<0.003 mg/m³) applies only to complete HW-200 through HW-3600 oil-free scroll units. HY/HYT/HYTG piston compressors use oil-free designs and should be reviewed with model-specific air-quality documentation."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- WebMCP AI Agent Protocol (W3C webmachinelearning/webmcp) -->
+  <script src="/assets/js/webmcp-polyfill.min.js" defer></script>
+  <script src="/assets/js/webmcp-tools.js" defer></script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<nav class="fixed w-full z-50 bg-gradient-to-r from-slate-200 via-slate-100 to-slate-200 border-b border-slate-400 shadow-md">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+    <a href="/"><img src="/assets/images/logo_transparent.webp" alt="Hongrun Technology — Medical Air Systems" class="h-14 w-auto object-contain" decoding="async" width="640" height="139" /></a>
+    <div class="hidden md:flex space-x-8 items-center">
+      <a class="text-brand-dark hover:text-brand-blue transition font-display text-base font-medium tracking-wide uppercase" href="/about.html">About</a>
+      <a class="text-brand-dark hover:text-brand-blue transition font-display text-base font-medium tracking-wide uppercase" href="/products.html">Products</a>
+      <a class="text-brand-blue font-display text-base font-semibold tracking-wide uppercase border-b-2 border-brand-blue pb-1" href="/solutions.html">Solutions</a>
+      <a class="inline-flex items-center gap-1 text-brand-dark hover:text-brand-blue transition font-display text-base font-medium tracking-wide uppercase" href="/news.html"><i class="fa-solid fa-newspaper text-sm text-brand-blue"></i> News &amp; Insights</a>
+      <a class="bg-brand-blue hover:bg-brand-deep text-white px-4 py-2 rounded-md font-semibold text-xs tracking-wider uppercase transition shadow-sm" href="/contact.html" data-cta-source="navbar">Request a Quote</a>
+    </div>
+    <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-lg text-slate-700 hover:text-brand-blue hover:bg-slate-300/40 focus:outline-none transition" aria-label="Open Mobile Menu" aria-expanded="false" aria-controls="mobile-drawer">
+      <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-drawer" class="fixed inset-0 z-[60] hidden transition-opacity duration-300" aria-modal="true" role="dialog">
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm"></div>
+  <div class="fixed top-0 right-0 bottom-0 w-[85%] max-w-sm bg-white shadow-2xl z-10 flex flex-col justify-between overflow-y-auto transform translate-x-full transition-transform duration-300 ease-in-out" id="mobile-drawer-panel">
+    <div>
+      <div class="p-4 flex items-center justify-between border-b border-slate-200 bg-slate-100">
+        <a href="/"><img src="/assets/images/logo_transparent.webp" alt="Hongrun Technology" class="h-10 w-auto object-contain" width="640" height="139" /></a>
+        <button id="mobile-drawer-close" type="button" class="p-2 text-slate-500 hover:text-slate-900 hover:bg-slate-200 rounded-lg transition" aria-label="Close Mobile Menu"><i class="fa-solid fa-xmark text-xl"></i></button>
+      </div>
+      <nav class="p-4 space-y-1 text-sm font-medium text-slate-700 font-display">
+        <a href="/" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-brand-blue transition"><i class="fa-solid fa-house text-slate-400 w-5"></i> Home</a>
+        <a href="/products.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-brand-blue transition"><i class="fa-solid fa-cubes text-slate-400 w-5"></i> All Products</a>
+        <a href="/solutions.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-brand-blue transition"><i class="fa-solid fa-diagram-project text-slate-400 w-5"></i> Solutions &amp; Sizing</a>
+        <a href="/hongrun-vs-durr-dental.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-brand-blue transition"><i class="fa-solid fa-scale-balanced text-slate-400 w-5"></i> Hongrun vs. Dürr Dental</a>
+        <a href="/news.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 hover:text-brand-blue transition"><i class="fa-solid fa-newspaper text-slate-400 w-5"></i> News &amp; Whitepapers</a>
+        <a href="/contact.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-brand-blue/10 text-brand-blue font-bold transition mt-2"><i class="fa-solid fa-file-invoice text-brand-blue w-5"></i> Request a Quote</a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<main id="main-content" tabindex="-1" class="pt-20">
+  <section class="bg-gradient-to-br from-slate-900 via-brand-deep to-brand-blue text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="text-xs text-sky-200 mb-3 flex items-center gap-2">
+        <a href="/" class="hover:text-white">Home</a><span>/</span>
+        <a href="/solutions.html" class="hover:text-white">Solutions &amp; Sizing</a><span>/</span>
+        <span class="text-white font-semibold">Dental Compressor Calculator</span>
+      </nav>
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-semibold uppercase tracking-wider mb-3">Open Engineering Toolkit &middot; Free &amp; No Login</span>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display tracking-tight">Dental Air Compressor Sizing &amp; Diagnostic Calculator</h1>
+          <p class="mt-3 text-base text-blue-100 max-w-3xl">Preliminary clinic air demand planning (<span class="font-mono">Q = N &times; 50 &times; k</span>), one-head-out degraded capacity checks, L/min &harr; CFM &harr; Bar/PSI conversions, and the 2&times; fill-time PTFE seal inspection check.</p>
+        </div>
+        <a href="index.md" class="self-start lg:self-auto px-4 py-2 rounded-md bg-slate-900/50 border border-white/25 text-xs font-mono text-sky-200 hover:text-white transition">LLM Markdown Reference</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <!-- TOOL 1: CLINIC SIZING & ONE-HEAD-OUT CHECK -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="px-6 py-4 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold font-display">1. How do you calculate dental air compressor flow and one-head-out redundancy?</h2>
+          <span class="text-xs font-mono text-sky-300">Preliminary Planning Tool</span>
+        </div>
+        <div class="p-6 sm:p-8 space-y-6">
+          <p class="text-sm text-slate-700 bg-sky-50 border-l-4 border-brand-blue p-4 rounded-r-lg leading-relaxed">
+            Preliminary compressed-air planning uses <strong>Q = chairs &times; 50 L/min &times; 0.70</strong>, where 0.70 is a project planning assumption rather than an ISO or NFPA mandate. For multi-chair clinics, compare total catalogue output against <strong>one-head-out remaining capacity</strong> (for example, 8 chairs = 280 L/min exceeds HYTG-300's ~200 L/min degraded output, whereas HYT-400 retains ~400 L/min).
+          </p>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div>
+              <label for="calcChairs" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2">Dental Chairs (N): <span id="calcChairsVal" class="text-brand-blue font-mono">5</span></label>
+              <input id="calcChairs" type="range" min="1" max="15" value="5" class="w-full accent-sky-600 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1"><span>1 Chair</span><span>8 Chairs</span><span>15 Chairs</span></div>
+            </div>
+            <div>
+              <label for="calcFactor" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2">Planning Diversity Factor (k)</label>
+              <select id="calcFactor" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-slate-50">
+                <option value="0.70" selected>0.70 — Standard Preliminary Planning Assumption</option>
+                <option value="0.80">0.80 — High Simultaneous Usage (Teaching / Busy Clinic)</option>
+                <option value="1.00">1.00 — 100% Continuous Peak Reserve</option>
+              </select>
+            </div>
+            <div>
+              <label for="calcMill" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2">Optional CAD/CAM Mill Allowance (L/min)</label>
+              <input id="calcMill" type="number" min="0" max="500" step="10" value="0" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-slate-50" />
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-slate-900 text-white">
+              <div class="text-xs text-slate-400 uppercase tracking-wider">Preliminary Air Demand (Q)</div>
+              <div class="text-3xl font-extrabold font-display mt-1"><span id="resLpm">175</span> <span class="text-base font-normal text-sky-300">L/min</span></div>
+              <div class="text-xs text-slate-300 mt-1"><span id="resCfm">6.18</span> CFM &middot; <span id="resM3h">10.50</span> m&sup3;/h</div>
+            </div>
+            <div class="p-4 rounded-xl bg-sky-50 border border-sky-200">
+              <div class="text-xs text-slate-500 uppercase tracking-wider">Primary Matched Model</div>
+              <div id="resPrimaryModel" class="text-2xl font-extrabold font-display text-brand-dark mt-1">HYTG-300</div>
+              <div id="resPrimaryMeta" class="text-xs text-slate-600 mt-1">400 L/min total &middot; 90L tank</div>
+              <a id="resPrimaryLink" href="/products/hytg-300/" class="inline-block mt-2 text-xs font-bold text-brand-blue hover:underline">View Verified Specs &rarr;</a>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
+              <div class="text-xs text-slate-500 uppercase tracking-wider">N+1 One-Head-Out Option</div>
+              <div id="resRedundantModel" class="text-2xl font-extrabold font-display text-emerald-900 mt-1">HYTG-300</div>
+              <div id="resRedundantMeta" class="text-xs text-emerald-800 mt-1">~200 L/min with one head unavailable</div>
+              <a id="resRedundantLink" href="/products/hytg-300/" class="inline-block mt-2 text-xs font-bold text-emerald-700 hover:underline">Inspect Redundancy &rarr;</a>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500">Note: Confirm actual handpiece specs, CAD/CAM mill manufacturer requirements, pipe pressure drops, receiver volume, and controls before procurement. Zero downtime is not guaranteed.</p>
+        </div>
+      </div>
+
+      <!-- TOOL 2 & TOOL 3 -->
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- CONVERTER -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5">
+          <h2 class="text-xl font-bold font-display text-brand-dark">2. Medical Compressed Air Flow &amp; Pressure Converter</h2>
+          <p class="text-sm text-slate-600">Convert dental and medical gas units instantaneously between metric (L/min, m&sup3;/h, MPa, Bar) and imperial (CFM, PSI).</p>
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div>
+              <label for="convLpm" class="block text-xs font-bold text-slate-600 mb-1">L/min</label>
+              <input id="convLpm" type="number" step="any" value="200" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+            <div>
+              <label for="convCfm" class="block text-xs font-bold text-slate-600 mb-1">CFM (ft&sup3;/min)</label>
+              <input id="convCfm" type="number" step="any" value="7.06" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+            <div>
+              <label for="convM3h" class="block text-xs font-bold text-slate-600 mb-1">m&sup3;/h</label>
+              <input id="convM3h" type="number" step="any" value="12.00" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-3 pt-2 border-t border-slate-100">
+            <div>
+              <label for="convBar" class="block text-xs font-bold text-slate-600 mb-1">Bar</label>
+              <input id="convBar" type="number" step="any" value="8.0" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+            <div>
+              <label for="convPsi" class="block text-xs font-bold text-slate-600 mb-1">PSI</label>
+              <input id="convPsi" type="number" step="any" value="116.03" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+            <div>
+              <label for="convMpa" class="block text-xs font-bold text-slate-600 mb-1">MPa</label>
+              <input id="convMpa" type="number" step="any" value="0.80" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 2x FILL TIME DIAGNOSTIC -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5">
+          <h2 class="text-xl font-bold font-display text-brand-dark">3. 2&times; Fill-Time Check: PTFE Seal Inspection Diagnostic</h2>
+          <p class="text-sm text-slate-600">During non-working hours, close the main outlet valve, release tank pressure until start-up, close the drain valve, and time the pump-up to auto cut-off. Check PTFE seals when fill time reaches <strong>2.0&times;</strong> baseline.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="ftBase" class="block text-xs font-bold text-slate-600 mb-1">New-Machine Baseline (sec)</label>
+              <input id="ftBase" type="number" min="5" max="1200" value="60" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+            <div>
+              <label for="ftCurrent" class="block text-xs font-bold text-slate-600 mb-1">Current Measured Fill Time (sec)</label>
+              <input id="ftCurrent" type="number" min="5" max="3600" value="85" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono" />
+            </div>
+          </div>
+          <div id="ftResultBox" class="p-4 rounded-xl bg-sky-50 border border-sky-200 text-sm">
+            <div class="font-bold text-brand-dark">Fill-Time Ratio: <span id="ftRatio" class="font-mono">1.42&times;</span></div>
+            <div id="ftAdvice" class="text-xs text-slate-700 mt-1">Below the 2.0&times; inspection threshold. Continue weekly fill-time logging and routine condensate drainage.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REFERENCE TABLE -->
+      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+        <div class="px-6 py-4 bg-slate-900 text-white">
+          <h2 class="text-lg font-bold font-display uppercase tracking-wide">Verified Hongrun Dental Compressor Reference Matrix (SSOT)</h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-slate-100 border-b border-slate-200 text-xs uppercase text-slate-600">
+                <th class="py-3 px-4">Model</th>
+                <th class="py-3 px-4">Total Flow (L/min)</th>
+                <th class="py-3 px-4">One-Head-Out</th>
+                <th class="py-3 px-4">Tank (L)</th>
+                <th class="py-3 px-4">Voltage</th>
+                <th class="py-3 px-4">Preliminary Chair Range</th>
+                <th class="py-3 px-4">Spec Sheet</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-slate-200"><td class="py-3 px-4 font-bold">HY-100</td><td class="py-3 px-4">100</td><td class="py-3 px-4">— (1 head)</td><td class="py-3 px-4">24</td><td class="py-3 px-4">220V</td><td class="py-3 px-4">1 Chair</td><td class="py-3 px-4"><a href="/products/hy-100/" class="text-brand-blue font-semibold hover:underline">HY-100 &rarr;</a></td></tr>
+              <tr class="border-b border-slate-200 bg-slate-50"><td class="py-3 px-4 font-bold">HY-200</td><td class="py-3 px-4">150</td><td class="py-3 px-4">— (1 head)</td><td class="py-3 px-4">38 standard</td><td class="py-3 px-4">220V</td><td class="py-3 px-4">1–2 Chairs</td><td class="py-3 px-4"><a href="/products/hy-200/" class="text-brand-blue font-semibold hover:underline">HY-200 &rarr;</a></td></tr>
+              <tr class="border-b border-slate-200"><td class="py-3 px-4 font-bold">HY-300</td><td class="py-3 px-4">200</td><td class="py-3 px-4">— (1 head)</td><td class="py-3 px-4">50</td><td class="py-3 px-4">220V</td><td class="py-3 px-4">2–3 Chairs</td><td class="py-3 px-4"><a href="/products/hy-300/" class="text-brand-blue font-semibold hover:underline">HY-300 &rarr;</a></td></tr>
+              <tr class="border-b border-slate-200 bg-slate-50"><td class="py-3 px-4 font-bold">HYT-200</td><td class="py-3 px-4">300</td><td class="py-3 px-4">~150 L/min</td><td class="py-3 px-4">60</td><td class="py-3 px-4">220V</td><td class="py-3 px-4">2–4 Chairs</td><td class="py-3 px-4"><a href="/products/hyt-200/" class="text-brand-blue font-semibold hover:underline">HYT-200 &rarr;</a></td></tr>
+              <tr class="border-b border-slate-200"><td class="py-3 px-4 font-bold">HYTG-300</td><td class="py-3 px-4">400</td><td class="py-3 px-4">~200 L/min</td><td class="py-3 px-4">90</td><td class="py-3 px-4">220V</td><td class="py-3 px-4">3–5 Chairs</td><td class="py-3 px-4"><a href="/products/hytg-300/" class="text-brand-blue font-semibold hover:underline">HYTG-300 &rarr;</a></td></tr>
+              <tr class="border-b border-slate-200 bg-slate-50"><td class="py-3 px-4 font-bold">HYT-400 (HV400)</td><td class="py-3 px-4">600</td><td class="py-3 px-4">~400 L/min</td><td class="py-3 px-4">120</td><td class="py-3 px-4">380V</td><td class="py-3 px-4">6–8 Chairs</td><td class="py-3 px-4"><a href="/products/hyt-400/" class="text-brand-blue font-semibold hover:underline">HYT-400 &rarr;</a></td></tr>
+              <tr><td class="py-3 px-4 font-bold">HYT-500 (HV500)</td><td class="py-3 px-4">800</td><td class="py-3 px-4">~600 L/min</td><td class="py-3 px-4">200</td><td class="py-3 px-4">380V</td><td class="py-3 px-4">8–10 Chairs</td><td class="py-3 px-4"><a href="/products/hyt-500/" class="text-brand-blue font-semibold hover:underline">HYT-500 &rarr;</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-gradient-to-br from-brand-blue to-brand-deep rounded-2xl p-8 text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-extrabold font-display">Need a Project-Verified Plant Room Configuration?</h2>
+          <p class="text-blue-100 text-sm mt-1">Send your chair count, pipe layout, and regional voltage to receive model-specific documentation and sizing confirmation.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a id="calcQuoteBtn" href="/contact.html" class="bg-gradient-to-r from-brand-accent to-brand-gold text-white px-6 py-3 rounded-md font-bold text-sm shadow-lg">Request Engineering Quote &rarr;</a>
+          <a href="/hongrun-vs-durr-dental.html" class="border border-white/40 text-white hover:bg-white/10 px-5 py-3 rounded-md font-semibold text-sm">Hongrun vs. Dürr Dental</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-slate-900 text-slate-300 pt-14 pb-8 border-t border-slate-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+    <p>&copy; 2026 Hongrun Compressor Technology Co., Ltd. &middot; Zibo, Shandong, China</p>
+    <p>TÜV Rheinland ISO 8573-1 total-oil Class 0 (AK 50528335 0001) covers complete HW-200–HW-3600 scroll units only; does not prove sterility.</p>
+  </div>
+</footer>
+
+<script>
+(function() {
+  "use strict";
+  const MODELS = [
+    { slug: "hy-100", name: "HY-100", flow: 100, oho: 0, tank: "24L", minMargin: 1.0 },
+    { slug: "hy-200", name: "HY-200", flow: 150, oho: 0, tank: "38L", minMargin: 1.0 },
+    { slug: "hy-300", name: "HY-300", flow: 200, oho: 0, tank: "50L", minMargin: 1.0 },
+    { slug: "hyt-200", name: "HYT-200", flow: 300, oho: 150, tank: "60L", minMargin: 1.0 },
+    { slug: "hytg-300", name: "HYTG-300", flow: 400, oho: 200, tank: "90L", minMargin: 1.0 },
+    { slug: "hyt-400", name: "HYT-400", flow: 600, oho: 400, tank: "120L", minMargin: 1.0 },
+    { slug: "hyt-500", name: "HYT-500", flow: 800, oho: 600, tank: "200L", minMargin: 1.0 }
+  ];
+
+  const chairsEl = document.getElementById("calcChairs");
+  const factorEl = document.getElementById("calcFactor");
+  const millEl = document.getElementById("calcMill");
+
+  function updateSizing() {
+    const n = parseInt(chairsEl.value, 10) || 1;
+    const k = parseFloat(factorEl.value) || 0.70;
+    const mill = Math.max(0, parseFloat(millEl.value) || 0);
+    document.getElementById("calcChairsVal").textContent = String(n);
+
+    const q = Math.round(n * 50 * k + mill);
+    document.getElementById("resLpm").textContent = String(q);
+    document.getElementById("resCfm").textContent = (q / 28.3168).toFixed(2);
+    document.getElementById("resM3h").textContent = (q * 0.06).toFixed(2);
+
+    const primary = MODELS.find(m => m.flow >= q * 1.15) || MODELS[MODELS.length - 1];
+    const redundant = MODELS.find(m => m.oho >= q) || null;
+
+    document.getElementById("resPrimaryModel").textContent = primary.name;
+    document.getElementById("resPrimaryMeta").textContent = primary.flow + " L/min catalogue · " + primary.tank + " receiver";
+    document.getElementById("resPrimaryLink").href = "/products/" + primary.slug + "/";
+
+    if (redundant) {
+      document.getElementById("resRedundantModel").textContent = redundant.name;
+      document.getElementById("resRedundantMeta").textContent = "~" + redundant.oho + " L/min with one head unavailable";
+      document.getElementById("resRedundantLink").href = "/products/" + redundant.slug + "/";
+    } else {
+      document.getElementById("resRedundantModel").textContent = "HW / HBG Scroll Skid";
+      document.getElementById("resRedundantMeta").textContent = "Requires project-configured multi-module station";
+      document.getElementById("resRedundantLink").href = "/products-hospital.html";
+    }
+    document.getElementById("calcQuoteBtn").href = "/contact.html?product=" + encodeURIComponent(primary.name);
+  }
+
+  [chairsEl, factorEl, millEl].forEach(el => el.addEventListener("input", updateSizing));
+  updateSizing();
+
+  // Converter
+  const cLpm = document.getElementById("convLpm");
+  const cCfm = document.getElementById("convCfm");
+  const cM3h = document.getElementById("convM3h");
+  cLpm.addEventListener("input", function() {
+    const v = parseFloat(cLpm.value) || 0;
+    cCfm.value = (v / 28.3168).toFixed(2);
+    cM3h.value = (v * 0.06).toFixed(2);
+  });
+  cCfm.addEventListener("input", function() {
+    const v = (parseFloat(cCfm.value) || 0) * 28.3168;
+    cLpm.value = v.toFixed(1);
+    cM3h.value = (v * 0.06).toFixed(2);
+  });
+  cM3h.addEventListener("input", function() {
+    const v = (parseFloat(cM3h.value) || 0) / 0.06;
+    cLpm.value = v.toFixed(1);
+    cCfm.value = (v / 28.3168).toFixed(2);
+  });
+
+  const cBar = document.getElementById("convBar");
+  const cPsi = document.getElementById("convPsi");
+  const cMpa = document.getElementById("convMpa");
+  cBar.addEventListener("input", function() {
+    const b = parseFloat(cBar.value) || 0;
+    cPsi.value = (b * 14.5038).toFixed(2);
+    cMpa.value = (b * 0.1).toFixed(2);
+  });
+  cPsi.addEventListener("input", function() {
+    const b = (parseFloat(cPsi.value) || 0) / 14.5038;
+    cBar.value = b.toFixed(2);
+    cMpa.value = (b * 0.1).toFixed(2);
+  });
+  cMpa.addEventListener("input", function() {
+    const b = (parseFloat(cMpa.value) || 0) * 10;
+    cBar.value = b.toFixed(2);
+    cPsi.value = (b * 14.5038).toFixed(2);
+  });
+
+  // 2x Fill-Time Check
+  const ftBase = document.getElementById("ftBase");
+  const ftCurrent = document.getElementById("ftCurrent");
+  function updateFillTime() {
+    const b = Math.max(1, parseFloat(ftBase.value) || 60);
+    const c = Math.max(1, parseFloat(ftCurrent.value) || 60);
+    const ratio = c / b;
+    document.getElementById("ftRatio").textContent = ratio.toFixed(2) + "×";
+    const box = document.getElementById("ftResultBox");
+    const adv = document.getElementById("ftAdvice");
+    if (ratio >= 2.0) {
+      box.className = "p-4 rounded-xl bg-amber-50 border border-amber-300 text-sm";
+      adv.textContent = "Fill time has reached >= 2.0x baseline. Preventive inspection or replacement of the PTFE sealing components (plus air filter and check-valve review) is recommended.";
+    } else if (ratio >= 1.5) {
+      box.className = "p-4 rounded-xl bg-sky-50 border border-sky-200 text-sm";
+      adv.textContent = "Moderate wear trend (1.5x–1.99x). Verify intake filter cleanliness and continue weekly fill-time tracking.";
+    } else {
+      box.className = "p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-sm";
+      adv.textContent = "Healthy compression margin (<1.5x baseline). Continue routine condensate drainage and periodic checks.";
+    }
+  }
+  [ftBase, ftCurrent].forEach(el => el.addEventListener("input", updateFillTime));
+  updateFillTime();
+})();
+</script>
+</body>
+</html>

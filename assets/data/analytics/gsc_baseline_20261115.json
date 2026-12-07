@@ -1,0 +1,30 @@
+{
+  "snapshot_date": "2026-11-15",
+  "property": "https://www.hongrun1995.cn/",
+  "source": "Google Search Console (verified in PROJECT_MASTER_MANUAL.md §25)",
+  "overall": {
+    "impressions": 919,
+    "clicks": 38,
+    "ctr_pct": 4.13,
+    "avg_position": 10.2,
+    "https_good_pages": 14,
+    "valid_breadcrumb_pages": 11
+  },
+  "ai_overviews": {
+    "impressions": 209,
+    "share_of_total_impressions_pct": 22.7,
+    "top_pages": [
+      {"url": "https://www.hongrun1995.cn/", "impressions": 154},
+      {"url": "https://www.hongrun1995.cn/products-hvs.html", "impressions": 25},
+      {"url": "https://www.hongrun1995.cn/products-hospital.html", "impressions": 16},
+      {"url": "https://www.hongrun1995.cn/products-hy.html", "impressions": 15},
+      {"url": "https://www.hongrun1995.cn/contact.html", "impressions": 8}
+    ]
+  },
+  "milestones_100x": [
+    {"phase": "Phase 1 (Weeks 1-4)", "target_clicks": 120, "target_impressions": 3000, "multiplier": "3.2x"},
+    {"phase": "Phase 2 (Months 2-3)", "target_clicks": 600, "target_impressions": 16000, "multiplier": "15.8x"},
+    {"phase": "Phase 3 (Months 4-6)", "target_clicks": 1800, "target_impressions": 48000, "multiplier": "47.4x"},
+    {"phase": "Phase 4 (Months 7-12)", "target_clicks": 3800, "target_impressions": 100000, "multiplier": "100.0x"}
+  ]
+}
