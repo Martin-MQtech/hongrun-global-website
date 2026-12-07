@@ -87,6 +87,37 @@ def convert_non_blocking_css(html: str) -> str:
     return working
 
 
+HREFLANG_CLUSTERS = [
+    {
+        "en": "https://www.hongrun1995.cn/",
+        "vi": "https://www.hongrun1995.cn/vi/",
+        "es": "https://www.hongrun1995.cn/es/",
+    },
+    {
+        "en": "https://www.hongrun1995.cn/products-hy.html",
+        "vi": "https://www.hongrun1995.cn/vi/may-nen-khi-nha-khoa-hy/",
+        "es": "https://www.hongrun1995.cn/es/compresores-dentales-sin-aceite-hy/",
+    },
+    {
+        "en": "https://www.hongrun1995.cn/products-hvs.html",
+        "vi": "https://www.hongrun1995.cn/vi/he-thong-hut-nha-khoa-hvs/",
+        "es": "https://www.hongrun1995.cn/es/succion-dental-central-hvs/",
+    },
+    {
+        "en": "https://www.hongrun1995.cn/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/",
+        "vi": "https://www.hongrun1995.cn/vi/chon-may-nen-khi-phong-kham-nha-khoa/",
+        "es": "https://www.hongrun1995.cn/es/guia-dimensionamiento-compresor-dental/",
+    },
+    {
+        "en": "https://www.hongrun1995.cn/contact.html",
+        "vi": "https://www.hongrun1995.cn/vi/bao-gia-lien-he/",
+        "es": "https://www.hongrun1995.cn/es/contacto-cotizacion/",
+    },
+]
+
+URL_TO_CLUSTER = {url: cluster for cluster in HREFLANG_CLUSTERS for url in cluster.values()}
+
+
 def inject_hreflang(html: str) -> str:
     if re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', html, re.I):
         return html
@@ -98,9 +129,9 @@ def inject_hreflang(html: str) -> str:
     if not canon_m:
         return html
     canonical_url = canon_m.group(2) or canon_m.group(3)
-    # Remove existing hreflang en/x-default to keep idempotent
+    # Remove any existing hreflang tags cleanly to keep idempotent
     html = re.sub(
-        r'[ \t]*<link\b[^>]*hreflang=["\'](?:en|x-default)["\'][^>]*>[ \t]*\n?',
+        r'[ \t]*<link\b[^>]*hreflang=["\'][^"\']+["\'][^>]*>[ \t]*\n?',
         "",
         html,
         flags=re.I,
@@ -112,10 +143,19 @@ def inject_hreflang(html: str) -> str:
     )
     if not canon_m:
         return html
-    insert_block = (
-        f'\n  <link rel="alternate" hreflang="en" href="{canonical_url}" />'
-        f'\n  <link rel="alternate" hreflang="x-default" href="{canonical_url}" />'
-    )
+
+    cluster = URL_TO_CLUSTER.get(canonical_url)
+    if cluster:
+        lines = [f'\n  <link rel="alternate" hreflang="{lang}" href="{u}" />' for lang, u in cluster.items()]
+        lines.append(f'\n  <link rel="alternate" hreflang="x-default" href="{cluster["en"]}" />')
+        insert_block = "".join(lines)
+    else:
+        lang_m = re.search(r'<html\b[^>]*\blang=["\']([a-z-]+)["\']', html, re.I)
+        page_lang = lang_m.group(1).lower() if lang_m else "en"
+        insert_block = (
+            f'\n  <link rel="alternate" hreflang="{page_lang}" href="{canonical_url}" />'
+            f'\n  <link rel="alternate" hreflang="x-default" href="{canonical_url}" />'
+        )
     return html[: canon_m.end()] + insert_block + html[canon_m.end() :]
 
 

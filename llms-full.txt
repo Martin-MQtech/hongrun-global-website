@@ -369,6 +369,21 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
   - `HYTG-300`: https://www.hongrun1995.cn/products/hytg-300/ (`https://www.hongrun1995.cn/products/hytg-300/index.md`)
   - `HYT-400` (`HV400` / `HY-400`): https://www.hongrun1995.cn/products/hyt-400/ (`https://www.hongrun1995.cn/products/hyt-400/index.md`)
   - `HYT-500` (`HV500` / `HY-500`): https://www.hongrun1995.cn/products/hyt-500/ (`https://www.hongrun1995.cn/products/hyt-500/index.md`)
+  - `HY-400`: https://www.hongrun1995.cn/products/hy-400/ (`https://www.hongrun1995.cn/products/hy-400/index.md`)
+  - `HY-500`: https://www.hongrun1995.cn/products/hy-500/ (`https://www.hongrun1995.cn/products/hy-500/index.md`)
+  - `HVS-1`: https://www.hongrun1995.cn/products/hvs-1/ (`https://www.hongrun1995.cn/products/hvs-1/index.md`)
+  - `HVS-2`: https://www.hongrun1995.cn/products/hvs-2/ (`https://www.hongrun1995.cn/products/hvs-2/index.md`)
   - `HVS-3`: https://www.hongrun1995.cn/products/hvs-3/ (`https://www.hongrun1995.cn/products/hvs-3/index.md`)
   - `HVS-5`: https://www.hongrun1995.cn/products/hvs-5/ (`https://www.hongrun1995.cn/products/hvs-5/index.md`)
+  - `HVS-7`: https://www.hongrun1995.cn/products/hvs-7/ (`https://www.hongrun1995.cn/products/hvs-7/index.md`)
   - `HVS-10`: https://www.hongrun1995.cn/products/hvs-10/ (`https://www.hongrun1995.cn/products/hvs-10/index.md`)
+  - `HVS-15`: https://www.hongrun1995.cn/products/hvs-15/ (`https://www.hongrun1995.cn/products/hvs-15/index.md`)
+  - `HVS-25`: https://www.hongrun1995.cn/products/hvs-25/ (`https://www.hongrun1995.cn/products/hvs-25/index.md`)
+  - `HVS-30`: https://www.hongrun1995.cn/products/hvs-30/ (`https://www.hongrun1995.cn/products/hvs-30/index.md`)
+- **Comparison Hub, Standards & Troubleshooting (+ `.md` Mirrors)**:
+  - Comparisons Hub: https://www.hongrun1995.cn/compare/ (`hongrun-vs-cattani/`, `hongrun-vs-ekom/`, `hongrun-vs-air-techniques/`, `hongrun-vs-greeloy/`, `hongrun-vs-atlas-copco-medical/`, `hongrun-vs-midmark/`)
+  - Standards: `https://www.hongrun1995.cn/standards/iso-8573-1-class-0-medical-air/`, `https://www.hongrun1995.cn/standards/iso-22052-iso-10637-dental-air-suction/`
+  - Troubleshooting: `https://www.hongrun1995.cn/troubleshooting/water-moisture-in-dental-air-lines/`, `https://www.hongrun1995.cn/troubleshooting/dental-compressor-short-cycling-pressure-drop/`
+- **Multilingual Portals**:
+  - Vietnamese (`/vi/`): `https://www.hongrun1995.cn/vi/` (`https://www.hongrun1995.cn/llms-vi.txt`)
+  - Spanish (`/es/`): `https://www.hongrun1995.cn/es/` (`https://www.hongrun1995.cn/llms-es.txt`)

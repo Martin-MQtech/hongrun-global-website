@@ -44,13 +44,14 @@ def main():
     sm_root = ET.parse(ROOT / "sitemap.xml").getroot()
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     sm_urls = [el.text.strip() for el in sm_root.findall(".//s:loc", ns)]
-    assert len(sm_urls) == 44, f"Expected 44 sitemap URLs, got {len(sm_urls)}"
+    assert len(sm_urls) == 73, f"Expected 73 sitemap URLs, got {len(sm_urls)}"
     for u in sm_urls:
         lp = url_to_path(u)
         assert lp.exists(), f"Sitemap URL missing local file: {u} -> {lp}"
 
     html_urls = {path_to_url(p): p for p in htmls}
     inbound = {u: 0 for u in html_urls}
+    hreflang_map = {}
 
     cdn_polyfill_hits = 0
     blocking_css_hits = 0
@@ -59,16 +60,26 @@ def main():
     missing_assets = []
     compliance_violations = []
 
-    new_or_edited_check_paths = {
-        "index.html",
-        "about.html",
-        "contact.html",
-        "products-hy.html",
-        "products-hvs.html",
-        "solutions.html",
-        "news.html",
-        "tools/dental-air-compressor-calculator/index.html",
-    } | {f"products/{p.parent.name}/index.html" for p in (ROOT / "products").glob("*/index.html")}
+    new_or_edited_check_paths = (
+        {
+            "index.html",
+            "about.html",
+            "contact.html",
+            "products.html",
+            "products-hy.html",
+            "products-hvs.html",
+            "solutions.html",
+            "news.html",
+            "hongrun-vs-durr-dental.html",
+            "tools/dental-air-compressor-calculator/index.html",
+        }
+        | {f"products/{p.parent.name}/index.html" for p in (ROOT / "products").glob("*/index.html")}
+        | {p.relative_to(ROOT).as_posix() for p in (ROOT / "compare").rglob("index.html")}
+        | {p.relative_to(ROOT).as_posix() for p in (ROOT / "standards").rglob("index.html")}
+        | {p.relative_to(ROOT).as_posix() for p in (ROOT / "troubleshooting").rglob("index.html")}
+        | {p.relative_to(ROOT).as_posix() for p in (ROOT / "vi").rglob("index.html")}
+        | {p.relative_to(ROOT).as_posix() for p in (ROOT / "es").rglob("index.html")}
+    )
 
     forbidden_terms = ("hyt-300", "20,000h", "30,000h", "20,000 hours", "30,000 hours", "nano-silver", "zero downtime", "hongrun1995.com")
 
@@ -95,7 +106,12 @@ def main():
         # 4. Sitemap URL checks (canonical + hreflang + BreadcrumbList for non-home)
         if url in sm_urls:
             assert f'href="{url}"' in txt or f"href='{url}'" in txt, f"Canonical mismatch in {rel}"
-            assert 'hreflang="en"' in txt and 'hreflang="x-default"' in txt, f"Missing hreflang in {rel}"
+            assert 'hreflang="x-default"' in txt, f"Missing hreflang x-default in {rel}"
+            hl_pairs = {}
+            for hm in re.finditer(r'<link\b[^>]*rel=["\']alternate["\'][^>]*hreflang=["\']([^"\']+)["\'][^>]*href=["\']([^"\']+)["\']', txt, re.I):
+                hl_pairs[hm.group(1).lower()] = hm.group(2)
+            assert hl_pairs, f"No hreflang pairs parsed in {rel}"
+            hreflang_map[url] = hl_pairs
             if rel != "index.html":
                 assert '"BreadcrumbList"' in txt, f"Missing BreadcrumbList in {rel}"
 
@@ -157,8 +173,21 @@ def main():
     # 8. Verify inbound link thresholds on BOFU pages
     durr_in = inbound["https://www.hongrun1995.cn/hongrun-vs-durr-dental.html"]
     calc_in = inbound["https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/"]
+    comp_in = inbound["https://www.hongrun1995.cn/compare/"]
     assert durr_in >= 6, f"Expected >=6 inbound links to hongrun-vs-durr-dental.html, got {durr_in}"
     assert calc_in >= 6, f"Expected >=6 inbound links to calculator, got {calc_in}"
+    assert comp_in >= 6, f"Expected >=6 inbound links to /compare/, got {comp_in}"
+
+    # 9. Bidirectional hreflang return-tag verification
+    hreflang_clusters_checked = 0
+    for url_a, pairs_a in hreflang_map.items():
+        for lang_code, url_b in pairs_a.items():
+            if lang_code == "x-default":
+                assert url_b in hreflang_map, f"x-default target missing from site: {url_b}"
+                continue
+            assert url_b in hreflang_map, f"hreflang target missing from site: {url_a} -> ({lang_code}) {url_b}"
+            assert url_a in hreflang_map[url_b].values(), f"Missing return hreflang link: {url_b} does not link back to {url_a}"
+            hreflang_clusters_checked += 1
 
     assert cdn_polyfill_hits == 0
     assert blocking_css_hits == 0, f"Blocking CSS hits: {blocking_css_hits}"
@@ -170,9 +199,10 @@ def main():
     print(f"  - HTML pages audited: {len(htmls)}")
     print(f"  - Sitemap URLs verified: {len(sm_urls)}")
     print(f"  - JSON-LD blocks parsed cleanly: {jsonld_count}")
+    print(f"  - Bidirectional hreflang links verified: {hreflang_clusters_checked}")
     print(f"  - CDN polyfills: 0 | Blocking FA/GF CSS: 0 | Broken links: 0 | Missing assets: 0")
     print(f"  - §28/§29 compliance violations on new/edited pages: 0")
-    print(f"  - Inbound links -> hongrun-vs-durr-dental.html: {durr_in} | calculator: {calc_in}")
+    print(f"  - Inbound links -> compare hub: {comp_in} | hongrun-vs-durr-dental.html: {durr_in} | calculator: {calc_in}")
 
 
 if __name__ == "__main__":
