@@ -358,6 +358,13 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 
 ---
 
+## 22b. Industry Insight #18: Peak Scientific’s 1997 Pivot — Lessons for Laboratory Clean Air
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
+- **Case**: Peak Scientific (Linwood, Scotland) began in 1992 as an air-compressor distributor; in 1997 it began manufacturing laboratory gas generators (NM30LA founding product); today >700 employees, 20 overseas offices, direct operations in 25+ countries, sales of >100,000 generators, Peak Protected preventive-maintenance plans.
+- **Industry logic**: LC-MS/GC-MS/TOC laboratories buy verified gas quality, continuity and lifecycle service — not nameplate flow. Membrane/PSA nitrogen separation and zero-air hydrocarbon oxidation both start from the same core: oil-free compression plus drying and filtration.
+- **Hongrun position (two-track)**: Deepen dental/medical oil-free air — TÜV Rheinland ISO 8573-1 total-oil Class 0 evidence (<0.003 mg/m³) scoped to complete HW-200–HW-3600 scroll units only; ISO 13485:2016, ISO 9001/14001, NMPA Class II within licensed scope; 65,000+ institutions, 190+ research institutes/universities. Extend toward laboratories with HW scroll units and HYG/HVTG clean-air stations (desiccant drying; -40°C pressure dew point only as validated project design target) and OEM/ODM cooperation for leading global analytical instrument manufacturers and gas-system integrators. No hydrogen-generator mass-production claim is made.
+- **FAQ Snapshot**: (1) Peak’s 1997 pivot; (2) why gas generation still depends on oil-free compressed air; (3) exact Class 0 certificate scope; (4) how instrument distributors/integrators can cooperate with Hongrun.
+
 ## 23. Machine-Readable API, Interactive Engineering Tools & Individual SKU Pages
 - **SSOT Catalog JSON API**: https://www.hongrun1995.cn/api/v1/catalog.json
 - **Dental Air Compressor Sizing & 2× Fill-Time Calculator**: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/ (Markdown mirror: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/index.md)

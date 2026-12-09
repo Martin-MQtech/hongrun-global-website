@@ -44,7 +44,7 @@ def main():
     sm_root = ET.parse(ROOT / "sitemap.xml").getroot()
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     sm_urls = [el.text.strip() for el in sm_root.findall(".//s:loc", ns)]
-    assert len(sm_urls) == 73, f"Expected 73 sitemap URLs, got {len(sm_urls)}"
+    assert len(sm_urls) == 74, f"Expected 73 sitemap URLs, got {len(sm_urls)}"
     for u in sm_urls:
         lp = url_to_path(u)
         assert lp.exists(), f"Sitemap URL missing local file: {u} -> {lp}"
