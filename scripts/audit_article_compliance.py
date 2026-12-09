@@ -107,6 +107,8 @@ cn = html.split('id="chinese-version"', 1)[1] if 'id="chinese-version"' in html 
 chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and ('传奇，用数字说话' in cn if 'peak-scientific' in SLUG else '11,000' in cn))
 chk("C23 CN mirror: margin chart rendered", '<svg' in cn and ('复合增速约 16%' in cn if 'peak-scientific' in SLUG else '轻资产' in cn) and '完整图表见英文版' not in cn)
 chk("C24 CN mirror: byline CMD only", 'Martin Chen · CMD' in cn and '首席' not in cn)
+chk("C25 Validation map is a card grid (EN+CN)", html.count('class="vmap"') >= 2 and html.count('class="vcard"') >= 8)
+chk("C26 CN figures mirrored >= 7", cn.count('<figure') >= 7, f"n={cn.count('<figure')}")
 
 # ============ D. Site integration ============
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()

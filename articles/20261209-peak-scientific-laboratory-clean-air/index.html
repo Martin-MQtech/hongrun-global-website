@@ -442,6 +442,16 @@
 #main-content .rp .exh-body svg[viewBox="0 0 940 400"]{min-width:720px;}
 #main-content .rp .nw{white-space:nowrap;}
 #main-content .rp .exh-title{font-weight:700;color:#0f172a;font-size:1.02rem;margin:0 0 1.1em;line-height:1.55;}
+#main-content .rp .vmap{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1em;margin:0 0 1.1em;}
+#main-content .rp .vcard{border:1px solid #e2e8f0;border-radius:14px;padding:1.1em 1.2em 1em;background:#fff;display:flex;flex-direction:column;}
+#main-content .rp .vmaker{font-family:Oswald,'Noto Sans SC',sans-serif;font-size:1.12rem;font-weight:600;color:#0f172a;margin:0 0 .7em;line-height:1.3;}
+#main-content .rp .vimg{height:152px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#f8fafc 0%,#eef2f7 100%);border:1px solid #e8eef5;border-radius:10px;margin:0 0 .8em;}
+#main-content .rp .vimg img{max-height:132px;max-width:80%;width:auto;height:auto;object-fit:contain;}
+#main-content .rp .vmodels{display:flex;flex-wrap:wrap;gap:.4em;margin:0 0 .7em;}
+#main-content .rp .vmodels .nw{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:.3em .75em;font-size:.78rem;font-weight:600;color:#334155;}
+#main-content .rp .vshown{font-size:.72rem;color:#94a3b8;margin:auto 0 0;line-height:1.5;}
+#main-content .rp .vnote{font-size:.85rem;color:#475569;line-height:1.75;margin:0 0 .8em;max-width:none;}
+@media (max-width:640px){#main-content .rp .vmap{grid-template-columns:1fr;}}
 #main-content .rp table{width:100%;border-collapse:collapse;font-size:.85rem;line-height:1.6;margin:0;}
 #main-content .rp th{background:#0f172a;color:#fff;text-align:left;font-weight:600;padding:.7em .8em;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;}
 #main-content .rp td{border-bottom:1px solid #e2e8f0;padding:.7em .8em;vertical-align:top;color:#334155;}
@@ -729,16 +739,34 @@
     <span class="exh-tab">Exhibit F</span>
     <div class="exh-body">
       <p class="exh-title">The validation map — reported generator–instrument pairings</p>
-      <table><colgroup><col style="width:19%"/><col style="width:24%"/><col style="width:29%"/><col style="width:28%"/></colgroup>
-        <thead><tr><th>Instrument maker</th><th>Peak generators reported approved</th><th>What the approval covers</th><th>What it does not cover</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Agilent</strong></td><td><span class="nw">Genius XE 35</span>; <span class="nw">Genius XE 70</span></td><td rowspan="4">The pairing: a defined generator model supplying a defined instrument family, validated for the gas quality that instrument requires</td><td rowspan="4">It is not a product certificate; it does not transfer to other generator models; it is granted by the instrument maker and bound to model generations; the list is Peak-reported and not exhaustive</td></tr>
-          <tr><td><strong>Sciex</strong></td><td><span class="nw">Genius XE SCI 2</span>; <span class="nw">Infinity 1032</span></td></tr>
-          <tr><td><strong>Waters</strong></td><td><span class="nw">Genius SQ24</span>; <span class="nw">Solaris XE</span></td></tr>
-          <tr><td><strong>Thermo Fisher Scientific</strong></td><td><span class="nw">Genius XE</span>; <span class="nw">Solaris XE</span></td></tr>
-        </tbody>
-      </table>
-      <p class="src">Peak Scientific, "Choosing laboratory gas generators: How to decide" (2022, updated 2024), naming the pairings. Approvals are the instrument maker's grant; the structural reading of what they cover — and what they do not — is the author's analysis.</p>
+      <div class="vmap">
+        <div class="vcard">
+          <p class="vmaker">Agilent</p>
+          <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-xe35.webp" alt="Peak Scientific Genius XE 35 nitrogen generator" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+          <p class="vmodels"><span class="nw">Genius XE 35</span><span class="nw">Genius XE 70</span></p>
+          <p class="vshown">Shown: Genius XE 35</p>
+        </div>
+        <div class="vcard">
+          <p class="vmaker">Sciex</p>
+          <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-sci2.webp" alt="Peak Scientific Genius XE SCI 2 nitrogen generator" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+          <p class="vmodels"><span class="nw">Genius XE SCI 2</span><span class="nw">Infinity 1032</span></p>
+          <p class="vshown">Shown: Genius XE SCI 2</p>
+        </div>
+        <div class="vcard">
+          <p class="vmaker">Waters</p>
+          <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-solaris.webp" alt="Peak Scientific Solaris XE nitrogen generator" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+          <p class="vmodels"><span class="nw">Genius SQ24</span><span class="nw">Solaris XE</span></p>
+          <p class="vshown">Shown: Solaris XE</p>
+        </div>
+        <div class="vcard">
+          <p class="vmaker">Thermo Fisher Scientific</p>
+          <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-xe70.webp" alt="Peak Scientific Genius XE 70 nitrogen generator" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+          <p class="vmodels"><span class="nw">Genius XE</span><span class="nw">Solaris XE</span></p>
+          <p class="vshown">Shown: Genius XE 70</p>
+        </div>
+      </div>
+      <p class="vnote"><strong>What the approval covers:</strong> the pairing itself — a defined generator model supplying a defined instrument family, validated for the gas quality that instrument requires. <strong>What it does not cover:</strong> it is not a product certificate; it does not transfer to other generator models; it is granted by the instrument maker and bound to model generations; the list is Peak-reported and not exhaustive.</p>
+      <p class="src">Peak Scientific, "Choosing laboratory gas generators: How to decide" (2022, updated 2024), naming the pairings; product images Peak Scientific (peakscientific.com), each captioned with the model shown. Approvals are the instrument maker's grant; the structural reading of what they cover — and what they do not — is the author's analysis.</p>
     </div>
   </div>
 
@@ -1122,6 +1150,13 @@
       </div>
     </div>
 
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-01-peak-inside-case-cn.webp"
+           alt="Peak Scientific Genius 氮气发生器内部结构中文标注图——压缩机、膜分离与控制集成于一体"
+           width="1920" height="1080" decoding="async"/>
+      <figcaption><span><strong>一体化机柜内部。</strong>压缩机、膜分离与控制共用一个机柜——正是这套架构让实验室不再依赖厂房气源。本案的商业对象是这种集成，而非那层膜。图：Peak Scientific（peakscientific.com），参考案例使用；中文标注为本文翻译。</span><span class="fig">FIG.01</span></figcaption>
+    </figure>
+
     <div class="legend not-prose">
       <p class="lg-kicker">传奇，用数字说话</p>
       <div class="lg-grid">
@@ -1185,6 +1220,13 @@
 
     <p>1997 年，公司注册制造气体发生器，厂址在格拉斯哥附近的 Inchinnan——一座 1 万平方英尺的厂房，至今仍是总部。早期的账本很薄：到 2005 年开设首家海外公司时，Peak 营收达到 500 万英镑，全球员工刚过 50 人。而 2023 财年的财报显示 7,680 万英镑——不到二十年约 15 倍的增长，一条管理学界所说的「隐形冠军」（hidden champion）的复利曲线：把一个窄赛道做透，做到更广阔的市场几乎没听过它的名字，而每一间色谱实验室都对它耳熟能详。</p>
 
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-07-peak-staff-case.webp"
+           alt="Peak Scientific 员工——这家苏格兰气体发生器公司背后的团队"
+           width="1920" height="1080" loading="lazy" decoding="async"/>
+      <figcaption><span><strong>案例中「人」的维度。</strong>分销业务的生死取决于员工从客户那里听到了什么；Peak 后来的直营服务体系把这种倾听制度化。图：Peak Scientific（peakscientific.com），参考案例使用。</span><span class="fig">FIG.02</span></figcaption>
+    </figure>
+
     <p>分销商能看见制造商组织架构看不见的东西：装机基数、故障模式、规格与现场之间的落差。服务实验室的空压机经销商会看到：为车间而非仪器选型的压缩机；油与水出现在从未有人采样过的用气点；把气体当设施公用事业对待、直到某天仪器数据不再可信的实验室。分销商还看得到发票——不是压缩机的价格，而是上门服务的成本、停机的成本、重跑的成本。</p>
 
     <p>从这个观察点出发，就是整个案例赖以成立的那句话：<strong>实验室的痛点不是压缩机的价格，甚至不是气体的价格，而是数据的可信度。</strong>一次无效运行——污染损失的一整个序列、水分降解的色谱柱、油污堵塞的离子源——比订单上任何设备都贵。谁控制了仪器入口处的气体质量，谁就控制了实验室真正恐惧的那个变量。1992 年，Peak 分销「制造空气」的机器；1997 年，它决定制造「控制空气变成什么」的产品。</p>
@@ -1193,6 +1235,13 @@
     <p class="dek">1997 年的一个决定，把公司从压缩机推车搬到了仪器入口；2004 年的第二个决定，为接下来十年买了单。</p>
 
     <p class="cap">1997 年，Peak Scientific 转型为实验室气体发生器制造商。开山产品 <a href="/news.html?tag=nm30la" title="NM30LA 相关文章">NM30LA</a> 是一台膜分离氮气发生器——今天 <a href="/news.html?tag=genius-xe" title="Genius XE 相关文章">Genius 系列</a>的直接祖先。这段年表有一个值得诚实标注的脚注，因为它在后文会成为证据：Peak 的两套官方史料对 NM30LA 的上市年份相差一年——Scientific 时间线记为 1997 年，集团官方故事与 20 周年回顾记为 1998 年。本文两说并列。一家敢于同时发布两个「创业年份」的公司，是一家增长跑赢了档案管理的公司——这比大多数「关于我们」页面承认的状况更普遍，也为任何审阅供应商 headline 数字的人提供了一记警钟。</p>
+
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-03-peak-genius-case.webp"
+           alt="Peak Scientific Genius XE 氮气发生器——源自开山产品 NM30LA 的产品线"
+           width="1920" height="1920" loading="lazy" decoding="async"/>
+      <figcaption><span><strong>转型造就的产品线。</strong>Genius 系列直接源自开山的 NM30LA 膜分离氮气发生器；XE 世代为单仪器与多仪器 LC-MS 分别提供最高 35 与 70 升/分钟的规格。图：Peak Scientific（peakscientific.com），参考案例使用。</span><span class="fig">FIG.03</span></figcaption>
+    </figure>
 
     <p>这不是多元化，而是针对一个具体痛点的纵向一体化。1997 年一位空压机经销商面前有三条路。<strong>其一</strong>，深耕分销：稳定，但毛利被压缩，客户关系最终属于工厂。<strong>其二</strong>，进入瓶装气供应：资本重，且要在工业气体巨头的主场——物流——正面作战。<strong>其三</strong>，向上游走，制造气体发生器：掌握仪器入口处的规格权，赚取经常性服务收入，并且站在仪器厂商「旁边」而非「底下」。第三条路的风险调整后结构最好。顺带说一句，今天任何实验室气源专家评估自己时，算的也是同一笔账。</p>
 
@@ -1270,20 +1319,45 @@
 
     <p class="cap">Peak 决定性的资产不是分离物理——膜和碳分子筛谁都买得到。真正的资产是横在制气机与仪器之间的<strong>验证生态</strong>，以及站在制气机身后的<strong>服务机器</strong>。Peak 声称其发生器「已获所有主流 LC-MS 仪器制造商验证与批准」，并点名了配对关系：<a href="/news.html?tag=agilent" title="Agilent 相关文章">Agilent</a> 批准 Genius XE 35 与 XE 70；<a href="/news.html?tag=sciex" title="Sciex 相关文章">Sciex</a> 批准 Genius XE SCI 2 与 Infinity 1032；<a href="/news.html?tag=waters" title="Waters 相关文章">Waters</a> 批准 Genius SQ24 与 Solaris XE；<a href="/news.html?tag=thermo-fisher" title="Thermo Fisher 相关文章">Thermo Fisher Scientific</a> 批准 Genius XE 与 Solaris XE。与其把它读作炫耀，不如把它读作一张市场地图——它标出了实验室里采购决定权真正坐在哪里。</p>
 
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-04-peak-lab-scene.webp"
+           alt="Peak Scientific 实验室场景——验证生态所服务的用户环境"
+           width="1920" height="1080" loading="lazy" decoding="async"/>
+      <figcaption><span><strong>用户场景。</strong>验证授予的对象是「发生器–仪器」配对，因为实验室的数据取决于配对，而不是那台盒子。图：Peak Scientific（peakscientific.com），参考案例使用。</span><span class="fig">FIG.04</span></figcaption>
+    </figure>
+
     <div class="exh">
       <span class="exh-tab">展品 F（中文版）</span>
       <div class="exh-body">
         <p class="exh-title">验证地图——Peak 公布的「发生器–仪器」配对</p>
-        <table><colgroup><col style="width:19%"/><col style="width:24%"/><col style="width:29%"/><col style="width:28%"/></colgroup>
-          <thead><tr><th>仪器厂商</th><th>Peak 公布的获批发生器</th><th>验证覆盖什么</th><th>不覆盖什么</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Agilent</strong></td><td><span class="nw">Genius XE 35</span>；<span class="nw">Genius XE 70</span></td><td rowspan="4">「配对」本身：某一确定型号发生器向某一确定仪器家族供气，且气体质量满足该仪器要求</td><td rowspan="4">不是产品证书；不转移到其他发生器型号；由仪器厂商授予、随型号世代绑定；名单为 Peak 自述且非穷尽</td></tr>
-            <tr><td><strong>Sciex</strong></td><td><span class="nw">Genius XE SCI 2</span>；<span class="nw">Infinity 1032</span></td></tr>
-            <tr><td><strong>Waters</strong></td><td><span class="nw">Genius SQ24</span>；<span class="nw">Solaris XE</span></td></tr>
-            <tr><td><strong>Thermo Fisher Scientific</strong></td><td><span class="nw">Genius XE</span>；<span class="nw">Solaris XE</span></td></tr>
-          </tbody>
-        </table>
-        <p class="src">Peak Scientific 选购指南（2022 年发布、2024 年更新），配对关系为 Peak 公布；对「覆盖/不覆盖」的结构性解读为作者分析。</p>
+        <div class="vmap">
+          <div class="vcard">
+            <p class="vmaker">Agilent</p>
+            <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-xe35.webp" alt="Peak Scientific Genius XE 35 氮气发生器" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+            <p class="vmodels"><span class="nw">Genius XE 35</span><span class="nw">Genius XE 70</span></p>
+            <p class="vshown">图为 Genius XE 35</p>
+          </div>
+          <div class="vcard">
+            <p class="vmaker">Sciex</p>
+            <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-sci2.webp" alt="Peak Scientific Genius XE SCI 2 氮气发生器" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+            <p class="vmodels"><span class="nw">Genius XE SCI 2</span><span class="nw">Infinity 1032</span></p>
+            <p class="vshown">图为 Genius XE SCI 2</p>
+          </div>
+          <div class="vcard">
+            <p class="vmaker">Waters</p>
+            <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-solaris.webp" alt="Peak Scientific Solaris XE 氮气发生器" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+            <p class="vmodels"><span class="nw">Genius SQ24</span><span class="nw">Solaris XE</span></p>
+            <p class="vshown">图为 Solaris XE</p>
+          </div>
+          <div class="vcard">
+            <p class="vmaker">Thermo Fisher Scientific</p>
+            <div class="vimg"><img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-model-xe70.webp" alt="Peak Scientific Genius XE 70 氮气发生器" width="1400" height="1400" loading="lazy" decoding="async"/></div>
+            <p class="vmodels"><span class="nw">Genius XE</span><span class="nw">Solaris XE</span></p>
+            <p class="vshown">图为 Genius XE 70</p>
+          </div>
+        </div>
+        <p class="vnote"><strong>验证覆盖什么：</strong>「配对」本身——某一确定型号发生器向某一确定仪器家族供气，且气体质量满足该仪器要求。<strong>不覆盖什么：</strong>不是产品证书；不转移到其他发生器型号；由仪器厂商授予、随型号世代绑定；名单为 Peak 自述且非穷尽。</p>
+        <p class="src">Peak Scientific 选购指南（2022 年发布、2024 年更新），配对关系为 Peak 公布；产品图来自 Peak Scientific（peakscientific.com），图注标明所示型号。对「覆盖/不覆盖」的结构性解读为作者分析。</p>
       </div>
     </div>
 
@@ -1363,6 +1437,13 @@
 
     <p>年金叠在一张直营版图上。Peak 在 20 多个国家通过自有机构销售与服务，集团口径另有 25+ 国家的直营业务。直营很贵，Peak 的历史也说明了为什么仍然选择它：直属工程师拥有验证关系、捕获服务年金，并把一线情报反馈回产品设计。成本面同样结构性：直营服务需要仪器密度才能自负盈亏，因此版图聚集在实验室聚集的地方——北美、欧洲、印度、中国——而更稀薄的市场通过伙伴覆盖。「直营承诺」与「密度经济」之间的这种张力不是模式的失败，而是模式的边界条件，也解释了集团后来为什么不断收购能共用同一张服务网络的相邻品类。</p>
 
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-08-peak-offices-map.webp"
+           alt="Peak Scientific 全球办公室与服务网络地图——服务年金背后的直营版图"
+           width="1920" height="1272" loading="lazy" decoding="async"/>
+      <figcaption><span><strong>直营版图。</strong>20 多个国家的办公室与贴近装机基量的服务工程师：既让响应时间的承诺可信，也构成了要求密度的成本结构。图：Peak Scientific（peakscientific.com），参考案例使用。</span><span class="fig">FIG.05</span></figcaption>
+    </figure>
+
     <p>模式没有停下。2024 年，Peak 的母公司 Dusty TLP 收购 <a href="/news.html?tag=noblegen" title="Noblegen 相关文章">Noblegen Cryogenics</a>，把液氮制取并入集团，同时保留该品牌的独立运营。同年，Peak 自述 Genius 系列成为首个获得 <a href="/news.html?tag=act-ecolabel" title="ACT 环保标签相关文章">ACT 环保标签</a>的实验室氮气发生器，发布经独立验证的环境影响数据。两步棋读法相同：品类完整性拓宽可服务的实验室；经过验证的可持续性，恰好在采购团队开始提问的时候，加上了第二层验证。</p>
 
     <h2 class="rp-h"><span class="no">06 · 账本</span>优点与短板：一本诚实的账</h2>
@@ -1420,7 +1501,21 @@
       </div>
     </div>
 
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-05-hongrun-factory.webp"
+           alt="宏润淄博压缩机制造基地——三十年医用与洁净空气压缩机制造"
+           width="1920" height="1080" loading="lazy" decoding="async"/>
+      <figcaption><span><strong>制造底盘。</strong>淄博三十年无油压缩机制造——上述证据点背后的物理层。图：宏润。</span><span class="fig">FIG.06</span></figcaption>
+    </figure>
+
     <p>双轨战略从证据中推出，而且顺序是刻意的。<strong>轨道一：深挖口腔基本盘。</strong>HY 家族、齿科分销网络、装机基数及其背后的服务关系——这是为其他一切出资的业务，并且持续加深：更多型号、更多验证、更多市场。<strong>轨道二：向洁净气源拓展。</strong>洁净气源比实验室更宽：医院病房、医用中心供气与实验室同属气源场景，处在同一级能力阶梯上——底部是二类医疗器械的要求，更高处是实验室级的纯度与可靠性要求。实验室是其高端代表，不是一个另行开凿的行业。进入载体是压缩空气核心——无油涡旋压缩加 <a href="/products-cleanair.html" title="HYG/HVTG 洁净空气站">HYG/HVTG</a> 干燥过滤，医院场景由 <a href="/products-hospital.html" title="HW/HBG 涡旋与医院中心供气">HW/HBG</a> 中心供气系统覆盖——以 OEM/ODM 伙伴身份供给医院、实验室、仪器厂商与气体系统集成商，压力露点与过滤按项目验证、冗余按项目设计。宏润通过经销商与 OEM 伙伴来长这条轨道，而不是自建二十国直营网络：Peak 的案例已经标出直营密度的价签；宏润这个体量的制造商，通过已握有实验室关系的伙伴，同样能建立客户亲和。</p>
+
+    <figure>
+      <img src="/articles/20261209-peak-scientific-laboratory-clean-air/20261209-figure-02-hyg-clean-air.webp"
+           alt="宏润 HYG-1000 实验室洁净空气站——无油涡旋压缩与干燥过滤一体"
+           width="1920" height="1080" loading="lazy" decoding="async"/>
+      <figcaption><span><strong>洁净气源的入口载体。</strong>HYG-1000 洁净空气站：无油涡旋压缩、干燥与过滤集成一站——实验室场景的压缩空气核心，洁净气源阶梯上的一级。图：宏润。</span><span class="fig">FIG.07</span></figcaption>
+    </figure>
 
     <div class="close-panel">
       <span class="no">结语判断</span>
