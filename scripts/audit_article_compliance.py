@@ -97,6 +97,7 @@ chk("C17 Keyword links total >= 55", html.count('href="/news.html?tag=') >= 55, 
 chk("C18 No public corrections log", 'Corrections' not in html and '更正记录' not in html)
 chk("C19 Sources & Method present", 'Sources &amp; Method' in html and '来源与方法' in html)
 chk("C20 Semantic tables >= 8", html.count('<table') >= 8, f"tables={html.count('<table')}")
+chk("C21 Legend band + margin chart", 'class="legend' in html and 'lg-grid' in html and '76.8' in html and 'The compounding curve' in html)
 
 # ============ D. Site integration ============
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
