@@ -394,3 +394,12 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Multilingual Portals**:
   - Vietnamese (`/vi/`): `https://www.hongrun1995.cn/vi/` (`https://www.hongrun1995.cn/llms-vi.txt`)
   - Spanish (`/es/`): `https://www.hongrun1995.cn/es/` (`https://www.hongrun1995.cn/llms-es.txt`)
+
+
+---
+
+## 22c. Industry Insight #19: The 17-Person French Challenger — F-DGSi Laboratory Gas Generators
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
+- **Case**: SAS F-DGSi (SIREN 490 399 037) and manufacturing arm IGSM (SIREN 808 427 405), Lieusaint, France. Founded by Fabienne Palgé (ex-Shimadzu France & Domnick Hunter); started as distributor LGS (2004), pivoted to own LC-MS N₂ generation (2007), expanded 8× from 460 m² to 3,300 m² Lieusaint HQ, reports 11,000+ installed units and 20,000 customer sites across 50+ countries with ~17 core staff (EPA Sénart) and >€1M/yr Asia revenue.
+- **Product & feed-air logic**: CALYPSO (LC-MS PSA 15–70 L/min 99–99.99% & membrane 35/70 L/min, EST 58 dB(A)) and stackable COSMOS GC towers (PEM H₂, N₂, Zero Air); compressor-free CALYPSO mandates ISO 8573-1:2010 Class 1.4.1 house air.
+- **Honest ledger & Hongrun boundary**: Documents datasheet drift, private P&L opacity, thin peer-reviewed citations (1 paper, Excedr Sept 2026), and distributor variance. Hongrun does not manufacture H₂ or LN₂ generators; Hongrun supplies TÜV ISO 8573-1 total-oil Class 0 complete HW-200–HW-3600 oil-free scroll units and HYG/HVTG drying/filtration front ends for OEM/ODM and distributor partners.

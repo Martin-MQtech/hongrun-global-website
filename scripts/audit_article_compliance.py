@@ -89,7 +89,8 @@ chk("C11 Share matrix global (EN end)", 'article-share-matrix' in html and 'Glob
 chk("C12 Share matrix domestic (CN end)", 'article-share-matrix-cn' in html and all(x in html for x in ['fa-weixin','fa-bilibili','fa-weibo','fa-zhihu','fa-tiktok']))
 chk("C13 Inline hex colors (no dynamic bg classes)", 'style="background-color: #07C160' in html and 'bg-[#07C160]' not in html)
 chk("C14 WeChat modal + QR", 'wechat-share-modal' in html and 'qrserver.com' in html and 'openWechatShareModal' in html)
-chk("C15 Hero tag band -> keyword hubs", html.count('href="/news.html?tag=') >= 8 and '#PeakScientific' in html and '#MembraneVsPSA' in html)
+c15_ok = html.count('href="/news.html?tag=') >= 8 and (('#PeakScientific' in html and '#MembraneVsPSA' in html) if 'peak-scientific' in SLUG else ('#F-DGSi' in html and '#LaboratoryCleanAir' in html))
+chk("C15 Hero tag band -> keyword hubs", c15_ok)
 hub = html[html.find('id="topic-tags"'):html.find('</div>', html.find('id="topic-tags"'))]
 chk("C16 Taxonomy hub >= 20 tags", 'taxonomy-hub' in html and hub.count('href="/news.html?tag=') >= 20, f"hubTags={hub.count('href=\"/news.html?tag=')}")
 
@@ -98,12 +99,13 @@ chk("C17 Keyword links total >= 55", html.count('href="/news.html?tag=') >= 55, 
 chk("C18 No public corrections log", 'Corrections' not in html and '更正记录' not in html)
 chk("C19 Sources & Method present", 'Sources &amp; Method' in html and '来源与方法' in html)
 chk("C20 Semantic tables >= 8", html.count('<table') >= 8, f"tables={html.count('<table')}")
-chk("C21 Legend band + margin chart", 'class="legend' in html and 'lg-grid' in html and '76.8' in html and 'The compounding curve' in html)
+c21_ok = 'class="legend' in html and 'lg-grid' in html and (('76.8' in html and 'The compounding curve' in html) if 'peak-scientific' in SLUG else ('11,000' in html and '<svg' in html))
+chk("C21 Legend band + margin chart", c21_ok)
 
 # Chinese mirror — C21 only reads English markers, so the CN half can drift silently.
 cn = html.split('id="chinese-version"', 1)[1] if 'id="chinese-version"' in html else ""
-chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and '传奇，用数字说话' in cn)
-chk("C23 CN mirror: margin chart rendered", '<svg' in cn and '复合增速约 16%' in cn and '完整图表见英文版' not in cn)
+chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and ('传奇，用数字说话' in cn if 'peak-scientific' in SLUG else '11,000' in cn))
+chk("C23 CN mirror: margin chart rendered", '<svg' in cn and ('复合增速约 16%' in cn if 'peak-scientific' in SLUG else '轻资产' in cn) and '完整图表见英文版' not in cn)
 chk("C24 CN mirror: byline CMD only", 'Martin Chen · CMD' in cn and '首席' not in cn)
 
 # ============ D. Site integration ============
@@ -114,9 +116,9 @@ chk("D2 News card present", SLUG in news)
 chk("D3 News cards tagged (data-tags)", news.count('data-tags="') >= 18, f"n={news.count('data-tags=')}")
 chk("D4 News ?tag= filter live", 'Keyword aggregation filter' in news and 'tag-filter-status' in news)
 llms = open(os.path.join(ROOT, "llms.txt"), encoding="utf-8").read()
-chk("D5 llms.txt item", "Industry Insight #18" in llms)
+chk("D5 llms.txt item", ("Industry Insight #18" if 'peak-scientific' in SLUG else "Industry Insight #19") in llms)
 llmsf = open(os.path.join(ROOT, "llms-full.txt"), encoding="utf-8").read()
-chk("D6 llms-full item", "22b. Industry Insight #18" in llmsf)
+chk("D6 llms-full item", ("22b. Industry Insight #18" if 'peak-scientific' in SLUG else "22c. Industry Insight #19") in llmsf)
 hrefs = set(re.findall(r'href="(/[^"#]+?\.html?)"', html)) | set(re.findall(r'href="(\.\./\.\./[^"#]+?\.html)"', html))
 broken = []
 for x in hrefs:

@@ -124,6 +124,9 @@
 18. **[Industry Insight #18] Peak Scientific’s 1997 Pivot: Lessons for Laboratory Clean Air**
     - URL: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
     - Topics: Peak Scientific’s move from air-compressor distribution (Linwood, 1992) to laboratory gas generation (1997, NM30LA), >700 employees / 20 overseas offices / >100,000 generators and Peak Protected services; why LC-MS/GC-MS laboratories redefine oil-free air value (verified purity, continuity, lifecycle cost); the shared oil-free compression + drying + filtration core behind membrane/PSA nitrogen and zero-air systems; Hongrun’s two-track path — deepening dental/medical clean air (TÜV total-oil Class 0 for complete HW-200–HW-3600 only, ISO 13485:2016, NMPA Class II) while extending toward laboratory HYG/HVTG clean air and OEM/ODM cooperation with analytical instrument manufacturers and gas integrators.
+19. **[Industry Insight #19] The 17-Person French Challenger: How F-DGSi Built an 11,000-Unit Global Footprint**
+    - URL: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
+    - Topics: F-DGSi (SAS F-DGSi & IGSM, Lieusaint, France) asset-light distributor model (~17 core staff, 3,300 m² HQ, 11,000+ units across 50+ countries), CALYPSO LC-MS nitrogen & COSMOS stackable GC towers, ISO 8573-1:2010 Class 1.4.1 inlet requirements, four documented shortcomings (datasheet drift, private P&L opacity, thin academic trail, distributor variance), and Hongrun's OEM/distributor clean-air roadmap.
 
 ---
 
