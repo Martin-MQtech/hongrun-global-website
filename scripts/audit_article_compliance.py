@@ -99,6 +99,12 @@ chk("C19 Sources & Method present", 'Sources &amp; Method' in html and '来源�
 chk("C20 Semantic tables >= 8", html.count('<table') >= 8, f"tables={html.count('<table')}")
 chk("C21 Legend band + margin chart", 'class="legend' in html and 'lg-grid' in html and '76.8' in html and 'The compounding curve' in html)
 
+# Chinese mirror — C21 only reads English markers, so the CN half can drift silently.
+cn = html.split('id="chinese-version"', 1)[1] if 'id="chinese-version"' in html else ""
+chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and '传奇，用数字说话' in cn)
+chk("C23 CN mirror: margin chart rendered", '<svg' in cn and '复合增速约 16%' in cn and '完整图表见英文版' not in cn)
+chk("C24 CN mirror: byline CMD only", 'Martin Chen · CMD' in cn and '首席' not in cn)
+
 # ============ D. Site integration ============
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
 chk("D1 Sitemap has article", SLUG in sm)
