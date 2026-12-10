@@ -1,0 +1,562 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-07",
+  "comparisons": [
+    {
+      "slug": "compare/hongrun-vs-cattani",
+      "url_path": "/compare/hongrun-vs-cattani/",
+      "competitor": "Cattani (AC / Turbo-Smart)",
+      "title": "Hongrun vs. Cattani: Dental Compressor & Suction Comparison",
+      "meta_description": "Neutral engineering comparison between Hongrun HY/HVS systems and Cattani AC/Turbo-Smart units across separation design, air quality docs, redundancy, and service.",
+      "h1": "Hongrun vs. Cattani: Dental Air & Suction Engineering Comparison",
+      "badge": "BOFU Comparison · Dental Air & Vacuum",
+      "question_h2": "How do Hongrun HY/HVS systems compare with Cattani compressors and suction units?",
+      "direct_answer": "Both Hongrun and Cattani supply medical-grade oil-free dental compressors and centralized suction plants, so procurement should compare exact supplied models rather than brand slogans. Evaluate model-specific vacuum curves, two-stage cyclone separation, receiver capacity, one-head-out air reserve, local spare-parts availability, and written warranty certificates.",
+      "rows": [
+        ["Air Purity & Scope", "Oil-free wobble-piston HY series (model-specific docs); TÜV total-oil Class 0 (<0.003 mg/m³) applies only to complete HW-200–HW-3600 scroll units", "Compare exact Cattani AC model air-quality and filtration documentation"],
+        ["Suction Architecture", "HVS-1 to HVS-50 centrifugal vacuum with two-stage dynamic separation; project-validated flow & aerosol control", "Cattani Turbo-Smart variable-frequency semi-dry suction; verify project vacuum curve"],
+        ["Multi-Chair Redundancy", "HYTG-300 (400 L/min, ~200 L/min one-head-out); HYT-400 (600 L/min, ~400 L/min one-head-out)", "Compare twin/multi-cylinder Cattani configurations on remaining degraded capacity"],
+        ["Wear & Maintenance", "Self-lubricating PTFE sealing components; inspect via 2× fill-time check and model manual", "Compare manufacturer service intervals, amalgam separator requirements, and kit pricing"],
+        ["OEM & Voltage Options", "220V / 380V, 50Hz / 60Hz custom voltage, private label & container/sample quotes", "Verify regional distributor channel, voltage variant, and written warranty certificate"]
+      ],
+      "faqs": [
+        {"q": "Which Hongrun suction models should clinics compare against Cattani semi-dry units?", "a": "Compare HVS-3 (1.5 kW, <69 dB), HVS-5 (1.9 kW, <76 dB), or HVS-10 (3.3 kW, <76 dB) for multi-chair clinics, and HVS-15/25/30 for hospital central suction, always validating against calculated clinic suction flow and pipe friction losses."},
+        {"q": "Does Hongrun guarantee zero water use or zero clogging in HVS suction?", "a": "No. Two-stage dynamic separation helps reduce liquid carryover and clogging risk, but water use, drainage, separation performance, and aerosol control depend on the selected model, accessories, and site installation."},
+        {"q": "Can distributors source both air and suction from one OEM?", "a": "Yes. Hongrun supplies oil-free compressors (HY/HYT/HW), HVS suction units, HYG/HVTG clean air stations, HRC water systems, and bare ZB/4V pump heads under unified ISO 13485:2016 manufacturing."}
+      ],
+      "links": [
+        {"label": "HVS-5 Central Suction", "url": "/products/hvs-5/"},
+        {"label": "HYTG-300 Compressor", "url": "/products/hytg-300/"},
+        {"label": "Hongrun vs. Dürr Dental", "url": "/hongrun-vs-durr-dental.html"}
+      ]
+    },
+    {
+      "slug": "compare/hongrun-vs-ekom",
+      "url_path": "/compare/hongrun-vs-ekom/",
+      "competitor": "EKOM (DK50 Series)",
+      "title": "Hongrun vs. EKOM: Oil-Free Dental Compressor Comparison",
+      "meta_description": "Objective comparison of Hongrun HY/HYT dental compressors vs. EKOM DK50 systems across receiver buffer (38L vs 24L), drying options, acoustics, and OEM support.",
+      "h1": "Hongrun vs. EKOM: Dental Compressor Engineering Comparison",
+      "badge": "BOFU Comparison · European & Global Clinics",
+      "question_h2": "What engineering criteria distinguish Hongrun HY/HYT compressors from EKOM DK50 units?",
+      "direct_answer": "When evaluating Hongrun HY/HYT series alongside EKOM DK50 compressors, focus on verified free-air delivery at working pressure, nominal tank buffer (Hongrun HY-200 includes a standard 38L tank, +58.3% nominal storage over 24L), dryer dew-point validation, cabinet acoustic test conditions, and spare-parts lead times.",
+      "rows": [
+        ["1–2 Chair Standard Tank", "HY-200: 0.75 kW, 150 L/min, standard 38L tank (24L/32L OEM options)", "Compare EKOM DK50 Plus / 2V tank volume and cut-in/cut-out duty cycle"],
+        ["2–3 Chair Footprint", "HY-300: 1.1 kW, ZB300, 200 L/min, 50L vertical tank (450×450×880 mm)", "Compare footprint, ventilation clearance, and published dB(A) test conditions"],
+        ["Twin-Head Redundancy", "HYTG-300 (400 L/min, ~200 L/min one-head-out); HYT-400 (600 L/min, ~400 L/min one-head-out)", "Compare twin-aggregate DK50 models on degraded-mode flow for 4–8 chairs"],
+        ["Air Purity Evidence", "Model-specific HY test docs; TÜV Class 0 (<0.003 mg/m³) covers complete HW-200–HW-3600 scroll units", "Compare exact model test reports for total oil, particles, and pressure dew point"],
+        ["Sealing & Spares", "Self-lubricating PTFE sealing components; 2× fill-time preventive diagnostic SOP", "Compare piston-ring replacement kits, local dealer stock, and written warranty terms"]
+      ],
+      "faqs": [
+        {"q": "Why does receiver volume (38L vs. 24L) matter for 1–2 chair dental clinics?", "a": "At the same cut-in/cut-out pressure band, a 38L receiver provides 58.3% more nominal air storage than a 24L tank. Actual motor starts per hour and heat buildup still depend on clinical air demand, pressure settings, and ventilation."},
+        {"q": "Are noise levels universally lower on cabinet compressors?", "a": "No. Acoustic ratings depend on the exact model, enclosure configuration, test distance, room acoustics, and vibration isolation. Always compare published dB(A) values under equivalent test conditions."}
+      ],
+      "links": [
+        {"label": "HY-200 (38L Standard)", "url": "/products/hy-200/"},
+        {"label": "HY-300 (50L Tank)", "url": "/products/hy-300/"},
+        {"label": "Dental Sizing Calculator", "url": "/tools/dental-air-compressor-calculator/"}
+      ]
+    },
+    {
+      "slug": "compare/hongrun-vs-air-techniques",
+      "url_path": "/compare/hongrun-vs-air-techniques/",
+      "competitor": "Air Techniques (AirStar / Mojave)",
+      "title": "Hongrun vs. Air Techniques: Dental Air & Vacuum Comparison",
+      "meta_description": "Compare Hongrun HY/HYT/HVS systems against Air Techniques AirStar and Mojave across 60Hz electrical specs, one-head-out capacity, drying, and project TCO.",
+      "h1": "Hongrun vs. Air Techniques: Clinic Air & Vacuum Comparison",
+      "badge": "BOFU Comparison · Americas & 60Hz Markets",
+      "question_h2": "How should buyers compare Hongrun HY/HYT/HVS systems with Air Techniques AirStar and Mojave?",
+      "direct_answer": "Comparing Hongrun and Air Techniques requires matching exact regional electrical specs (110V/220V/380V, 50/60Hz), multi-head degraded-mode airflow, desiccant dryer performance under local ambient humidity, and five-year quoted lifecycle costs including filters, PTFE sealing parts, and dealer dispatch commitments.",
+      "rows": [
+        ["Electrical Compatibility", "Standard 220V/380V 50Hz plus OEM/ODM custom 110V–240V / 60Hz build options", "Native North American 115V/208–230V 60Hz line; confirm voltage per region"],
+        ["Multi-Head Sizing", "HYTG-300 (400 L/min, ~200 L/min degraded); HYT-400 (600 L/min, ~400 L/min degraded)", "Compare AirStar multi-head ratings in CFM @ 80 PSI (use our L/min ↔ CFM tool)"],
+        ["Dryer & Dew Point", "Model-configured desiccant/refrigerated drying; verify PDP against inlet & flow", "Compare membrane/desiccant dryer specs and purge-air losses at operating load"],
+        ["Dental Vacuum", "HVS-1 to HVS-50 centrifugal vacuum with two-stage separation (model curve verified)", "Compare Mojave dry-vacuum / liquid-ring configurations against clinic pipe run"],
+        ["Total Cost of Ownership", "Compare factory-direct/distributor quote, spares kit pricing, and written warranty", "Compare North American dealer pricing, installation, and service contract costs"]
+      ],
+      "faqs": [
+        {"q": "How do I convert Air Techniques CFM specs to Hongrun L/min specs?", "a": "Multiply CFM by 28.3168 to obtain L/min at the stated reference pressure. You can use the free unit converter on our Dental Air Compressor Sizing Calculator page."},
+        {"q": "Can Hongrun build 60Hz voltage variants for Latin America and North America?", "a": "Yes. Custom OEM/ODM voltage and frequency configurations (including 60Hz grids) are quoted and confirmed per order and regional compliance documentation."}
+      ],
+      "links": [
+        {"label": "CFM ↔ L/min Calculator", "url": "/tools/dental-air-compressor-calculator/"},
+        {"label": "HYT-400 (600 L/min)", "url": "/products/hyt-400/"},
+        {"label": "Spanish Guide (/es/)", "url": "/es/"}
+      ]
+    },
+    {
+      "slug": "compare/hongrun-vs-greeloy",
+      "url_path": "/compare/hongrun-vs-greeloy/",
+      "competitor": "Greeloy (GA / GS Series)",
+      "title": "Hongrun vs. Greeloy: Chinese Medical Compressor Comparison",
+      "meta_description": "Technical comparison between Hongrun Technology and Greeloy across ISO 13485 QMS, NMPA Class II registration, complete-unit scroll Class 0 docs, and OEM engineering.",
+      "h1": "Hongrun vs. Greeloy: Medical Air Compressor Manufacturer Comparison",
+      "badge": "BOFU Comparison · OEM & Distributor Sourcing",
+      "question_h2": "What should medical distributors verify when comparing Hongrun Technology and Greeloy?",
+      "direct_answer": "Global OEM buyers comparing Hongrun (established 1995 in Zibo, Shandong) and Greeloy should audit medical device registration scope, ISO 13485:2016 certification boundaries, complete-unit air-purity test reports, multi-head redundancy options (HYT-400/500), and whether pump heads and tanks are manufactured in-house.",
+      "rows": [
+        ["Company Heritage", "Founded Nov 1995 in Zibo, Shandong; 30+ years dedicated oil-free medical air & vacuum R&D", "Compare corporate founding history, factory audit records, and R&D scope"],
+        ["Quality & Medical Scope", "ISO 13485:2016 (Cert 381210185R1M) & NMPA Class II Medical Device license within scope", "Request and verify exact ISO 13485 certificate scope and medical device registry"],
+        ["TÜV Class 0 Evidence", "TÜV AK 50528335 0001 (<0.003 mg/m³ total oil) verified for complete HW-200–HW-3600 scroll units", "Verify whether any cited Class 0 report covers complete units or only bare components"],
+        ["Product Breadth", "HY/HYT piston, HW/HBG scroll, HVS suction (1–50), HYG clean air, HRC water, ZB/4V bare heads", "Compare catalog breadth across dental clinics, hospital central gas, and CSSD water"],
+        ["Distributor Support", "Model-specific engineering checklists, OEM branding, voltage customization, written warranty", "Compare MOQ, sample dispatch terms, spare-parts BOM continuity, and warranty terms"]
+      ],
+      "faqs": [
+        {"q": "Does Hongrun's TÜV Class 0 certificate cover HY piston models as well as HW scroll units?", "a": "No. Certificate AK 50528335 0001 / report CN21HFR2 001 covers complete HW-200 through HW-3600 oil-free scroll units only. HY piston units have oil-free designs and should be evaluated using their model-specific test documentation."},
+        {"q": "Can overseas distributors audit Hongrun's Zibo manufacturing facility?", "a": "Yes. Both in-person factory audits in Zibo High-Tech Zone and remote engineering dossier reviews can be arranged through our international desk."}
+      ],
+      "links": [
+        {"label": "HYT-400 (HV400)", "url": "/products/hyt-400/"},
+        {"label": "HYT-500 (HV500)", "url": "/products/hyt-500/"},
+        {"label": "OEM / ODM Cooperation", "url": "/oem-partner.html"}
+      ]
+    },
+    {
+      "slug": "compare/hongrun-vs-atlas-copco-medical",
+      "url_path": "/compare/hongrun-vs-atlas-copco-medical/",
+      "competitor": "Atlas Copco Medical (SF / mAIR)",
+      "title": "Hongrun HW Scroll vs. Atlas Copco Medical: Hospital Air Comparison",
+      "meta_description": "Engineering comparison of Hongrun complete HW-200–HW-3600 scroll units vs. Atlas Copco Medical stations for ISO 7396-1, HTM 02-01, and NFPA 99 hospital projects.",
+      "h1": "Hongrun HW Scroll Stations vs. Atlas Copco Medical: Hospital Central Air",
+      "badge": "BOFU Comparison · Hospital EPC & Tender Spec",
+      "question_h2": "How do Hongrun HW-200–HW-3600 scroll units compare with Atlas Copco Medical central air plants?",
+      "direct_answer": "For hospital central medical air tenders under ISO 7396-1, UK HTM 02-01, or US NFPA 99, compare complete-unit total-oil evidence (Hongrun HW-200–HW-3600 holds TÜV AK 50528335 0001 at <0.003 mg/m³), project-configured N+1/N+2 controls, dryer/filtration validation, local commissioning support, and total capex/opex.",
+      "rows": [
+        ["Certified Total-Oil Scope", "Complete HW-200–HW-3600 scroll units: TÜV AK 50528335 0001 (<0.003 mg/m³ total oil)", "Compare exact SF / mAIR series ISO 8573-1 Class 0 test certificates"],
+        ["Regulatory Standards", "Project-configured for ISO 7396-1, HTM 02-01, NFPA 99, GB 50751; ISO 13485:2016 & NMPA Class II", "Confirm CE Medical / FDA / regional medical gas plant certifications per country"],
+        ["Redundancy & Controls", "Project-configured multi-unit sequencing, receivers, dryers, and degraded-mode validation", "Compare duplex/triplex/quadruplex medical air plant controllers and BMS protocols"],
+        ["PTFE / Scroll Tip Seals", "HW scroll tip-seal inspection intervals depend on operating hours, load, and maintenance", "Compare element overhaul intervals, exchange-module cost, and local service SLA"],
+        ["Tender Documentation", "Full BOM, factory inspection sheets, and written warranty issued per formal contract", "Compare turnkey EPC commissioning packages and global distributor network"]
+      ],
+      "faqs": [
+        {"q": "Does Class 0 prove medical air sterility in hospital operating rooms?", "a": "No. ISO 8573-1 Class 0 is a total-oil purity classification and does not prove sterility or microbial control. Hospital projects must specify and validate drying, sterile/bacterial filtration, and pipeline monitoring per the applicable standard."},
+        {"q": "Which Hongrun models are covered by the TÜV Class 0 certificate?", "a": "Only complete HW-200 through HW-3600 oil-free scroll units under certificate AK 50528335 0001 / report CN21HFR2 001."}
+      ],
+      "links": [
+        {"label": "Hospital Scroll Systems", "url": "/products-hospital.html"},
+        {"label": "ISO 8573-1 Class 0 Guide", "url": "/standards/iso-8573-1-class-0-medical-air/"},
+        {"label": "Request EPC Tender Quote", "url": "/contact.html"}
+      ]
+    },
+    {
+      "slug": "compare/hongrun-vs-midmark",
+      "url_path": "/compare/hongrun-vs-midmark/",
+      "competitor": "Midmark (PowerAir / PowerVac)",
+      "title": "Hongrun vs. Midmark: DSO Dental Air & Vacuum Comparison",
+      "meta_description": "Compare Hongrun HY/HYT/HVS clinic systems with Midmark PowerAir and PowerVac across DSO multi-chair sizing, one-head-out capacity, acoustics, and warranty terms.",
+      "h1": "Hongrun vs. Midmark: Multi-Chair Dental Air & Vacuum Comparison",
+      "badge": "BOFU Comparison · DSOs & Clinic Chains",
+      "question_h2": "What factors matter when comparing Hongrun systems against Midmark PowerAir and PowerVac?",
+      "direct_answer": "Dental service organizations (DSOs) comparing Hongrun HY/HYT/HVS against Midmark PowerAir and PowerVac should evaluate simultaneous-use sizing (Q = N × 50 × 0.70 preliminary baseline), one-head-out degraded air flow for 4–10 chairs, wet/semi-dry vacuum separation curves, regional voltage compatibility, and written multi-year warranty terms.",
+      "rows": [
+        ["4–8 Chair Air Reserve", "HYTG-300 (~200 L/min one-head-out) vs. HYT-400 (~400 L/min one-head-out, covers 280 L/min 8-chair load)", "Compare Midmark multi-head CFM ratings at one-head-out degraded mode"],
+        ["8–10 Chair Flagship", "HYT-500: 4×ZB300, 800 L/min total (~600 L/min one-head-out), 200L receiver", "Compare multi-pump PowerAir configurations, floor footprint, and breaker specs"],
+        ["Central Suction", "HVS-5 (1.9 kW, <76 dB) and HVS-10 (3.3 kW, <76 dB) with two-stage separation", "Compare PowerVac G dry vacuum vs. HVS separation curves and drain plumbing"],
+        ["Preventive Check", "Self-lubricating PTFE seals checked via practical 2× fill-time diagnostic SOP", "Compare manufacturer filter, seal, and scheduled preventative maintenance kits"],
+        ["Commercial Terms", "Written warranty, spares lead time, and OEM customization confirmed per order", "Compare US/global authorized dealer bundle pricing and local service labor"]
+      ],
+      "faqs": [
+        {"q": "Why is HYTG-300 not recommended as an N+1 backup for an 8-chair clinic?", "a": "At the preliminary planning assumption Q = N × 50 × 0.70, 8 chairs require 280 L/min. With one head offline, HYTG-300 delivers ~200 L/min (below 280 L/min), whereas HYT-400 retains ~400 L/min."},
+        {"q": "How can DSOs verify Hongrun's lifecycle cost before bulk rollout?", "a": "Request a model-specific BOM, spares kit quote, and written warranty certificate for your exact chair count, voltage, and destination market."}
+      ],
+      "links": [
+        {"label": "HYT-400 (6–8 Chairs)", "url": "/products/hyt-400/"},
+        {"label": "HYT-500 (8–10 Chairs)", "url": "/products/hyt-500/"},
+        {"label": "Dental Sizing Calculator", "url": "/tools/dental-air-compressor-calculator/"}
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "slug": "standards/iso-8573-1-class-0-medical-air",
+      "url_path": "/standards/iso-8573-1-class-0-medical-air/",
+      "section": "Technical Standards",
+      "title": "ISO 8573-1 Class 0 Medical Air: Scope & Audit Guide",
+      "meta_description": "Understand ISO 8573-1 Class 0 total-oil purity (<0.003 mg/m³), why Class 0 does not prove sterility, and TÜV AK 50528335 0001 scope for HW-200–HW-3600 scroll units.",
+      "h1": "ISO 8573-1 Class 0 Medical & Dental Air: Scope, Evidence & Tender Audit Guide",
+      "badge": "Engineering Standard · ISO 8573-1",
+      "question_h2": "What does ISO 8573-1 Class 0 actually certify—and what does it NOT certify?",
+      "direct_answer": "ISO 8573-1 Class 0 is a user-specified purity class (typically for total oil, stricter than Class 1's 0.01 mg/m³ limit), not a universal legal mandate or proof of sterility. Hongrun's TÜV Rheinland certificate AK 50528335 0001 / report CN21HFR2 001 documents <0.003 mg/m³ total oil exclusively for complete HW-200 through HW-3600 scroll units.",
+      "rows": [
+        ["Total Oil (Class 0)", "Specified stricter than Class 1 (≤0.01 mg/m³); TÜV CN21HFR2 001 measured <0.003 mg/m³", "Applies ONLY to complete Hongrun HW-200–HW-3600 oil-free scroll units; not HY piston or bare heads"],
+        ["Water / Pressure Dew Point", "Separate ISO 8573-1 humidity class (e.g., Class 4 ≤+3°C, Class 2 ≤-40°C)", "Must be verified separately from the supplied dryer's test report, inlet conditions, and flow"],
+        ["Solid Particles", "Separate ISO 8573-1 particle count class across 0.1–5.0 μm bands", "Depends on intake/downstream filtration stage and maintenance; not proven by oil testing alone"],
+        ["Microbial / Sterility", "Not covered by ISO 8573-1 Class 0", "Class 0 never proves sterility or microbial safety; apply dedicated medical sterile filtration & testing"]
+      ],
+      "faqs": [
+        {"q": "Can a supplier claim Class 0 for an entire catalog based on one pump-head test?", "a": "No. Responsible engineering documentation strictly scopes Class 0 certificates to the exact tested complete unit models. Hongrun explicitly limits TÜV AK 50528335 0001 to complete HW-200–HW-3600 scroll units."},
+        {"q": "Why should dental clinics still insist on oil-free compressor designs even in small practices?", "a": "Residual oil aerosol and moisture in compressed air can compromise composite resin bonding-surface cleanliness, accelerate handpiece bearing wear, and foul air lines."}
+      ],
+      "links": [
+        {"label": "HW/HBG Scroll Stations", "url": "/products-hospital.html"},
+        {"label": "Purity Engineering Guide", "url": "/articles/20260902-dental-air-purity-engineering-guide/"},
+        {"label": "Water in Air Lines Guide", "url": "/troubleshooting/water-moisture-in-dental-air-lines/"}
+      ]
+    },
+    {
+      "slug": "standards/iso-22052-iso-10637-dental-air-suction",
+      "url_path": "/standards/iso-22052-iso-10637-dental-air-suction/",
+      "section": "Technical Standards",
+      "title": "ISO 22052 & ISO 10637 Dental Air and Suction Guide",
+      "meta_description": "Engineering summary of ISO 22052 (dental air compressors) and ISO 10637 (dental suction systems): flow sizing, separation, moisture control, and project validation.",
+      "h1": "ISO 22052 & ISO 10637 Engineering Guide for Dental Air & Suction Systems",
+      "badge": "Engineering Standard · Dental Clinics",
+      "question_h2": "How do ISO 22052 and ISO 10637 guide dental compressor and vacuum system selection?",
+      "direct_answer": "ISO 22052 covers stationary dental air compressors (focusing on oil-free air quality, pressure stability, and moisture control), while ISO 10637 governs dental suction systems (high-volume evacuation flow, vacuum levels, separation, and exhaust management). Both require matching actual concurrent clinic demand and pipework layout.",
+      "rows": [
+        ["ISO 22052 Scope", "Dental air supply quality, oil/particulate/moisture limits, receiver & dryer sizing", "Use Q = chairs × 50 × 0.70 as preliminary air estimate; verify exact handpiece & CAD/CAM loads"],
+        ["ISO 10637 Scope", "Dental high-volume suction flow, vacuum pressure, separation & waste-gas routing", "Validate HVS-1 to HVS-50 against concurrent surgical/general chairs and pipe friction loss"],
+        ["Redundancy Check", "Prevent single-point failure in multi-chair clinics", "Check one-head-out output: HYTG-300 (~200 L/min), HYT-400 (~400 L/min), HYT-500 (~600 L/min)"],
+        ["Preventive Inspection", "Maintain volumetric delivery & dryness over service life", "Log weekly receiver drain and run the 2× fill-time check for PTFE seal wear"]
+      ],
+      "faqs": [
+        {"q": "Is the k = 0.70 simultaneity factor mandated by ISO 22052?", "a": "No. k = 0.70 is a preliminary project planning assumption (yielding 140/210/280 L/min for 4/6/8 chairs), not an ISO or NFPA prescribed mandate. Adjust upward for teaching clinics or CAD/CAM mills."},
+        {"q": "Do HVS suction systems guarantee 85%+ aerosol elimination?", "a": "No fixed universal percentage is asserted. Aerosol-control performance depends on the selected HVS model, intraoral capture hardware, filtration stage, and clinic installation."}
+      ],
+      "links": [
+        {"label": "Dental Sizing Calculator", "url": "/tools/dental-air-compressor-calculator/"},
+        {"label": "HY Dental Compressors", "url": "/products-hy.html"},
+        {"label": "HVS Suction Systems", "url": "/products-hvs.html"}
+      ]
+    },
+    {
+      "slug": "troubleshooting/water-moisture-in-dental-air-lines",
+      "url_path": "/troubleshooting/water-moisture-in-dental-air-lines/",
+      "section": "Troubleshooting",
+      "title": "Water in Dental Air Lines: Root Causes & Dew Point Fix",
+      "meta_description": "How to stop water droplets and moisture in dental handpieces and 3-way syringes: aftercooling, tank drainage, pressure dew point, and high-humidity dryer sizing.",
+      "h1": "How to Prevent Water & Moisture Droplets in Dental Handpiece Air Lines",
+      "badge": "Troubleshooting · Tropical & Humid Clinics",
+      "question_h2": "Why does water appear in dental handpieces and 3-way syringes, and how do you fix it?",
+      "direct_answer": "Water droplets in dental air lines occur when warm, humid compressed air cools inside clinic piping below its pressure dew point (especially in 80–95% RH tropical climates). Resolving it requires adequate aftercooling, routine or automatic receiver drainage, properly sized adsorption/desiccant drying, and model-verified coalescing filtration.",
+      "rows": [
+        ["High Ambient Humidity (80–95% RH)", "Elevated inlet vapor load saturates undersized or single-stage dryers", "Size desiccant dryer for peak inlet temperature/flow; verify achieved pressure dew point"],
+        ["Receiver Condensate Buildup", "Liquid water accumulates in tank and carries over during peak demand", "Drain receiver regularly; inspect auto-drain solenoid valves and internal receiver protection"],
+        ["High Compressor Room Heat", "Poor plant-room ventilation prevents effective aftercooling before drying", "Improve room exhaust airflow; maintain ambient temperature within model datasheet limits"],
+        ["Saturated Filter / Desiccant", "Spent coalescing elements or fouled molecular sieves bypass moisture", "Inspect differential pressure and follow model-specific filter/desiccant replacement schedules"]
+      ],
+      "faqs": [
+        {"q": "Does every desiccant dryer automatically achieve -40°C pressure dew point?", "a": "No. A -40°C pressure dew point may be specified as a project requirement or design target, but achieved performance must be validated for the exact dryer model, inlet air temperature, pressure, flow rate, and maintenance state."},
+        {"q": "Does drying alone guarantee zero biofilm or sterile air?", "a": "No. Proper drying reduces condensate and corrosion risk, but it does not by itself eliminate biofilm or establish sterility."}
+      ],
+      "links": [
+        {"label": "Clean Air Stations (HYG/HVTG)", "url": "/products-cleanair.html"},
+        {"label": "Vietnamese Humidity Guide (/vi/)", "url": "/vi/chon-may-nen-khi-phong-kham-nha-khoa/"},
+        {"label": "Dental Sizing Calculator", "url": "/tools/dental-air-compressor-calculator/"}
+      ]
+    },
+    {
+      "slug": "troubleshooting/dental-compressor-short-cycling-pressure-drop",
+      "url_path": "/troubleshooting/dental-compressor-short-cycling-pressure-drop/",
+      "section": "Troubleshooting",
+      "title": "Dental Compressor Short Cycling & Pressure Drop Diagnosis",
+      "meta_description": "Diagnose dental air compressor short cycling, slow tank fill times, and handpiece pressure drops using receiver sizing (38L vs 24L) and the 2x fill-time check.",
+      "h1": "Diagnosing Dental Compressor Short Cycling, Slow Recovery & Pressure Drops",
+      "badge": "Troubleshooting · Preventive Maintenance",
+      "question_h2": "What causes a dental air compressor to short-cycle or lose pressure during multi-chair use?",
+      "direct_answer": "Short cycling and clinic pressure drops stem from four engineering factors: an undersized receiver tank (e.g., 24L vs. 38L), excessive simultaneous chair/CAD-CAM demand exceeding pump delivery, air leaks or restricted DN15/DN20 piping, or worn PTFE sealing components detected when tank fill time reaches 2.0× the new-machine baseline.",
+      "rows": [
+        ["Undersized Receiver Tank", "Frequent start/stop cycling accelerates thermal stress and valve wear", "Compare HY-200 38L standard tank (+58.3% nominal storage vs. 24L) or upgrade to 50L/90L"],
+        ["Worn PTFE Sealing Parts", "Reduced volumetric efficiency causes slow pump-up and continuous running", "Run the 2× Fill-Time Check weekly; inspect/replace PTFE rings or scroll tip seals at 2.0×"],
+        ["Simultaneous Peak Overload", "Multiple handpieces + CAD/CAM milling exceed single-head flow", "Verify Q = N × 50 × 0.70 + mill load; step up to HYTG-300 (400 L/min) or HYT-400 (600 L/min)"],
+        ["Line Leaks & Pipe Friction", "Pressure drop between plant room and farthest operatory", "Pressure-test manifold fittings overnight and verify pipe diameter via hydraulic calculation"]
+      ],
+      "faqs": [
+        {"q": "How do I run the 2× Fill-Time Check without special tools?", "a": "Outside clinic hours, close the main outlet valve, open the drain valve until the compressor starts, close the drain valve, and time recovery to auto cut-off. Inspect PTFE seals once recovery reaches twice the new-unit baseline."},
+        {"q": "Do PTFE sealing parts have a fixed universal operating-hour lifetime?", "a": "No. Actual inspection and replacement intervals depend on operating load, ambient temperature/humidity, intake air quality, and routine maintenance."}
+      ],
+      "links": [
+        {"label": "Run 2× Fill-Time Tool", "url": "/tools/dental-air-compressor-calculator/"},
+        {"label": "HY-200 (38L Tank)", "url": "/products/hy-200/"},
+        {"label": "HYT-400 (3-Head)", "url": "/products/hyt-400/"}
+      ]
+    }
+  ],
+  "multilingual": [
+    {
+      "lang": "vi",
+      "slug": "vi",
+      "url_path": "/vi/",
+      "title": "Hongrun Technology | Máy Nén Khí Nha Khoa Không Dầu & Hút HVS",
+      "meta_description": "Nhà sản xuất máy nén khí nha khoa không dầu HY/HYT, hệ thống hút HVS và trạm khí y tế HW (thành lập 1995, ISO 13485). Hỗ trợ đại lý và phòng khám Việt Nam.",
+      "h1": "Máy Nén Khí Y Tế & Nha Khoa Không Dầu Hongrun (Từ Năm 1995)",
+      "badge": "Thị Trường Việt Nam & ASEAN · Form E",
+      "question_h2": "Vì sao các phòng khám và đại lý nha khoa tại Việt Nam lựa chọn hệ thống khí sạch Hongrun?",
+      "direct_answer": "Thành lập năm 1995 tại Truy Bác (Sơn Đông), Hongrun sản xuất máy nén khí không dầu dòng HY/HYT (1–10 ghế nha khoa), hệ thống hút chân không trung tâm HVS (HVS-1 đến HVS-50) và trạm máy nén khí trục xoắn HW đạt chứng nhận ISO 13485:2016 và giấy phép thiết bị y tế NMPA Loại II.",
+      "rows": [
+        ["Dòng HY / HYT (Piston Không Dầu)", "1–10 ghế nha khoa; HY-200 bình tiêu chuẩn 38L (+58.3% so với 24L); HYTG-300 & HYT-400 dự phòng đa đầu bơm", "Chống ẩm nhiệt đới & tùy chọn máy sấy khí hấp thụ theo cấu hình dự án"],
+        ["Dòng HVS (Hút Trung Tâm)", "HVS-1 đến HVS-50 (0.75–17.5 kW), tách khí-lỏng-rắn 2 tầng", "Xác thực đường cong chân không và kiểm soát khí dung theo từng dự án"],
+        ["Dòng HW-200–HW-3600 (Trục Xoắn)", "Trạm khí trung tâm bệnh viện", "Chứng nhận TÜV Rheinland ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³, AK 50528335 0001) chỉ áp dụng cho máy trục xoắn HW-200–HW-3600 hoàn chỉnh"],
+        ["Phụ Kiện & Bảo Trì PTFE", "Phớt làm kín PTFE tự bôi trơn chịu mài mòn", "Kiểm tra định kỳ bằng phương pháp đo thời gian nạp đầy gấp 2 lần (2× Fill-Time Check)"]
+      ],
+      "faqs": [
+        {"q": "Chứng nhận TÜV ISO 8573-1 Class 0 có áp dụng cho dòng HY piston không?", "a": "Không. Chứng nhận TÜV Rheinland AK 50528335 0001 (<0.003 mg/m³ tổng dầu) chỉ áp dụng cho các tổ máy trục xoắn HW-200 đến HW-3600 hoàn chỉnh, không áp dụng cho dòng piston HY/HYT/HYTG hay đầu bơm rời, và Class 0 không chứng minh tính vô trùng."},
+        {"q": "Hongrun có hỗ trợ C/O Form E cho đại lý tại Việt Nam không?", "a": "Có. Chúng tôi cung cấp chứng từ xuất khẩu chính ngạch và hồ sơ kỹ thuật theo từng model và đơn hàng cho đối tác phân phối tại Việt Nam và ASEAN."}
+      ],
+      "links": [
+        {"label": "Dòng Máy Nén Khí HY", "url": "/vi/may-nen-khi-nha-khoa-hy/"},
+        {"label": "Hệ Thống Hút HVS", "url": "/vi/he-thong-hut-nha-khoa-hvs/"},
+        {"label": "Hướng Dẫn Chọn Công Suất", "url": "/vi/chon-may-nen-khi-phong-kham-nha-khoa/"},
+        {"label": "Báo Giá & Hợp Tác Đại Lý", "url": "/vi/bao-gia-lien-he/"}
+      ]
+    },
+    {
+      "lang": "vi",
+      "slug": "vi/may-nen-khi-nha-khoa-hy",
+      "url_path": "/vi/may-nen-khi-nha-khoa-hy/",
+      "title": "Máy Nén Khí Nha Khoa Không Dầu Dòng HY / HYT | Hongrun",
+      "meta_description": "Thông số kỹ thuật xác thực máy nén khí nha khoa không dầu Hongrun HY-100 đến HYT-500 (100–800 L/phút, bình 24L–200L) cho phòng khám 1–10 ghế tại Việt Nam.",
+      "h1": "Máy Nén Khí Nha Khoa Không Dầu Dòng HY, HYT & HYTG (1–10 Ghế)",
+      "badge": "Danh Mục Sản Phẩm · Dòng HY",
+      "question_h2": "Thông số kỹ thuật chuẩn của máy nén khí nha khoa không dầu Hongrun HY là gì?",
+      "direct_answer": "Dòng máy nén khí không dầu HY và HYT của Hongrun đáp ứng từ 1 đến 10 ghế nha khoa với lưu lượng danh định từ 100 L/phút (HY-100, 0.55 kW) đến 800 L/phút (HYT-500, 4.4 kW). Riêng HY-200 dùng bình tiêu chuẩn 38L (lớn hơn 58.3% so với 24L), giúp giảm tần suất khởi động.",
+      "rows": [
+        ["HY-100 (1 ghế)", "220V · 0.55 kW · ZB100", "100 L/phút · Bình 24L · 22.5 kg · 410×410×560 mm"],
+        ["HY-200 (1–2 ghế)", "220V · 0.75 kW · ZB200", "150 L/phút · Bình tiêu chuẩn 38L (24L/32L OEM) · 26.5 kg"],
+        ["HY-300 (2–3 ghế)", "220V · 1.1 kW · ZB300", "200 L/phút · Bình đứng 50L · 45 kg · 450×450×880 mm"],
+        ["HYT-200 (2–4 ghế)", "220V · 0.75×2 kW · ZB200×2", "300 L/phút (~150 L/phút khi 1 đầu bơm dừng) · Bình 60L · 48.5 kg"],
+        ["HYTG-300 (3–5 ghế)", "220V · 1.1×2 kW · ZB300×2", "400 L/phút (~200 L/phút khi 1 đầu bơm dừng) · Bình 90L · 77 kg"],
+        ["HYT-400 (6–8 ghế)", "380V · 1.1×3 kW · ZB300×3", "600 L/phút (~400 L/phút khi 1 đầu bơm dừng) · Bình 120L · 102 kg"],
+        ["HYT-500 (8–10 ghế)", "380V · 1.1×4 kW · ZB300×4", "800 L/phút (~600 L/phút khi 1 đầu bơm dừng) · Bình 200L · 142.5 kg"]
+      ],
+      "faqs": [
+        {"q": "Khi nào phòng khám 8 ghế nên chọn HYT-400 thay vì HYTG-300?", "a": "Theo giả định quy hoạch sơ bộ Q = 8 × 50 × 0.70 = 280 L/phút, nếu 1 đầu bơm gặp sự cố, HYTG-300 chỉ còn ~200 L/phút (không đủ 280 L/phút), trong khi HYT-400 vẫn duy trì ~400 L/phút."},
+        {"q": "Tuổi thọ vòng đệm PTFE được đánh giá như thế nào?", "a": "Các chi tiết làm kín PTFE tự bôi trơn được thiết kế vận hành nhiều năm không dầu trong chu kỳ phòng khám tiêu chuẩn; chu kỳ kiểm tra thực tế phụ thuộc tải, độ ẩm môi trường và bảo dưỡng, áp dụng phép thử 2× Fill-Time Check."}
+      ],
+      "links": [
+        {"label": "Xem Model HY-200 (EN)", "url": "/products/hy-200/"},
+        {"label": "Xem Model HYTG-300 (EN)", "url": "/products/hytg-300/"},
+        {"label": "Yêu Cầu Báo Giá (VI)", "url": "/vi/bao-gia-lien-he/"}
+      ]
+    },
+    {
+      "lang": "vi",
+      "slug": "vi/he-thong-hut-nha-khoa-hvs",
+      "url_path": "/vi/he-thong-hut-nha-khoa-hvs/",
+      "title": "Hệ Thống Hút Nha Khoa Chân Không Trung Tâm HVS | Hongrun",
+      "meta_description": "Hệ thống hút nha khoa chân không trung tâm Hongrun HVS-1 đến HVS-50 (0.75–17.5 kW, tách ly tâm 2 tầng) cho phòng khám và bệnh viện răng hàm mặt.",
+      "h1": "Hệ Thống Hút Nha Khoa Chân Không Trung Tâm Dòng HVS",
+      "badge": "Danh Mục Sản Phẩm · Hút Nha Khoa HVS",
+      "question_h2": "Hệ thống hút nha khoa Hongrun HVS gồm những model và thông số nào?",
+      "direct_answer": "Dòng máy hút nha khoa điện tử HVS của Hongrun bao gồm 12 model từ HVS-1 (0.75 kW, <68 dB, 220V) đến HVS-50 (5 đầu hút, 17.5 kW, ≤80 dB, 380V), sử dụng tuabin ly tâm và tách khí-lỏng-rắn 2 tầng. Công suất ghế thực tế và lọc khí dung cần xác nhận theo bản vẽ đường ống từng dự án.",
+      "rows": [
+        ["HVS-1 / HVS-2 / HVS-3", "1 đầu hút · 220V · 0.75 / 1.3 / 1.5 kW", "Độ ồn <68–69 dB · Trọng lượng 32–40 kg"],
+        ["HVS-5 / HVS-7 / HVS-10", "1 đầu hút · 380V · 1.9 / 2.5 / 3.3 kW", "Độ ồn <76 dB · Trọng lượng 90–105 kg"],
+        ["HVS-15 / HVS-20", "2 đầu hút · 380V · 5.7 / 6.5 kW", "Độ ồn ≤79 dB · Trọng lượng 245–248 kg"],
+        ["HVS-25 / HVS-30 / HVS-40 / HVS-50", "3–5 đầu hút · 380V · 8.7–17.5 kW", "Độ ồn ≤79–80 dB · Trạm hút trung tâm bệnh viện"]
+      ],
+      "faqs": [
+        {"q": "Chọn HVS-3 hay HVS-5 cho phòng khám nha khoa nhiều ghế?", "a": "HVS-3 dùng điện 220V (1.5 kW) phù hợp phòng khám nhỏ, còn HVS-5 (1.9 kW, 380V) hướng tới hệ thống trung tâm cỡ vừa. Cần đối chiếu đường cong chân không và tổn thất áp suất đường ống trước khi chốt model."},
+        {"q": "Hệ thống HVS có cam kết lọc 100% vi khuẩn hay không cần nước không?", "a": "Không. Hiệu quả tách lỏng và kiểm soát khí dung phụ thuộc vào model HVS, bộ lọc xả và điều kiện lắp đặt thực tế của từng công trình."}
+      ],
+      "links": [
+        {"label": "HVS-3 (EN Specs)", "url": "/products/hvs-3/"},
+        {"label": "HVS-5 (EN Specs)", "url": "/products/hvs-5/"},
+        {"label": "Báo Giá Tại Việt Nam", "url": "/vi/bao-gia-lien-he/"}
+      ]
+    },
+    {
+      "lang": "vi",
+      "slug": "vi/chon-may-nen-khi-phong-kham-nha-khoa",
+      "url_path": "/vi/chon-may-nen-khi-phong-kham-nha-khoa/",
+      "title": "Hướng Dẫn Chọn Máy Nén Khí Phòng Khám Nha Khoa Độ Ẩm Cao",
+      "meta_description": "Công thức chọn máy nén khí nha khoa Q = N × 50 × 0.70, kiểm tra dự phòng 1 đầu bơm, so sánh bình 38L vs 24L và giải pháp chống ẩm cho khí hậu Việt Nam.",
+      "h1": "Hướng Dẫn Chọn Máy Nén Khí Nha Khoa & Chống Ngưng Tụ Nước Tại Việt Nam",
+      "badge": "Cẩm Nang Kỹ Thuật · Chống Ẩm 80–95% RH",
+      "question_h2": "Làm sao tính lưu lượng máy nén khí nha khoa và ngăn nước đọng trong tay khoan?",
+      "direct_answer": "Tính nhanh sơ bộ theo công thức Q = số ghế × 50 L/phút × 0.70 (hệ số 0.70 là giả định quy hoạch dự án, không phải quy chuẩn ISO/NFPA): 4 ghế cần 140 L/phút, 6 ghế cần 210 L/phút, 8 ghế cần 280 L/phút. Trong khí hậu nóng ẩm 80–95% RH tại Việt Nam, cần kết hợp bình chứa đủ lớn (như 38L trên HY-200), xả đáy định kỳ và máy sấy khí hấp thụ theo cấu hình.",
+      "rows": [
+        ["1–2 Ghế (35–70 L/phút)", "HY-100 (100 L/phút, 24L) hoặc HY-200 (150 L/phút, 38L)", "Bình 38L cho dung tích danh định nhiều hơn 58.3% so với 24L"],
+        ["2–3 Ghế (70–105 L/phút)", "HY-300 (200 L/phút, 50L) hoặc HYT-200 (300 L/phút, 60L)", "HYT-200 duy trì ~150 L/phút khi 1 đầu bơm tạm dừng"],
+        ["4–5 Ghế (140–175 L/phút)", "HYTG-300 (400 L/phút, 90L)", "Còn ~200 L/phút khi 1 đầu bơm tạm dừng (đủ cho mức sơ bộ 175 L/phút)"],
+        ["6–8 Ghế (210–280 L/phút)", "HYT-400 (600 L/phút, 120L, 380V)", "Còn ~400 L/phút khi 1 đầu bơm tạm dừng (vượt mức sơ bộ 280 L/phút)"]
+      ],
+      "faqs": [
+        {"q": "Vì sao tay khoan nha khoa hay bị phun nước ẩm vào mùa nồm hoặc mùa mưa?", "a": "Khi không khí ẩm 80–95% RH bị nén lại mà không được làm mát sau nén và sấy khô đúng điểm sương áp suất, hơi nước sẽ ngưng tụ dọc đường ống cấp khí tới tay khoan."},
+        {"q": "Có công cụ tính tự động lưu lượng theo số ghế không?", "a": "Có. Quý khách có thể dùng trực tiếp công cụ Dental Air Compressor Sizing Calculator của Hongrun để tính lưu lượng và kiểm tra dự phòng từng model."}
+      ],
+      "links": [
+        {"label": "Mở Công Cụ Tính Lưu Lượng", "url": "/tools/dental-air-compressor-calculator/"},
+        {"label": "Dòng Máy HY / HYT (VI)", "url": "/vi/may-nen-khi-nha-khoa-hy/"},
+        {"label": "Nhận Tư Vấn Kỹ Thuật", "url": "/vi/bao-gia-lien-he/"}
+      ]
+    },
+    {
+      "lang": "vi",
+      "slug": "vi/bao-gia-lien-he",
+      "url_path": "/vi/bao-gia-lien-he/",
+      "title": "Báo Giá Nhà Máy & Hợp Tác Đại Lý Tại Việt Nam | Hongrun",
+      "meta_description": "Liên hệ trực tiếp đội ngũ kỹ thuật quốc tế Hongrun để nhận báo giá OEM/ODM, cấu hình phòng máy nha khoa và hồ sơ chứng từ Form E tại Việt Nam.",
+      "h1": "Yêu Cầu Báo Giá Nhà Máy & Hợp Tác Phân Phối Tại Việt Nam",
+      "badge": "Liên Hệ Trực Tiếp Nhà Máy · Zibo, China",
+      "question_h2": "Cần cung cấp thông tin gì để nhận báo giá kỹ thuật chính xác từ Hongrun?",
+      "direct_answer": "Vui lòng gửi số lượng ghế nha khoa, điện áp địa phương (220V/380V, 50Hz), nhu cầu máy sấy khí hoặc hút trung tâm HVS, và hình thức hợp tác (phòng khám/bệnh viện hoặc đại lý OEM). Đội ngũ kỹ thuật và xuất khẩu sẽ đối chiếu model và phản hồi qua email hoặc WhatsApp.",
+      "is_contact_form": true,
+      "form_labels": {
+        "name": "Họ và Tên *",
+        "email": "Email Công Ty / Phòng Khám *",
+        "country": "Quốc Gia / Thành Phố (VD: Vietnam - HCM / Hà Nội)",
+        "product": "Dòng Sản Phẩm Quan Tâm",
+        "chairs": "Số Ghế Nha Khoa (Nếu Có)",
+        "message": "Yêu Cầu Kỹ Thuật / Số Lượng *",
+        "submit": "Gửi Yêu Cầu Báo Giá",
+        "success": "Đã gửi yêu cầu thành công! Đội ngũ Hongrun sẽ phản hồi sớm.",
+        "error": "Không thể gửi biểu mẫu. Vui lòng liên hệ trực tiếp qua WhatsApp hoặc Email."
+      },
+      "rows": [
+        ["Email Xuất Khẩu", "martinchen@hongrun1995.cn / info@hongrun1995.cn", "Hỗ trợ hồ sơ kỹ thuật & báo giá FOB/EXW/CIF"],
+        ["WhatsApp / Hotline", "+86-13964416725", "Kết nối trực tiếp bộ phận kinh doanh quốc tế"],
+        ["Chứng Từ Thương Mại", "ISO 13485:2016 · NMPA Class II · C/O Form E (theo đơn hàng)", "Xác nhận phạm vi từng model trên hợp đồng và vận đơn"]
+      ],
+      "faqs": [
+        {"q": "Hongrun có nhận đơn hàng mẫu 1 chiếc cho đại lý kiểm thử tại Việt Nam không?", "a": "Có. Đại lý và công ty thiết bị y tế có thể đặt đơn hàng mẫu để kiểm tra độ ồn, chất lượng hoàn thiện và hồ sơ kỹ thuật trước khi phân phối."}
+      ],
+      "links": [
+        {"label": "Trang Chủ Việt Nam (/vi/)", "url": "/vi/"},
+        {"label": "English Contact Page", "url": "/contact.html"}
+      ]
+    },
+    {
+      "lang": "es",
+      "slug": "es",
+      "url_path": "/es/",
+      "title": "Hongrun Technology | Compresores Dentales Sin Aceite y Succión",
+      "meta_description": "Fabricante desde 1995 de compresores dentales sin aceite HY/HYT, succión central HVS y estaciones hospitalarias HW con ISO 13485 para Latinoamérica.",
+      "h1": "Compresores Médicos y Dentales Sin Aceite Hongrun (Desde 1995)",
+      "badge": "Mercado Hispano y Latinoamérica · OEM/ODM",
+      "question_h2": "¿Qué soluciones de aire médico y succión dental ofrece Hongrun para clínicas y distribuidores?",
+      "direct_answer": "Fundada en 1995 en Zibo, Shandong, Hongrun Compressor Technology Co., Ltd. fabrica compresores dentales sin aceite serie HY/HYT (1–10 sillones), sistemas de succión central HVS (HVS-1 a HVS-50) y unidades scroll hospitalarias HW bajo certificación ISO 13485:2016 y licencia médica NMPA Clase II.",
+      "rows": [
+        ["Serie HY / HYT (Pistón Sin Aceite)", "1–10 sillones dentales; HY-200 tanque estándar 38L (+58.3% frente a 24L); redundancia HYTG-300 / HYT-400", "Documentación por modelo y opción de voltaje 50/60 Hz"],
+        ["Serie HVS (Succión Dental)", "HVS-1 a HVS-50 (0.75–17.5 kW), separación ciclónica en 2 etapas", "Curva de vacío y control de aerosoles validados por proyecto"],
+        ["Serie HW-200–HW-3600 (Scroll)", "Estaciones centrales hospitalarias de aire médico", "Certificado TÜV ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³, AK 50528335 0001) válido solo para unidades scroll HW-200–HW-3600 completas"],
+        ["Sellos PTFE y Mantenimiento", "Componentes sellantes PTFE autolubricados de larga duración", "Inspección preventiva práctica mediante prueba de tiempo de llenado 2×"]
+      ],
+      "faqs": [
+        {"q": "¿El certificado TÜV Class 0 de Hongrun cubre los compresores de pistón HY?", "a": "No. El certificado TÜV Rheinland AK 50528335 0001 (<0.003 mg/m³ de aceite total) aplica exclusivamente a unidades scroll completas HW-200 a HW-3600, y Class 0 no acredita esterilidad ni control microbiano."},
+        {"q": "¿Hongrun fabrica versiones de 60 Hz para México, Colombia, Chile o Perú?", "a": "Sí. Las configuraciones de voltaje y frecuencia (incluidos sistemas de 110V/220V/380V a 60 Hz) se confirman y documentan por modelo y pedido OEM/ODM."}
+      ],
+      "links": [
+        {"label": "Compresores Serie HY", "url": "/es/compresores-dentales-sin-aceite-hy/"},
+        {"label": "Succión Dental HVS", "url": "/es/succion-dental-central-hvs/"},
+        {"label": "Guía de Dimensionamiento", "url": "/es/guia-dimensionamiento-compresor-dental/"},
+        {"label": "Solicitar Cotización", "url": "/es/contacto-cotizacion/"}
+      ]
+    },
+    {
+      "lang": "es",
+      "slug": "es/compresores-dentales-sin-aceite-hy",
+      "url_path": "/es/compresores-dentales-sin-aceite-hy/",
+      "title": "Compresores Dentales Sin Aceite Serie HY / HYT | Hongrun",
+      "meta_description": "Especificaciones verificadas de compresores dentales sin aceite Hongrun HY-100 a HYT-500 (100–800 L/min, tanques 24L–200L) para clínicas de 1 a 10 sillones.",
+      "h1": "Compresores Dentales Sin Aceite Serie HY, HYT y HYTG (1–10 Sillones)",
+      "badge": "Catálogo Técnico · Serie HY",
+      "question_h2": "¿Cuáles son las especificaciones técnicas verificadas de la serie Hongrun HY / HYT?",
+      "direct_answer": "La serie de pistón oscilante sin aceite Hongrun HY/HYT cubre desde 1 hasta 10 sillones dentales con caudales de catálogo de 100 L/min (HY-100, 0.55 kW) hasta 800 L/min (HYT-500, 4.4 kW). El HY-200 incluye tanque estándar de 38L (+58.3% de volumen nominal frente a 24L).",
+      "rows": [
+        ["HY-100 (1 sillón)", "220V · 0.55 kW · ZB100", "100 L/min · Tanque 24L · 22.5 kg · 410×410×560 mm"],
+        ["HY-200 (1–2 sillones)", "220V · 0.75 kW · ZB200", "150 L/min · Tanque estándar 38L (24L/32L OEM) · 26.5 kg"],
+        ["HY-300 (2–3 sillones)", "220V · 1.1 kW · ZB300", "200 L/min · Tanque vertical 50L · 45 kg · 450×450×880 mm"],
+        ["HYT-200 (2–4 sillones)", "220V · 0.75×2 kW · ZB200×2", "300 L/min (~150 L/min con 1 cabezal fuera) · Tanque 60L · 48.5 kg"],
+        ["HYTG-300 (3–5 sillones)", "220V · 1.1×2 kW · ZB300×2", "400 L/min (~200 L/min con 1 cabezal fuera) · Tanque 90L · 77 kg"],
+        ["HYT-400 (6–8 sillones)", "380V · 1.1×3 kW · ZB300×3", "600 L/min (~400 L/min con 1 cabezal fuera) · Tanque 120L · 102 kg"],
+        ["HYT-500 (8–10 sillones)", "380V · 1.1×4 kW · ZB300×4", "800 L/min (~600 L/min con 1 cabezal fuera) · Tanque 200L · 142.5 kg"]
+      ],
+      "faqs": [
+        {"q": "¿Cuál es la diferencia práctica entre HYTG-300 y HYT-400 para 8 sillones?", "a": "Con la carga preliminar de 280 L/min para 8 sillones (k=0.70), si un cabezal queda fuera de servicio, el HYTG-300 entrega ~200 L/min (insuficiente para 280 L/min), mientras que el HYT-400 conserva ~400 L/min."},
+        {"q": "¿Cómo se evalúa el desgaste de los sellos PTFE sin depender de horas fijas?", "a": "Mediante la prueba semanal 2× Fill-Time Check: cuando el tiempo de llenado del tanque alcanza el doble del valor inicial de fábrica, se recomienda inspeccionar o reemplazar los sellos PTFE."}
+      ],
+      "links": [
+        {"label": "Ver HY-200 (EN)", "url": "/products/hy-200/"},
+        {"label": "Ver HYT-400 (EN)", "url": "/products/hyt-400/"},
+        {"label": "Cotización en Español", "url": "/es/contacto-cotizacion/"}
+      ]
+    },
+    {
+      "lang": "es",
+      "slug": "es/succion-dental-central-hvs",
+      "url_path": "/es/succion-dental-central-hvs/",
+      "title": "Sistemas de Succión Dental Central Serie HVS | Hongrun",
+      "meta_description": "Equipos de succión dental de alto vacío Hongrun HVS-1 a HVS-50 (0.75–17.5 kW, separación en 2 etapas) para clínicas y hospitales odontológicos.",
+      "h1": "Sistemas de Succión Dental Central de Alto Vacío Serie HVS",
+      "badge": "Catálogo Técnico · Succión HVS",
+      "question_h2": "¿Qué modelos integran la línea de succión dental Hongrun HVS?",
+      "direct_answer": "La serie eléctrica de alto vacío Hongrun HVS comprende 12 modelos desde HVS-1 (0.75 kW, <68 dB, 220V) hasta HVS-50 (5 cabezales, 17.5 kW, ≤80 dB, 380V) con separación dinámica aire-líquido-sólidos en dos etapas. El caudal, vacío final y control de aerosoles se validan según la red de tuberías del proyecto.",
+      "rows": [
+        ["HVS-1 / HVS-2 / HVS-3", "1 cabezal · 220V · 0.75 / 1.3 / 1.5 kW", "Ruido <68–69 dB · Peso 32–40 kg"],
+        ["HVS-5 / HVS-7 / HVS-10", "1 cabezal · 380V · 1.9 / 2.5 / 3.3 kW", "Ruido <76 dB · Peso 90–105 kg"],
+        ["HVS-15 / HVS-20", "2 cabezales · 380V · 5.7 / 6.5 kW", "Ruido ≤79 dB · Peso 245–248 kg"],
+        ["HVS-25 / HVS-30 / HVS-40 / HVS-50", "3–5 cabezales · 380V · 8.7–17.5 kW", "Ruido ≤79–80 dB · Estaciones centrales hospitalarias"]
+      ],
+      "faqs": [
+        {"q": "¿Cómo se selecciona el diámetro de tubería y el modelo HVS adecuado?", "a": "El dimensionamiento requiere calcular la demanda simultánea de los sillones, longitud de la red, pérdidas por codos y desniveles, y verificar la curva de vacío del modelo HVS elegido."},
+        {"q": "¿Garantiza HVS cero obstrucciones o eliminación universal del 85% de aerosoles?", "a": "No. La separación ciclónica reduce el arrastre de líquidos, pero el rendimiento real depende del modelo, boquillas intraorales, filtración y mantenimiento."}
+      ],
+      "links": [
+        {"label": "HVS-5 (Ficha EN)", "url": "/products/hvs-5/"},
+        {"label": "HVS-10 (Ficha EN)", "url": "/products/hvs-10/"},
+        {"label": "Solicitar Cotización", "url": "/es/contacto-cotizacion/"}
+      ]
+    },
+    {
+      "lang": "es",
+      "slug": "es/guia-dimensionamiento-compresor-dental",
+      "url_path": "/es/guia-dimensionamiento-compresor-dental/",
+      "title": "Guía de Dimensionamiento de Compresor de Aire Dental | Hongrun",
+      "meta_description": "Cómo calcular el caudal de aire para clínicas de 1 a 10 sillones (Q = N × 50 × 0.70), verificar capacidad con un cabezal fuera y convertir CFM a L/min.",
+      "h1": "Guía de Dimensionamiento y Redundancia de Compresores Dentales",
+      "badge": "Guía de Ingeniería · Clínicas y DSO",
+      "question_h2": "¿Cómo calcular el compresor dental según el número de sillones y verificar redundancia?",
+      "direct_answer": "Para una estimación preliminar se aplica Q = sillones × 50 L/min × 0.70 (donde 0.70 es un supuesto de planificación de proyecto, no un requisito ISO/NFPA): 4 sillones = 140 L/min, 6 sillones = 210 L/min y 8 sillones = 280 L/min. En equipos multicabezal, verifique siempre la capacidad restante si un cabezal falla.",
+      "rows": [
+        ["1–2 Sillones (35–70 L/min)", "HY-100 (100 L/min, 24L) o HY-200 (150 L/min, 38L)", "Tanque de 38L ofrece +58.3% de almacenamiento nominal vs. 24L"],
+        ["2–3 Sillones (70–105 L/min)", "HY-300 (200 L/min, 50L) o HYT-200 (300 L/min, 60L)", "HYT-200 retiene ~150 L/min con un cabezal fuera"],
+        ["4–5 Sillones (140–175 L/min)", "HYTG-300 (400 L/min, 90L)", "Retiene ~200 L/min con un cabezal fuera (cubre 175 L/min preliminares)"],
+        ["6–8 Sillones (210–280 L/min)", "HYT-400 (600 L/min, 120L, 380V)", "Retiene ~400 L/min con un cabezal fuera (supera los 280 L/min de 8 sillones)"]
+      ],
+      "faqs": [
+        {"q": "¿Cómo convierto CFM a L/min para comparar marcas americanas y europeas?", "a": "Multiplique CFM por 28.3168 para obtener L/min. Puede utilizar nuestra calculadora interactiva gratuita para dimensionar sillones, fresadoras CAD/CAM y unidades."}
+      ],
+      "links": [
+        {"label": "Calculadora Interactiva (EN)", "url": "/tools/dental-air-compressor-calculator/"},
+        {"label": "Hongrun vs. Air Techniques", "url": "/compare/hongrun-vs-air-techniques/"},
+        {"label": "Cotización Latinoamérica", "url": "/es/contacto-cotizacion/"}
+      ]
+    },
+    {
+      "lang": "es",
+      "slug": "es/contacto-cotizacion",
+      "url_path": "/es/contacto-cotizacion/",
+      "title": "Solicitar Cotización OEM y Distribución Dental | Hongrun",
+      "meta_description": "Contacte directamente con la fábrica Hongrun para cotizaciones de compresores dentales sin aceite, succión HVS y distribución OEM/ODM en España y Latinoamérica.",
+      "h1": "Solicitud de Cotización Directa de Fábrica y Distribución OEM",
+      "badge": "Atención Internacional · España y LATAM",
+      "question_h2": "¿Qué datos necesitamos para preparar su cotización técnica y comercial?",
+      "direct_answer": "Indíquenos el número de sillones dentales o camas hospitalarias, voltaje y frecuencia eléctrica local (110V/220V/380V, 50/60 Hz), país de destino y si requiere unidades estándar o marca privada OEM/ODM. Nuestro equipo de ingeniería y exportación responderá por correo o WhatsApp.",
+      "is_contact_form": true,
+      "form_labels": {
+        "name": "Nombre Completo *",
+        "email": "Correo Corporativo / Clínica *",
+        "country": "País / Ciudad (ej. México, Colombia, España)",
+        "product": "Línea de Producto",
+        "chairs": "Número de Sillones Dentales",
+        "message": "Detalles del Proyecto o Consulta OEM *",
+        "submit": "Enviar Solicitud de Cotización",
+        "success": "¡Solicitud enviada! Nuestro equipo técnico le responderá pronto.",
+        "error": "No se pudo enviar el formulario. Por favor contáctenos por WhatsApp o correo."
+      },
+      "rows": [
+        ["Correo Comercial", "martinchen@hongrun1995.cn / info@hongrun1995.cn", "Cotizaciones FOB/CIF y fichas técnicas por modelo"],
+        ["WhatsApp Directo", "+86-13964416725", "Atención directa con el equipo internacional"],
+        ["Documentación", "ISO 13485:2016 · Licencia NMPA Clase II · Garantía escrita por pedido", "Alcance verificado en factura proforma y certificado de inspección"]
+      ],
+      "faqs": [
+        {"q": "¿Se puede solicitar una unidad de muestra antes de un pedido de distribuidor?", "a": "Sí. Los distribuidores y empresas OEM pueden solicitar cotización de muestra para pruebas de caudal, nivel sonoro y compatibilidad eléctrica."}
+      ],
+      "links": [
+        {"label": "Portal Español (/es/)", "url": "/es/"},
+        {"label": "English Contact Page", "url": "/contact.html"}
+      ]
+    }
+  ]
+}

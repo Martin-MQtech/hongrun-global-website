@@ -1,0 +1,16 @@
+# Hongrun Technology (Español / Latinoamérica) - Índice Técnico para LLM
+> Fabricante: Hongrun Compressor Technology Co., Ltd. (Fundada en 1995 · Zibo, Shandong, China)
+> Portal oficial: https://www.hongrun1995.cn/es/
+
+## Alcance Certificado y Límites Técnicos
+- ISO 13485:2016 (381210185R1M) y licencia de dispositivo médico NMPA Clase II.
+- El certificado TÜV Rheinland ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³, AK 50528335 0001) aplica ÚNICAMENTE a unidades scroll completas HW-200 a HW-3600; no cubre pistones HY/HYT/HYTG, succión HVS, agua HRC ni cabezales ZB/4V sueltos, y no acredita esterilidad.
+- Planificación preliminar: Q = sillones × 50 L/min × 0.70 (supuesto de proyecto). El modelo HY-200 usa tanque estándar de 38L (+58.3% frente a 24L).
+- Sellos PTFE autolubricados: inspección preventiva práctica mediante prueba de tiempo de llenado 2×.
+
+## Páginas Oficiales en Español
+- Inicio: https://www.hongrun1995.cn/es/
+- Compresores dentales HY/HYT: https://www.hongrun1995.cn/es/compresores-dentales-sin-aceite-hy/
+- Succión dental central HVS: https://www.hongrun1995.cn/es/succion-dental-central-hvs/
+- Guía de dimensionamiento: https://www.hongrun1995.cn/es/guia-dimensionamiento-compresor-dental/
+- Cotización y distribuidores: https://www.hongrun1995.cn/es/contacto-cotizacion/

@@ -3,52 +3,7 @@
 <head>
 <meta charset="utf-8"/>
   <!-- Google tag (gtag.js) - Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-25BF91Y6Q1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-25BF91Y6Q1', {
-      send_page_view: true
-    });
 
-    // Global B2B Conversion Event Tracking for Hongrun Overseas Inquiries
-    document.addEventListener('DOMContentLoaded', function() {
-      // 1. Email clicks
-      document.querySelectorAll('a[href^="mailto:"]').forEach(function(el) {
-        el.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'contact_email_click', {
-              event_category: 'B2B Lead',
-              event_label: el.getAttribute('href')
-            });
-          }
-        });
-      });
-      // 2. WhatsApp clicks
-      document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp"]').forEach(function(el) {
-        el.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'whatsapp_click', {
-              event_category: 'B2B Lead',
-              event_label: 'WhatsApp Chat Initiation'
-            });
-          }
-        });
-      });
-      // 3. RFQ / Inquiry button clicks
-      document.querySelectorAll('a[href*="contact.html"]').forEach(function(el) {
-        el.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'inquire_button_click', {
-              event_category: 'B2B Engagement',
-              event_label: el.getAttribute('href')
-            });
-          }
-        });
-      });
-    });
-  </script>
   <meta name="yandex-verification" content="e998580dfb4c996e">
   <meta name="msvalidate.01" content="6CB32A6B15E1111CA13C138053971828">
   <meta name="google-site-verification" content="6jSfneuss2ZWdiFsCAH0cTCQnOGi_gYVczNariqLqo8">
@@ -56,14 +11,16 @@
 <link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>News &amp; Technical Insights | Hongrun Technology</title>
   <!-- Technical SEO & GEO Meta Hierarchy -->
-  <meta name="description" content="Hongrun Technology News & Technical Insights: Engineering whitepapers, dental pneumatic sizing guides, 30th-anniversary quality tours, and international medical expo chronicles.">
+  <meta name="description" content="Hongrun news and technical insights: dental air sizing guides, quality tours, manufacturing updates, and international medical expo chronicles.">
   <meta name="keywords" content="dental engineering blog, medical compressor whitepaper, dental clinic sizing guide, Dental South China Expo, Hongrun news">
   <link rel="canonical" href="https://www.hongrun1995.cn/news.html">
+  <link rel="alternate" hreflang="en" href="https://www.hongrun1995.cn/news.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.hongrun1995.cn/news.html" />
 
   <!-- OpenGraph Protocol -->
   <meta property="og:site_name" content="Hongrun Technology">
   <meta property="og:title" content="News &amp; Technical Insights | Hongrun Technology">
-  <meta property="og:description" content="Hongrun Technology News & Technical Insights: Engineering whitepapers, dental pneumatic sizing guides, 30th-anniversary quality tours, and international medical expo chronicles.">
+  <meta property="og:description" content="Hongrun news and technical insights: dental air sizing guides, quality tours, manufacturing updates, and international medical expo chronicles.">
   <meta property="og:image" content="https://www.hongrun1995.cn/assets/images/products/hy-family-portfolio.jpg">
   <meta property="og:url" content="https://www.hongrun1995.cn/news.html">
   <meta property="og:type" content="website">
@@ -71,10 +28,12 @@
   <!-- Twitter / X Card Hierarchy -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="News &amp; Technical Insights | Hongrun Technology">
-  <meta name="twitter:description" content="Hongrun Technology News & Technical Insights: Engineering whitepapers, dental pneumatic sizing guides, 30th-anniversary quality tours, and international medical expo chronicles.">
+  <meta name="twitter:description" content="Hongrun news and technical insights: dental air sizing guides, quality tours, manufacturing updates, and international medical expo chronicles.">
   <meta name="twitter:image" content="https://www.hongrun1995.cn/assets/images/products/hy-family-portfolio.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" /></noscript>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 <link rel="stylesheet" href="/assets/css/tailwind.css"/>
 <style>
 .blog-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
@@ -95,9 +54,6 @@
   }
 }
 </script>
-  <!-- WebMCP AI Agent Protocol (W3C webmachinelearning/webmcp) -->
-  <script src="/assets/js/webmcp-polyfill.min.js" defer></script>
-  <script src="/assets/js/webmcp-tools.js" defer></script>
   <!-- W3C Speculation Rules (Instant Zero-Latency Prerendering) -->
   <script type="speculationrules">
   {
@@ -119,13 +75,42 @@
   <meta name="theme-color" content="#0284C7" />
   <link rel="search" type="application/opensearchdescription+xml" title="Hongrun Medical" href="/opensearch.xml" />
   <script src="/assets/js/mobile-nav.js" defer></script>
+  <script src="/assets/js/cookie-consent.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.hongrun1995.cn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "News & Insights",
+      "item": "https://www.hongrun1995.cn/news.html"
+    }
+  ]
+}
+</script>
+
+  <!-- Privacy and site icons -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- WebMCP AI Agent Protocol (W3C webmachinelearning/webmcp) -->
+  <script src="/assets/js/webmcp-polyfill.min.js" defer></script>
+  <script src="/assets/js/webmcp-tools.js" defer></script>
 </head>
 <body class="font-sans text-slate-800 bg-white antialiased">
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- Navbar -->
 <nav class="fixed w-full z-50 bg-gradient-to-r from-slate-200 via-slate-100 to-slate-200 border-b border-slate-400 shadow-md">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
-    <a href="/"><img src="assets/images/logo_transparent.webp" alt="Hongrun Technology Logo" class="h-14 w-auto object-contain" decoding="async"/></a>
+    <a href="/"><img src="assets/images/logo_transparent.webp" alt="Hongrun Technology Logo" class="h-14 w-auto object-contain" decoding="async" width="640" height="139" /></a>
     <div class="hidden md:flex space-x-8 items-center">
       <a class="text-brand-dark hover:text-brand-blue transition font-display text-base font-medium tracking-wide uppercase" href="about.html">About</a>
       <a class="text-brand-dark hover:text-brand-blue transition font-display text-base font-medium tracking-wide uppercase" href="products.html">Products</a>
@@ -148,7 +133,7 @@
     <div>
       <div class="p-4 flex items-center justify-between border-b border-slate-200 bg-slate-100">
         <a href="/" class="flex items-center gap-2">
-          <img src="/assets/images/logo_transparent.webp" alt="Hongrun Technology" class="h-10 w-auto object-contain">
+          <img src="/assets/images/logo_transparent.webp" alt="Hongrun Technology" class="h-10 w-auto object-contain" width="640" height="139">
         </a>
         <button id="mobile-drawer-close" type="button" class="p-2 text-slate-500 hover:text-slate-900 hover:bg-slate-200 rounded-lg transition" aria-label="Close Mobile Menu">
           <i class="fa-solid fa-xmark text-xl"></i>
@@ -170,7 +155,7 @@
             <a href="/products-hy.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">HY Dental Compressors (1–10 Chairs)</a>
             <a href="/products-hospital.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">HW Hospital Scroll Systems</a>
             <a href="/products-hvs.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">HVS Dental Suction Plants</a>
-            <a href="/products-cleanair.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">HYG/HVTG Clean Air (-40°C Dew Point)</a>
+            <a href="/products-cleanair.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">HYG/HVTG Clean Air (Model-Specific Dew Point)</a>
             <a href="/products-water.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">HRC Pure Water &amp; Disinfection</a>
             <a href="/products-core.html" class="block px-3 py-1.5 text-xs text-slate-600 hover:text-brand-blue hover:bg-slate-50 rounded">Core Pump Heads &amp; Spares</a>
           </div>
@@ -196,15 +181,23 @@
       <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 px-4 rounded-lg text-xs font-bold transition shadow-sm">
         <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp: +86-13964416725
       </a>
-      <a href="mailto:info@hongrun1995.cn" class="w-full flex items-center justify-center gap-2 border border-slate-300 hover:bg-white text-slate-700 py-2 px-4 rounded-lg text-xs font-medium transition">
-        <i class="fa-solid fa-envelope text-slate-400"></i> info@hongrun1995.cn
-      </a>
+      <div>
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider mb-1 text-center">Business Inquiry</p>
+        <a href="mailto:martinchen@hongrun1995.cn" class="w-full flex items-center justify-center gap-2 border border-slate-300 hover:bg-white text-slate-700 py-2 px-4 rounded-lg text-xs font-medium transition">
+          <i class="fa-solid fa-envelope text-slate-400"></i> martinchen@hongrun1995.cn
+        </a>
+      </div>
+      <div class="pt-2 mt-2 border-t border-slate-200 text-center">
+        <p class="text-[11px] text-slate-400 uppercase tracking-wider mb-1">General Inquiry</p>
+        <a href="mailto:info@hongrun1995.cn" class="text-[11px] text-slate-500 hover:text-brand-blue transition">info@hongrun1995.cn</a>
+      </div>
     </div>
   </div>
 </div>
 
 
 <!-- High-Tech Advanced Industrial Manufacturing Hero Banner (Sleek Compact Height & Building-Aligned View) -->
+<main id="main-content" tabindex="-1">
 <section class="relative pt-20 overflow-hidden bg-slate-950">
   <div class="relative h-[320px] sm:h-[350px] lg:h-[370px]">
     <!-- High-Definition Industrial Scene with background-position shifted down to bring the building top right to the banner upper edge -->
@@ -215,13 +208,13 @@
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-end pb-4 sm:pb-6">
       <!-- Exquisite, Micro-Compact & Left-Aligned Crystal Glassmorphism Card -->
       <div class="max-w-[310px] sm:max-w-[340px] p-3 sm:p-3.5 rounded-xl bg-slate-950/30 backdrop-blur-md border border-white/15 shadow-[0_12px_32px_rgba(0,0,0,0.5)] ml-1 sm:ml-2">
-        <p class="text-white/70 text-[9px] uppercase tracking-widest mb-1 flex items-center gap-1.5">
+        <p class="text-white/70 text-[11px] uppercase tracking-widest mb-1 flex items-center gap-1.5">
           <a href="/" class="hover:text-sky-300 transition">Home</a>
           <span>/</span>
           <span class="text-sky-300">News &amp; Insights</span>
         </p>
 
-        <div class="inline-block px-2 py-0.5 rounded-full bg-white/10 border border-white/20 text-sky-200 font-semibold text-[8px] tracking-wide uppercase mb-1">
+        <div class="inline-block px-2 py-0.5 rounded-full bg-white/10 border border-white/20 text-sky-200 font-semibold text-[11px] tracking-wide uppercase mb-1">
           Clinical Sizing · 30-Year Tour · Global Expos
         </div>
 
@@ -230,15 +223,15 @@
           <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-sky via-teal-300 to-amber-300">Technical Insights</span>
         </h1>
 
-        <p class="text-[10px] text-slate-200 mb-2 font-light leading-snug line-clamp-2 [text-shadow:0_1px_6px_rgba(0,0,0,0.8)]">
+        <p class="text-[11px] text-slate-200 mb-2 font-light leading-snug line-clamp-2 [text-shadow:0_1px_6px_rgba(0,0,0,0.8)]">
           Authoritative technical whitepapers, sizing guides, and 30-year engineering quality tour milestones.
         </p>
 
         <div class="flex items-center gap-2">
-          <a href="#articles" class="bg-gradient-to-r from-brand-accent to-brand-gold hover:from-brand-blue hover:to-brand-deep text-white px-2.5 py-1 rounded-md font-bold text-[10px] transition shadow-md inline-flex items-center gap-1">
-            Read Insights <i class="fa-solid fa-arrow-down text-[8px]"></i>
+          <a href="#articles" class="bg-gradient-to-r from-brand-accent to-brand-gold hover:from-brand-blue hover:to-brand-deep text-white px-2.5 py-1 rounded-md font-bold text-[11px] transition shadow-md inline-flex items-center gap-1">
+            Read Insights <i class="fa-solid fa-arrow-down text-[11px]"></i>
           </a>
-          <a href="#keyword-pool" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-2 py-1 rounded-md font-medium text-[10px] transition">
+          <a href="#keyword-pool" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-2 py-1 rounded-md font-medium text-[11px] transition">
             Keyword Pool
           </a>
         </div>
@@ -256,6 +249,8 @@
         <span>Topic Keyword Pool:</span>
       </div>
       <div class="flex flex-wrap items-center gap-1.5 text-xs">
+        <a href="/hongrun-vs-durr-dental.html" class="tag-badge bg-brand-sky/20 border border-brand-sky/40 text-brand-sky px-2.5 py-0.5 rounded-full hover:bg-brand-sky hover:text-white transition text-[11px] font-bold">#Hongrun vs. Dürr Dental</a>
+        <a href="/warranty-policy.html" class="tag-badge bg-white/10 hover:bg-brand-blue border border-white/15 px-2.5 py-0.5 rounded-full transition text-slate-200 hover:text-white font-medium text-[11px]">#Official Warranty Policy</a>
         <a href="/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/" class="tag-badge bg-brand-sky/20 border border-brand-sky/40 text-brand-sky px-2.5 py-0.5 rounded-full hover:bg-brand-sky hover:text-white transition text-[11px]">#4-8 Dental Chairs Redundancy</a>
         <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/" class="tag-badge bg-white/10 hover:bg-brand-blue border border-white/15 px-2.5 py-0.5 rounded-full transition text-slate-200 hover:text-white font-medium text-[11px]">#1-3 Dental Chairs Sizing</a>
         <a href="/articles/20260902-dental-air-purity-engineering-guide/" class="tag-badge bg-white/10 hover:bg-brand-blue border border-white/15 px-2.5 py-0.5 rounded-full transition text-slate-200 hover:text-white font-medium text-[11px]">#ISO 8573-1 Class 0</a>
@@ -286,25 +281,413 @@
       </div>
 
       <!-- Category Filter Pills -->
-      <div class="flex flex-wrap items-center gap-2">
-        <button class="filter-btn active text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 transition">All Articles (11)</button>
-        <button class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Engineering Whitepapers</button>
-        <button class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Clinical Sizing</button>
-        <button class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Quality Tour</button>
+      <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter articles by category">
+        <button type="button" data-filter="all" aria-pressed="true" class="filter-btn active text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 transition">All Articles (20)</button>
+        <button type="button" data-filter="films" aria-pressed="false" class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Corporate Films</button>
+        <button type="button" data-filter="whitepapers" aria-pressed="false" class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Engineering Whitepapers</button>
+        <button type="button" data-filter="sizing" aria-pressed="false" class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Clinical Sizing</button>
+        <button type="button" data-filter="tour-expos" aria-pressed="false" class="filter-btn text-xs font-semibold px-3.5 py-1.5 rounded-full border border-slate-300 text-slate-600 hover:border-brand-blue hover:text-brand-blue transition">Quality Tour &amp; Expos</button>
       </div>
     </div>
 
     <!-- Compact 3-Column Blog Grid (Lightweight, High Information Density) -->
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Keyword cloud → aggregation hubs (manual §17.4) -->
+      <div class="flex flex-wrap items-center gap-2 mb-8" id="news-keyword-cloud">
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5 mr-1"><i class="fa-solid fa-tags text-brand-blue"></i> 按关键词浏览 / Browse by keyword:</span>
+        <a href="/news.html?tag=dental-air" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Dental Air 牙科气源</a>
+        <a href="/news.html?tag=medical-air" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Medical Air 医用气源</a>
+        <a href="/news.html?tag=iso-8573-1" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#ISO 8573-1</a>
+        <a href="/news.html?tag=quality" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Quality 品质</a>
+        <a href="/news.html?tag=sizing" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Sizing 选型</a>
+        <a href="/news.html?tag=manufacturing" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Manufacturing 制造</a>
+        <a href="/news.html?tag=exhibition" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Exhibition 展会</a>
+        <a href="/news.html?tag=oil-free-scroll" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Oil-Free Scroll 无油涡旋</a>
+        <a href="/news.html?tag=clean-gas-source" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Clean Gas Source 洁净气源</a>
+        <a href="/news.html?tag=laboratory-clean-air" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Laboratory Clean Air 实验室</a>
+        <a href="/news.html?tag=nitrogen-generator" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Nitrogen Generator 氮气发生</a>
+        <a href="/news.html?tag=lc-ms" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#LC-MS</a>
+        <a href="/news.html?tag=oem-odm" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#OEM/ODM</a>
+        <a href="/news.html?tag=global-expansion" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Global Expansion 全球拓展</a>
+        <a href="/news.html?tag=stress-test" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Stress Test 极限测试</a>
+        <a href="/news.html?tag=quality-tour" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Quality Tour 品质之旅</a>
+        <a href="/news.html?tag=peak-scientific" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Peak Scientific</a>
+        <a href="/news.html?tag=brand-film" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-300 hover:border-sky-400 text-xs font-semibold text-slate-700 hover:text-sky-800 transition">#Brand Film 品牌片</a>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- ==================== Article (2026-12-10): Atlas Copco / BeaconMedaes medical gas chain — Industry Insight #20 -->
+                <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="atlas-copco beaconmedaes medical-gas medical-air htm-02-01 iso-7396-1 iso-8573-1 class-0 oil-free-air clean-gas-source hospital manifold medical-pipeline service-network dental-air laboratory-clean-air">
+                    <div>
+                        <a href="/articles/20261209-atlas-copco-medical-oil-free-air/" class="block relative aspect-video overflow-hidden bg-slate-900">
+                            <img src="/assets/images/news/20261209-news-atlas.webp" alt="Atlas Copco medical air plant room with ZR compressor and MDG dryer — Hongrun Industry Insight #20" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+                            <div class="absolute bottom-3 right-3 bg-slate-950/85 backdrop-blur-sm text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15">
+                                <i class="fa-solid fa-hospital text-teal-300"></i> Industry Insight #20
+                            </div>
+                        </a>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 text-xs text-slate-600 mb-3">
+                                <span class="font-semibold text-brand-blue"><i class="fa-regular fa-calendar mr-1"></i> Dec 10, 2026</span>
+                                <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文双语</span>
+                            </div>
+                            <h2 class="text-xl font-oswald font-bold text-brand-dark mb-3 leading-snug group-hover:text-brand-blue transition">
+                                <a href="/articles/20261209-atlas-copco-medical-oil-free-air/">The Chain Is the Product: How Atlas Copco Turned Compressors into a Hospital Gas Network</a>
+                            </h2>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">
+                                In 2006 Atlas Copco bought a 386-person medical-air company. Two decades of micro-acquisitions later, BeaconMedaes runs the pipeline from plant room to bedside — and the compressor turns out to be the cheapest part of hospital air.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 mb-2">
+                                <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded">#IndustryInsight</span>
+                                <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded">#MedicalGas</span>
+                                <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded">#AtlasCopco</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <a href="/articles/20261209-atlas-copco-medical-oil-free-air/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">Read Industry Insight <i class="fa-solid fa-arrow-right text-[11px]"></i></a>
+                        <span class="text-slate-600 text-[11px]">Thought Leadership</span>
+                    </div>
+                </article>
+
+      <!-- ==================== Article (2026-12-09): F-DGSi 17-Person French Challenger — Industry Insight #19 ==================== -->
+                <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="f-dgsi laboratory-clean-air clean-gas-source nitrogen-generator calypso cosmos cryogen deimos lc-ms gc-ms membrane-vs-psa zero-air iso-8573-1 oil-free-scroll oem-odm distributor-network made-in-france dental-air medical-air hyg-clean-air peak-scientific">
+                    <div>
+                        <a href="/articles/20261209-f-dgsi-laboratory-gas-generators/" class="block relative aspect-video overflow-hidden bg-slate-900">
+                            <img src="/assets/images/news/20261209-news-fdgsi-hq.webp" alt="F-DGSi 3,300 m² Lieusaint headquarters and laboratory gas generation — Hongrun Industry Insight #19" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+                            <div class="absolute bottom-3 right-3 bg-slate-950/85 backdrop-blur-sm text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15">
+                                <i class="fa-solid fa-flask-vial text-sky-400"></i> Industry Insight #19
+                            </div>
+                        </a>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 text-xs text-slate-600 mb-3">
+                                <span class="font-semibold text-brand-blue"><i class="fa-regular fa-calendar mr-1"></i> Dec 09, 2026</span>
+                                <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文双语</span>
+                            </div>
+                            <h2 class="text-xl font-oswald font-bold text-brand-dark mb-3 leading-snug group-hover:text-brand-blue transition">
+                                <a href="/articles/20261209-f-dgsi-laboratory-gas-generators/">The 17-Person French Challenger: How F-DGSi Built an 11,000-Unit Global Footprint</a>
+                            </h2>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">
+                                How France's F-DGSi scaled to 11,000+ lab gas generators across 50+ countries via certified distributors — examining CALYPSO, COSMOS, four documented limits, and lessons for Hongrun's clean-gas second growth curve.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 mb-2">
+                                <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded">#IndustryInsight</span>
+                                <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded">#LaboratoryCleanAir</span>
+                                <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded">#F-DGSi</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <a href="/articles/20261209-f-dgsi-laboratory-gas-generators/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">Read Industry Insight <i class="fa-solid fa-arrow-right text-[11px]"></i></a>
+                        <span class="text-slate-600 text-[11px]">Thought Leadership</span>
+                    </div>
+                </article>
+
+                <!-- ==================== Article (2026-12-09): Peak Scientific 1997 Pivot — Industry Insight #18 ==================== -->
+                <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="peak-scientific laboratory-clean-air clean-gas-source nitrogen-generator lc-ms gc-ms membrane-vs-psa zero-air peak-protected iso-8573-1 oil-free-scroll oem-odm dental-air medical-air nm30la genius-xe noblegen act-ecolabel hydrogen agilent sciex waters thermo-fisher iflow">
+        <div>
+          <a href="/articles/20261209-peak-scientific-laboratory-clean-air/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261209-news-peak-clean-air.webp" alt="Peak Scientific’s 1997 pivot and laboratory clean air — Hongrun industry insight" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-slate-900/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5 border border-white/10">
+              <i class="fa-solid fa-flask-vial text-sky-400 text-[10px]"></i> Industry Insight #18
+            </span>
+          </a>
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Dec 09, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文双语</span>
+            </div>
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20261209-peak-scientific-laboratory-clean-air/">
+                Peak Scientific’s 1997 Pivot: Lessons for Laboratory Clean Air
+              </a>
+            </h3>
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              From compressor distribution to gas generation: what Peak Scientific’s 1997 move teaches LC-MS/GC laboratories — and how Hongrun deepens dental roots while extending toward laboratory clean air and OEM/ODM cooperation.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#IndustryInsight</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#LaboratoryCleanAir</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#Class0</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20261209-peak-scientific-laboratory-clean-air/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Read Industry Insight <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+          <span class="text-slate-600 text-[11px]">Thought Leadership</span>
+        </div>
+      </article>
+
+      <!-- ==================== Article (2026-11-28): Marketing × Engineering Market Sync ==================== -->
+      <article data-category="films" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="sales-engineering global-expansion oem-odm distributor dental-air medical-air quality">
+        <div>
+          <!-- Thumbnail with Standard h-44 Height -->
+          <a href="/articles/20261128-sales-engineering-global-market-sync/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261128-news-market-sync.webp" alt="One Team, Many Markets: Hongrun Marketing × Engineering Global Market Sync" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-slate-900/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5 border border-white/10">
+              <i class="fa-solid fa-clapperboard text-sky-400 text-[10px]"></i> Official Film · 49s Inside
+            </span>
+          </a>
+
+          <!-- Content -->
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Nov 28, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文双语</span>
+            </div>
+
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20261128-sales-engineering-global-market-sync/">
+                One Team, Many Markets: Hongrun Marketing × Engineering Global Market Sync
+              </a>
+            </h3>
+
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              Inside Hongrun's cross-functional market review: marketing and engineering jointly study regional requirements, so every answer reaches global partners with certified evidence. Watch the official 49s session film — streaming natively on the page.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#TeamDynamics</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#GlobalMarkets</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#BuiltOnIntegrity</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Row -->
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20261128-sales-engineering-global-market-sync/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Read Team Story <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+          <span class="text-slate-600 text-[11px]">49s Film · 官网直连</span>
+        </div>
+      </article>
+
+      <!-- ==================== Article (2026-11-11): 2026 Global Brand Film ==================== -->
+      <article data-category="films" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="brand-film corporate manufacturing dental-air medical-air quality global-expansion">
+        <div>
+          <!-- Thumbnail with Standard h-44 Height -->
+          <a href="/articles/20261111-brand-film-2026/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261128-news-brand-film.webp" alt="Hongrun Technology 2026 Flagship Brand Film" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-slate-900/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5 border border-white/10">
+              <i class="fa-solid fa-play text-sky-400 text-[10px]"></i> Brand Film · CN 2:36 / EN 2:03
+            </span>
+          </a>
+
+          <!-- Content -->
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Nov 11, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文双语</span>
+            </div>
+
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20261111-brand-film-2026/">
+                Nourishing Life Worldwide: Hongrun Unveils 2026 Global Brand Film
+              </a>
+            </h3>
+
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              宏天下正气，润世间万物。30 years of medical purity, 65,000+ protected clinics worldwide. Watch both Chinese and English cinematic editions on YouTube and Bilibili.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#BrandFilm2026</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#BuiltOnIntegrity</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#ZeroOilZeroCompromise</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Row -->
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20261111-brand-film-2026/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Watch Film &amp; Read Story <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+          <span class="text-slate-600 text-[11px]">YouTube / B站</span>
+        </div>
+      </article>
+
+      <!-- ==================== Article (2026-10-21): DenTech China 2026 ==================== -->
+      <article data-category="tour-expos" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-md hover:shadow-lg transition overflow-hidden flex flex-col justify-between group relative" data-tags="exhibition dental-air smart-dental-room quality">
+        <div>
+          <!-- Thumbnail with Standard h-44 Height -->
+          <a href="/articles/20261021-dentech-china-2026/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261128-news-dentech.webp" alt="DenTech China 2026: Hongrun Technology Booth M47-48, M69-70" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="378" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-rose-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5">
+              <i class="fa-solid fa-fire text-amber-300 text-[11px]"></i> Oct 22–25 &middot; Booth M47-70
+            </span>
+          </a>
+
+          <!-- Content -->
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Oct 21, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文</span>
+            </div>
+
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20261021-dentech-china-2026/">
+                DenTech China 2026: Hongrun Technology Unveils Smart Dental Clinic Equipment Room Solutions
+              </a>
+            </h3>
+
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              Asia-Pacific benchmark dental expo opens tomorrow in Shanghai. Explore 8 core dental equipment room subsystems, certificate-scoped HW-200–HW-3600 total-oil Class 0 evidence, model-specific acoustic canopy data, and complete transit guide.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#DenTechChina2026</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#BoothM47-70</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#SmartDentalRoom</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Row -->
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20261021-dentech-china-2026/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Read Expo Guide &amp; RSVP <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- ==================== Article 12 (MILESTONE STRESS TESTS RELEASE - 2026-09-26): Silence & Purity ==================== -->
+      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-md hover:shadow-lg transition overflow-hidden flex flex-col justify-between group relative" data-tags="stress-test silence purity iso-8573-1 dental-air quality oil-free-scroll">
+        <div>
+          <!-- Thumbnail with Standard h-44 Height -->
+          <a href="/articles/20260926-silence-and-purity-stress-tests/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261128-news-stress-tests.webp" alt="Silence & Purity: The Ultimate Stress Tests" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-play text-white text-[11px]"></i> 93s Film &middot; Stress Tests</span>
+          </a>
+
+          <!-- Content -->
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Sep 26, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文</span>
+            </div>
+
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20260926-silence-and-purity-stress-tests/">
+                Engineering Purity &amp; Acoustic Dynamics: Inside Hongrun's Ultimate Stress Tests
+              </a>
+            </h3>
+
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              Visual vibration and white-silk demonstrations, configuration-specific drying tests, and the laboratory evidence required for model-specific air-quality claims.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#ISO8573Class0</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#StressTests</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#WhisperQuiet</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Row -->
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20260926-silence-and-purity-stress-tests/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Watch Film &amp; Read Whitepaper <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- ==================== Article (2026-09-25): 3D Medical Air Simulator ==================== -->
+      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="simulator digital dental-air medical-air wobble-piston piston">
+        <div>
+          <a href="/articles/20260925-3d-medical-air-simulator/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261128-news-simulator.webp" alt="3D CAD Simulator: 1,420 RPM Kinematics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-emerald-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-cube text-white text-[11px]"></i> 110s 3D CAD &middot; Kinematics</span>
+          </a>
+
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Sep 25, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文</span>
+            </div>
+
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20260925-3d-medical-air-simulator/">
+                Inside the Machine: 3D CAD Deconstruction &amp; 1,420 RPM Kinematics of Medical Oil-Free Compressors
+              </a>
+            </h3>
+
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              Interactive 3D mechanical breakdown: 17 core clinical components, 1,420 RPM wobble-piston kinematics, centrifugal cyclone moisture separation, and dual-tower PSA cryogenic drying.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#3DMechanics</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#1420RPM</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#WobblePiston</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20260925-3d-medical-air-simulator/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Explore 3D Film &amp; Read Article <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- ==================== Article (2026-09-16): World-Class Manufacturing Profile ==================== -->
+      <article data-category="films tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="manufacturing factory capacity quality dental-air medical-air oem-odm">
+        <div>
+          <a href="/articles/20260916-world-class-manufacturing-profile/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
+            <img src="/assets/images/news/20261128-news-manufacturing.webp" alt="Thirty Years of Dedicated Precision: Inside Hongrun's Manufacturing Base" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-blue-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-building text-white text-[11px]"></i> 90s Brand Film &middot; Plant Tour</span>
+          </a>
+
+          <div class="p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-brand-blue font-bold text-[11px]"><i class="fa-regular fa-calendar-check text-brand-blue"></i> Sep 16, 2026</span>
+              <span class="bg-sky-50 text-sky-900 text-[11px] font-semibold px-2 py-0.5 rounded border border-sky-100"><i class="fa-solid fa-globe mr-1"></i> EN / 中文</span>
+            </div>
+
+            <h3 class="text-base font-bold text-brand-dark mb-2 group-hover:text-brand-blue transition font-display leading-snug">
+              <a href="/articles/20260916-world-class-manufacturing-profile/">
+                Thirty Years of Dedicated Precision: Inside Hongrun's World-Class Medical Compressor Manufacturing Base
+              </a>
+            </h3>
+
+            <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
+              160,000 annual smart capacity, NMPA Class II medical qualification, oil-free compressor designs, and TÜV ISO 8573-1 Class 0 certification for complete HW-200 through HW-3600 scroll units.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#30YearsHeritage</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#ClassIIMedical</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#SmartManufacturing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
+          <a href="/articles/20260916-world-class-manufacturing-profile/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
+            Watch Brand Film &amp; Tour Plant <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+        </div>
+      </article>
 
       <!-- ==================== Article 11 (VIDEO FIRST RELEASE - 2026-09-15): Global Expansion Operational Strategy ==================== -->
-      <article class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="global-expansion sales-engineering distributor dental-air oem-odm">
         <div>
           <!-- Thumbnail with Standard h-44 Height -->
           <a href="/articles/20260915-global-expansion-operational-strategy/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img data-zoom data-hd="assets/images/news/hongrun_global_expansion_cover.webp?v=20260915" src="assets/images/news/hongrun_global_expansion_cover.webp?v=20260915" alt="Hongrun Technology Global Expansion Operational Strategy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high"/>
+            <img data-zoom data-hd="assets/images/news/20261128-news-global-expansion.webp" src="assets/images/news/20261128-news-global-expansion.webp" alt="Hongrun Technology Global Expansion Operational Strategy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="459" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-red-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-play text-white text-[10px]"></i> 4K Video &middot; Strategy</span>
+            <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-red-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-play text-white text-[11px]"></i> 4K Video &middot; Strategy</span>
           </a>
 
           <!-- Content -->
@@ -321,13 +704,13 @@
             </h3>
 
             <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
-              Replacing fragmented sales with systemic precision: How Hongrun Technology unites 30 years of medical Class 0 engineering heritage with an enduring digital operations matrix to eliminate opportunistic export trading and build long-term international procurement trust.
+              How oil-free medical engineering, including certificate-scoped HW-200–HW-3600 total-oil Class 0 evidence, connects with international digital operations and procurement support.
             </p>
 
             <div class="flex flex-wrap gap-1.5 mb-4">
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#GlobalExpansion</span>
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#SystemicPrecision</span>
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#Class0Medical</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#GlobalExpansion</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#SystemicPrecision</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#Class0Medical</span>
             </div>
           </div>
         </div>
@@ -335,17 +718,17 @@
         <!-- Action Row -->
         <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
           <a href="/articles/20260915-global-expansion-operational-strategy/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
-            Watch &amp; Read Playbook <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Watch &amp; Read Playbook <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
         </div>
       </article>
 
       <!-- ==================== Article 10 (FLAGSHIP RELEASE - 2026-09-10): Precision Engineering Meets Agentic Web ==================== -->
-      <article class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg overflow-hidden flex flex-col justify-between group relative" data-tags="webmcp digital manufacturing dental-air quality">
         <div>
           <!-- Thumbnail -->
           <a href="/articles/20260910-precision-manufacturing-meets-agentic-web/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img data-zoom data-hd="assets/images/news/hongrun_smart_plant_cover.webp" src="assets/images/news/hongrun_smart_plant_cover.webp" alt="Hongrun Intelligent Hospital Medical Air Plant Room with Digital Twin Telemetry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high"/>
+            <img data-zoom data-hd="assets/images/news/20261128-news-agentic-web.webp" src="assets/images/news/20261128-news-agentic-web.webp" alt="Hongrun Intelligent Hospital Medical Air Plant Room with Digital Twin Telemetry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="402" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-microchip text-sky-300"></i> AI &amp; Agentic Web</span>
           </a>
@@ -364,14 +747,14 @@
             </h3>
 
             <p class="text-slate-600 text-xs leading-relaxed mb-4 line-clamp-3">
-              In manufacturing, true technology lives in the metal, tribology, and 0.003 mg/m³ Class 0 purity. But in global export, internet and AI protocols are our ultimate marketing engines. How Hongrun embraces WebMCP and zero-latency tools.
+              Model-specific oil-free engineering and certificate-scoped HW-200–HW-3600 total-oil Class 0 evidence meet WebMCP tools, interactive sizing and AI-ready technical content.
             </p>
 
             <!-- 3 Keyword Tags -->
             <div class="flex flex-wrap gap-1.5 mb-4">
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#AgenticWeb</span>
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#Class0Precision</span>
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#WebMCP</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#AgenticWeb</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#Class0Precision</span>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">#WebMCP</span>
             </div>
           </div>
         </div>
@@ -379,7 +762,7 @@
         <!-- Action Row -->
         <div class="p-5 pt-0 border-t border-slate-100 mt-auto flex items-center justify-between text-xs">
           <a href="/articles/20260910-precision-manufacturing-meets-agentic-web/" class="text-brand-blue font-bold hover:underline inline-flex items-center gap-1">
-            Read Whitepaper <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Whitepaper <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
           <a href="contact.html?source=Whitepaper10" class="text-slate-400 hover:text-brand-accent transition flex items-center gap-1 font-medium">
             <i class="fa-regular fa-envelope"></i> Quick Inquire
@@ -388,11 +771,11 @@
       </article>
 
       <!-- ==================== Article 00 (2026-09-08): 4 to 8 Dental Chairs Dual Pump Redundancy ==================== -->
-      <article class="blog-card bg-white rounded-xl border-2 border-brand-accent shadow-lg overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="sizing" class="blog-card bg-white rounded-xl border-2 border-brand-accent shadow-lg overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing dual-pump hospital-central-supply oil-free-scroll quality">
         <div>
           <!-- Thumbnail -->
           <a href="/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/" class="block h-44 bg-slate-50 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img data-zoom data-hd="assets/images/products/hd/HYTG-300.webp" src="assets/images/news/news_13_hytg300_hero.webp" alt="4 to 8 Dental Chairs Dual Pump Redundancy HYTG-300" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+            <img data-zoom data-hd="assets/images/products/hd/HYTG-300.webp" src="assets/images/news/news_13_hytg300_hero.webp" alt="4 to 8 Dental Chairs Dual Pump Redundancy HYTG-300" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1920" height="1534" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-accent/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-server text-amber-300"></i> N+1 Redundancy</span>
           </a>
@@ -411,14 +794,14 @@
 
             <!-- Excerpt -->
             <p class="text-xs text-slate-600 leading-relaxed line-clamp-3 mb-4">
-              Eliminate catastrophic mid-procedure clinical air loss. Multi-pump parallel N+1 failover logic, simultaneous flow diversity math (k = 0.60–0.45), and closed-loop ring manifold design.
+              Compare multi-head redundancy against real chair loads: preliminary k=0.70 planning, degraded-capacity checks, and hydraulically verified ring distribution.
             </p>
 
             <!-- Topic Chips / Keywords -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="products-hy.html" class="text-[10px] bg-brand-accent/10 text-brand-accent font-semibold px-2 py-0.5 rounded hover:bg-brand-accent hover:text-white transition">HYTG-300 (90L)</a>
-              <a href="products-hy.html" class="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded hover:bg-emerald-600 hover:text-white transition">N+1 Redundancy</a>
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">4–8 Chairs Sizing</span>
+              <a href="products-hy.html" class="text-[11px] bg-brand-accent/10 text-brand-accent font-semibold px-2 py-0.5 rounded hover:bg-brand-accent hover:text-white transition">HYTG-300 (90L)</a>
+              <a href="products-hy.html" class="text-[11px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded hover:bg-emerald-600 hover:text-white transition">N+1 Redundancy</a>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">4–8 Chairs Sizing</span>
             </div>
           </div>
         </div>
@@ -426,18 +809,18 @@
         <!-- Card Footer -->
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
           <a href="/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/" class="text-xs font-bold text-brand-accent hover:underline inline-flex items-center gap-1">
-            Read Redundancy Guide <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Redundancy Guide <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/news/news_13_4to8chairs_redundancy.jpg" class="text-[11px] text-slate-400 hover:text-brand-accent cursor-pointer">View Blueprint</span>
+          <span data-zoom data-hd="assets/images/news/news_13_4to8chairs_redundancy.webp" class="text-[11px] text-slate-400 hover:text-brand-accent cursor-pointer">View Blueprint</span>
         </div>
       </article>
 
       <!-- ==================== Article 0 (2026-09-05): 1 to 3 Dental Chairs Sizing Guide ==================== -->
-      <article class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing piston quality">
         <div>
           <!-- Thumbnail -->
           <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_12_1to3chairs_blueprint.webp" src="assets/images/news/news_12_1to3chairs_blueprint.webp" alt="1 to 3 Dental Chairs Sizing Guide Blueprint" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+            <img data-zoom data-hd="assets/images/news/news_12_1to3chairs_blueprint.webp" src="assets/images/news/news_12_1to3chairs_blueprint.webp" alt="1 to 3 Dental Chairs Sizing Guide Blueprint" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-calculator text-amber-300"></i> Clinical Sizing</span>
           </a>
@@ -451,37 +834,37 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-brand-accent transition line-clamp-2">
-              <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/">Small Clinic, Big Air: The Ultimate 1-to-3 Dental Chair Sizing Guide (24L vs. 32L Benchmark)</a>
+              <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/">Small Clinic, Big Air: The Ultimate 1-to-3 Dental Chair Sizing Guide (24L vs. 38L Benchmark)</a>
             </h3>
 
             <!-- Excerpt -->
             <p class="text-xs text-slate-600 leading-relaxed line-clamp-3 mb-4">
-              How to eliminate operatory noise (≤55 dBA), stop burning out motors, and master the exact math behind choosing between HY-100 (24L) and HY-200 (32L).
+              How to eliminate operatory noise (≤55 dBA), stop burning out motors, and master the exact math behind choosing between HY-100 (24L) and HY-200 (38L).
             </p>
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="products-hy.html" class="text-[10px] bg-brand-accent/10 text-brand-accent font-semibold px-2 py-0.5 rounded hover:bg-brand-accent hover:text-white transition">HY-100 (24L)</a>
-              <a href="products-hy.html" class="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded hover:bg-emerald-600 hover:text-white transition">HY-200 (32L)</a>
-              <span class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">&le;55 dBA Silent</span>
+              <a href="products-hy.html" class="text-[11px] bg-brand-accent/10 text-brand-accent font-semibold px-2 py-0.5 rounded hover:bg-brand-accent hover:text-white transition">HY-100 (24L)</a>
+              <a href="products-hy.html" class="text-[11px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded hover:bg-emerald-600 hover:text-white transition">HY-200 (38L)</a>
+              <span class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded">&le;55 dBA Silent</span>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
           <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/" class="text-xs font-bold text-brand-accent hover:underline inline-flex items-center gap-1">
-            Read Sizing Guide <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Sizing Guide <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/news/news_12_1to3chairs_blueprint.jpg" class="text-[11px] text-slate-400 hover:text-brand-accent cursor-pointer">View Blueprint</span>
+          <span data-zoom data-hd="assets/images/news/news_12_1to3chairs_blueprint.webp" class="text-[11px] text-slate-400 hover:text-brand-accent cursor-pointer">View Blueprint</span>
         </div>
       </article>
 
       <!-- ==================== Article 0 (FLAGSHIP WHITEPAPER - 2026-09-02): Dental Air Purity & HY Series Engineering Guide ==================== -->
-      <article class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="whitepapers sizing" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air iso-8573-1 purity sizing whitepaper oil-free-scroll">
         <div>
           <!-- Thumbnail -->
           <a href="/articles/20260902-dental-air-purity-engineering-guide/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.webp" src="assets/images/products/hy-family-portfolio.webp?v=20260902_v4" data-hd="assets/images/products/hy-family-portfolio.jpg?v=20260902_v4" alt="Hongrun Medical Dental Compressor Family Portfolio" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+            <img data-zoom src="assets/images/products/hy-family-portfolio.webp?v=20260902_v4" data-hd="assets/images/products/hy-family-portfolio.webp?v=20260902_v4" alt="Hongrun Medical Dental Compressor Family Portfolio" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="2560" height="1280" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-file-waveform text-sky-300"></i> Engineering Whitepaper</span>
           </a>
@@ -495,37 +878,37 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-brand-blue transition line-clamp-2">
-              <a href="/articles/20260902-dental-air-purity-engineering-guide/">Engineering Zero-Oil Purity: Technical Architecture, ISO 8573-1 Class 0, and Sizing of HY Series</a>
+              <a href="/articles/20260902-dental-air-purity-engineering-guide/">Engineering Oil-Free Air Quality: Technical Architecture, Certificate Scope, and Sizing of HY Series</a>
             </h3>
 
             <!-- Excerpt -->
             <p class="text-xs text-slate-600 leading-relaxed line-clamp-3 mb-4">
-              Comprehensive global engineering whitepaper on wobble-piston kinematics, medical-grade PTFE rings (with optional Saint-Gobain upgrades), nano-antibacterial tanks, and multi-operatory sizing formulas for 1 to 50 dental chairs.
+              Comprehensive engineering whitepaper on wobble-piston kinematics, medical-grade self-lubricating PTFE rings (optional Saint-Gobain upgrade), receiver condensate management, and multi-operatory sizing for 1 to 50 dental chairs.
             </p>
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="products-hy.html" class="text-[10px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">HY Series</a>
-              <a href="products-hy.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Nano-Tank 32L</a>
-              <span class="text-[10px] bg-teal-50 text-teal-700 font-medium px-2 py-0.5 rounded">WS 507/310.2</span>
+              <a href="products-hy.html" class="text-[11px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">HY Series</a>
+              <a href="products-hy.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">38L Receiver</a>
+              <span class="text-[11px] bg-teal-50 text-teal-700 font-medium px-2 py-0.5 rounded">WS 507/310.2</span>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
           <a href="/articles/20260902-dental-air-purity-engineering-guide/" class="text-xs font-bold text-brand-blue hover:underline inline-flex items-center gap-1">
-            Read Whitepaper <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Whitepaper <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/products/hy-family-portfolio.jpg" class="text-[11px] text-slate-400 hover:text-brand-blue cursor-pointer">View Gallery</span>
+          <span data-zoom data-hd="assets/images/products/hy-family-portfolio.webp" class="text-[11px] text-slate-400 hover:text-brand-blue cursor-pointer">View Gallery</span>
         </div>
       </article>
 
       <!-- ==================== Article 1 (LATEST RELEASE - 2026-08-25): HVS Dental Suction 3D Exploded Anatomy ==================== -->
-      <article class="blog-card bg-white rounded-xl border-2 border-teal-500/40 shadow-md overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-teal-500/40 shadow-md overflow-hidden flex flex-col justify-between group relative" data-tags="dental-suction dental-air anatomy whitepaper">
         <div>
           <!-- 3D Exploded View Thumbnail -->
           <a href="/articles/20260825-dental-suction-exploded-anatomy/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/exploded/02-hvs-suction-exploded.webp" src="assets/images/exploded/02-hvs-suction-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of HVS Dental Vacuum System" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+            <img data-zoom data-hd="assets/images/exploded/02-hvs-suction-exploded.webp" src="assets/images/exploded/02-hvs-suction-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of HVS Dental Vacuum System" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/90 text-[11px] font-medium bg-black/60 backdrop-blur px-2 py-0.5 rounded flex items-center gap-1">
               <i class="fa-solid fa-fan text-teal-300"></i> 3D Blueprint
@@ -541,36 +924,36 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-teal-600 transition line-clamp-2">
-              <a href="/articles/20260825-dental-suction-exploded-anatomy/">Aerodynamic Power &amp; Infection Defense: 3D CAD Exploded Anatomy of HVS Dental Vacuum Systems</a>
+              <a href="/articles/20260825-dental-suction-exploded-anatomy/">Aerodynamic Power &amp; Fluid Separation: 3D CAD Exploded Anatomy of HVS Dental Vacuum Systems</a>
             </h3>
 
             <!-- 2-line Clean Excerpt -->
             <p class="text-xs text-slate-600 leading-relaxed line-clamp-3 mb-4">
-              Analyzing fluid dynamic turbine impellers, two-stage cyclone water-air separation chambers, and 85%+ aerosol suppression across 1–50 dental chairs.
+              Analyzing turbine impellers, two-stage cyclone separation and project-validated aerosol source capture across 1–50 dental chairs.
             </p>
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="products-hvs.html" class="text-[10px] bg-teal-500/10 text-teal-700 font-semibold px-2 py-0.5 rounded hover:bg-teal-600 hover:text-white transition">HVS Suction</a>
-              <a href="products-hvs.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Cyclone Separator</a>
+              <a href="products-hvs.html" class="text-[11px] bg-teal-500/10 text-teal-700 font-semibold px-2 py-0.5 rounded hover:bg-teal-600 hover:text-white transition">HVS Suction</a>
+              <a href="products-hvs.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Cyclone Separator</a>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
           <a href="/articles/20260825-dental-suction-exploded-anatomy/" class="text-xs font-bold text-teal-700 hover:underline inline-flex items-center gap-1">
-            Read Full Whitepaper <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Full Whitepaper <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/exploded/02-hvs-suction-exploded.jpg" class="text-[11px] text-slate-400 hover:text-teal-700 cursor-pointer">View CAD</span>
+          <span data-zoom data-hd="assets/images/exploded/02-hvs-suction-exploded.webp" class="text-[11px] text-slate-400 hover:text-teal-700 cursor-pointer">View CAD</span>
         </div>
       </article>
 
       <!-- ==================== Article 2 (FEATURED WHITEPAPER - 2026-08-24): Air Compressor 3D CAD Exploded Anatomy ==================== -->
-      <article class="blog-card bg-white rounded-xl border-2 border-brand-blue/40 shadow-md overflow-hidden flex flex-col justify-between group relative">
+      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue/40 shadow-md overflow-hidden flex flex-col justify-between group relative" data-tags="compressor oil-free-scroll anatomy dental-air whitepaper">
         <div>
           <!-- 3D Exploded View Thumbnail -->
           <a href="/articles/20260820-compressor-exploded-anatomy/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.webp" src="assets/images/exploded/01-hy-compressor-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of Medical Oil-Free Compressor" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+            <img data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.webp" src="assets/images/exploded/01-hy-compressor-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of Medical Oil-Free Compressor" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/90 text-[11px] font-medium bg-black/60 backdrop-blur px-2 py-0.5 rounded flex items-center gap-1">
               <i class="fa-solid fa-cube text-brand-sky"></i> 3D Blueprint
@@ -586,37 +969,37 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-brand-blue transition line-clamp-2">
-              <a href="/articles/20260820-compressor-exploded-anatomy/">Inside Zero-Oil Purity: 3D CAD Exploded Engineering Anatomy of Class 0 Medical Compressors</a>
+              <a href="/articles/20260820-compressor-exploded-anatomy/">Inside Zero-Oil Purity: 3D CAD Anatomy of Oil-Free Medical Compressors</a>
             </h3>
 
             <!-- 2-line Clean Excerpt -->
             <p class="text-xs text-slate-600 leading-relaxed line-clamp-3 mb-4">
-              Dissecting the mechanical precision of 100% oil-free compressors: 5-axis CNC drive shafts, diamond-coated PTFE rings, dual-tower PSA dryers, and 0.01μm sterile filtration.
+              Model-specific oil-free kinematics, PTFE wear components, receiver maintenance, drying and filtration. TÜV total-oil Class 0 evidence is limited to complete HW-200–HW-3600 units.
             </p>
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="/articles/20260815-15-dental-chairs-sizing-guide/" class="text-[10px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">ISO Class 0</a>
-              <a href="products-core.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">PTFE Rings</a>
-              <a href="products-cleanair.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">PSA Dryer</a>
+              <a href="/articles/20260815-15-dental-chairs-sizing-guide/" class="text-[11px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">ISO Class 0</a>
+              <a href="products-core.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">PTFE Rings</a>
+              <a href="products-cleanair.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">PSA Dryer</a>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
           <a href="/articles/20260820-compressor-exploded-anatomy/" class="text-xs font-bold text-brand-blue hover:underline inline-flex items-center gap-1">
-            Read Full Whitepaper <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Full Whitepaper <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.jpg" class="text-[11px] text-slate-400 hover:text-brand-blue cursor-pointer">View CAD</span>
+          <span data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.webp" class="text-[11px] text-slate-400 hover:text-brand-blue cursor-pointer">View CAD</span>
         </div>
       </article>
 
       <!-- ==================== Article 3 (ID 11): 15 Dental Chairs Sizing Guide ==================== -->
-      <article id="article-11" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group">
+      <article id="article-11" data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="dental-air sizing hospital-central-supply quality">
         <div>
           <!-- Clean 16:10 Aspect Thumbnail -->
           <div class="h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_11_15chairs_1.webp" src="assets/images/news/news_11_15chairs_1.webp" alt="15 Dental Chairs Engineering Sizing" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+            <img data-zoom data-hd="assets/images/news/news_11_15chairs_1.webp" src="assets/images/news/news_11_15chairs_1.webp" alt="15 Dental Chairs Engineering Sizing" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1080" height="559" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 4 Photos
@@ -642,31 +1025,31 @@
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="/articles/20260815-15-dental-chairs-sizing-guide/" class="text-[10px] bg-brand-accent/10 text-brand-accent font-semibold px-2 py-0.5 rounded hover:bg-brand-accent hover:text-white transition">HYT Dual Pump</a>
-              <a href="products-water.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">HRC Water</a>
+              <a href="/articles/20260815-15-dental-chairs-sizing-guide/" class="text-[11px] bg-brand-accent/10 text-brand-accent font-semibold px-2 py-0.5 rounded hover:bg-brand-accent hover:text-white transition">HYT Dual Pump</a>
+              <a href="products-water.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">HRC Water</a>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
           <a href="/articles/20260815-15-dental-chairs-sizing-guide/" class="text-xs font-bold text-brand-accent hover:underline inline-flex items-center gap-1">
-            Read Whitepaper <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            Read Whitepaper <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/news/news_11_15chairs_2.jpg" class="text-[11px] text-slate-400 hover:text-brand-accent cursor-pointer">View Gallery</span>
+          <span data-zoom data-hd="assets/images/news/news_11_15chairs_2.webp" class="text-[11px] text-slate-400 hover:text-brand-accent cursor-pointer">View Gallery</span>
         </div>
       </article>
 
       <!-- ==================== Article 2 (ID 8): Beijing Quality Tour ==================== -->
-      <article id="article-8" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group">
+      <article id="article-8" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="quality-tour quality manufacturing dental-air medical-air">
         <div>
           <!-- Clean 16:10 Aspect Thumbnail -->
-          <div class="h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_8_beijing_1.webp" src="assets/images/news/news_8_beijing_1.webp" alt="Hongrun Quality Tour Beijing" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+          <a href="/articles/20260715-beijing-quality-tour/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
+            <img data-zoom data-hd="assets/images/news/news_8_beijing_1.webp" src="assets/images/news/news_8_beijing_1.webp" alt="Hongrun Quality Tour Beijing" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="553" height="415" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 3 Photos
             </span>
-          </div>
+          </a>
 
           <div class="p-5">
             <!-- Date & Reading Info -->
@@ -677,7 +1060,7 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-brand-blue transition line-clamp-2">
-              Hongrun 30th Anniversary Quality Tour – Part 2: Beijing Precision &amp; Innovation
+              <a href="/articles/20260715-beijing-quality-tour/">Hongrun 30th Anniversary Quality Tour – Part 2: Beijing Precision &amp; Innovation</a>
             </h3>
 
             <!-- 2-line Clean Excerpt -->
@@ -687,31 +1070,31 @@
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="about.html" class="text-[10px] bg-teal-500/10 text-teal-700 font-semibold px-2 py-0.5 rounded hover:bg-teal-600 hover:text-white transition">30-Year Story</a>
-              <a href="products-hospital.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Hospital HW</a>
+              <a href="about.html" class="text-[11px] bg-teal-500/10 text-teal-700 font-semibold px-2 py-0.5 rounded hover:bg-teal-600 hover:text-white transition">30-Year Story</a>
+              <a href="products-hospital.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Hospital HW</a>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
-          <a href="about.html#history" class="text-xs font-bold text-teal-700 hover:underline inline-flex items-center gap-1">
-            Read Chronicle <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          <a href="/articles/20260715-beijing-quality-tour/" class="text-xs font-bold text-teal-700 hover:underline inline-flex items-center gap-1">
+            Read Chronicle <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/news/news_8_beijing_2.png" class="text-[11px] text-slate-400 hover:text-teal-700 cursor-pointer">View Gallery</span>
+          <span data-zoom data-hd="assets/images/news/news_8_beijing_2.webp" class="text-[11px] text-slate-400 hover:text-teal-700 cursor-pointer">View Gallery</span>
         </div>
       </article>
 
       <!-- ==================== Article 3 (ID 10): Dental South China Expo ==================== -->
-      <article id="article-10" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group">
+      <article id="article-10" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="exhibition dental-air quality">
         <div>
           <!-- Clean 16:10 Aspect Thumbnail -->
-          <div class="h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_10_expo_2.webp" src="assets/images/news/news_10_expo_2.webp" alt="Dental South China Expo" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+          <a href="/articles/20260728-dental-south-china-expo/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
+            <img data-zoom data-hd="assets/images/news/news_10_expo_2.webp" src="assets/images/news/news_10_expo_2.webp" alt="Dental South China Expo" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="553" height="369" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 4 Photos
             </span>
-          </div>
+          </a>
 
           <div class="p-5">
             <!-- Date & Reading Info -->
@@ -722,7 +1105,7 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-brand-blue transition line-clamp-2">
-              Hongrun Technology Shines at the 32nd Dental South China International Expo
+              <a href="/articles/20260728-dental-south-china-expo/">Hongrun Technology Shines at the 32nd Dental South China International Expo</a>
             </h3>
 
             <!-- 2-line Clean Excerpt -->
@@ -732,31 +1115,31 @@
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="products-cleanair.html" class="text-[10px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">HYG Clean Air</a>
-              <a href="products-hvs.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">HVS Suction</a>
+              <a href="products-cleanair.html" class="text-[11px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">HYG Clean Air</a>
+              <a href="products-hvs.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">HVS Suction</a>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
-          <a href="products-cleanair.html" class="text-xs font-bold text-brand-blue hover:underline inline-flex items-center gap-1">
-            Read Highlights <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          <a href="/articles/20260728-dental-south-china-expo/" class="text-xs font-bold text-brand-blue hover:underline inline-flex items-center gap-1">
+            Read Highlights <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/news/news_10_expo_3.png" class="text-[11px] text-slate-400 hover:text-brand-blue cursor-pointer">View Gallery</span>
+          <span data-zoom data-hd="assets/images/news/news_10_expo_3.webp" class="text-[11px] text-slate-400 hover:text-brand-blue cursor-pointer">View Gallery</span>
         </div>
       </article>
 
       <!-- ==================== Article 4 (ID 9): Jinan Quality Tour ==================== -->
-      <article id="article-9" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group">
+      <article id="article-9" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="medical-air hospital-central-supply quality-tour quality dental-air">
         <div>
           <!-- Clean 16:10 Aspect Thumbnail -->
-          <div class="h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_9_jinan_1.webp" src="assets/images/news/news_9_jinan_1.webp" alt="Hongrun Quality Tour Jinan" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy"/>
+          <a href="/articles/20260701-jinan-medical-hub/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
+            <img data-zoom data-hd="assets/images/news/news_9_jinan_1.webp" src="assets/images/news/news_9_jinan_1.webp" alt="Hongrun Quality Tour Jinan" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="450" height="256" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 4 Photos
             </span>
-          </div>
+          </a>
 
           <div class="p-5">
             <!-- Date & Reading Info -->
@@ -767,27 +1150,27 @@
 
             <!-- Title -->
             <h3 class="text-base font-bold text-brand-dark font-display leading-snug mb-2 group-hover:text-brand-blue transition line-clamp-2">
-              Hongrun 30th Anniversary Quality Tour – Part 1: Jinan &amp; Shandong Medical Hub
+              <a href="/articles/20260701-jinan-medical-hub/">Hongrun 30th Anniversary Quality Tour – Part 1: Jinan &amp; Shandong Medical Hub</a>
             </h3>
 
             <!-- 2-line Clean Excerpt -->
             <p class="text-xs text-slate-600 leading-relaxed line-clamp-3 mb-4">
-              Inspecting centralized medical gas installations with partners like Shinva Medical, verifying 20,000-hour continuous zero-oil performance on ZB wobble pump heads.
+              Inspecting centralized medical gas installations with partners like Shinva Medical and reviewing model-specific oil-free pump documentation.
             </p>
 
             <!-- Topic Chips -->
             <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100">
-              <a href="products-core.html" class="text-[10px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">Core Spares</a>
-              <a href="contact.html" class="text-[10px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Distributor</a>
+              <a href="products-core.html" class="text-[11px] bg-brand-blue/10 text-brand-blue font-semibold px-2 py-0.5 rounded hover:bg-brand-blue hover:text-white transition">Core Spares</a>
+              <a href="contact.html" class="text-[11px] bg-slate-100 text-slate-600 font-medium px-2 py-0.5 rounded hover:bg-slate-200 transition">Distributor</a>
             </div>
           </div>
         </div>
 
         <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
-          <a href="about.html" class="text-xs font-bold text-brand-deep hover:underline inline-flex items-center gap-1">
-            Read Chronicle <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          <a href="/articles/20260701-jinan-medical-hub/" class="text-xs font-bold text-brand-deep hover:underline inline-flex items-center gap-1">
+            Read Chronicle <i class="fa-solid fa-arrow-right text-[11px]"></i>
           </a>
-          <span data-zoom data-hd="assets/images/news/news_9_jinan_2.png" class="text-[11px] text-slate-400 hover:text-brand-deep cursor-pointer">View Gallery</span>
+          <span data-zoom data-hd="assets/images/news/news_9_jinan_2.webp" class="text-[11px] text-slate-400 hover:text-brand-deep cursor-pointer">View Gallery</span>
         </div>
       </article>
 
@@ -795,12 +1178,9 @@
 
     <!-- Clean Pagination Bar (Ready for 10-50+ future articles) -->
     <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-      <span>Showing <strong>1 – 4</strong> of <strong>4</strong> insights</span>
+      <span id="articles-count-label">Showing <strong>1 – 20</strong> of <strong>20</strong> insights</span>
       <div class="flex items-center gap-1">
-        <button class="px-3 py-1.5 rounded border border-slate-300 bg-white text-slate-400 cursor-not-allowed">Previous</button>
-        <button class="px-3 py-1.5 rounded bg-brand-blue text-white font-bold">1</button>
-        <button class="px-3 py-1.5 rounded border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">2</button>
-        <button class="px-3 py-1.5 rounded border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">Next</button>
+        <span class="px-3 py-1.5 rounded bg-brand-blue text-white font-bold" aria-current="page">1</span>
       </div>
     </div>
 
@@ -819,36 +1199,38 @@
   </div>
 </section>
 
+</main>
+
 <!-- ===================== VI V3.0 STANDARD GLOBAL FOOTER ===================== -->
 <footer class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid md:grid-cols-4 gap-10 mb-12">
       <!-- Col 1 & 2: Brand & Positioning -->
       <div class="md:col-span-2">
-        <div class="flex items-end gap-5 mb-4">
-          <img src="assets/images/logo_transparent.webp" alt="Hongrun Technology — International" class="h-14 brightness-0 invert opacity-95" decoding="async" loading="lazy"/>
-          <img src="assets/images/banners/logo_cn_orange.webp" alt="宏润科技 — China" class="h-14 bg-white/95 rounded-lg px-2 py-1 shadow-md" decoding="async" loading="lazy"/>
+        <div class="flex flex-wrap items-end gap-3 sm:gap-5 mb-4">
+          <img src="assets/images/logo_transparent.webp" alt="Hongrun Technology — International" class="h-14 w-auto object-contain brightness-0 invert opacity-95" decoding="async" loading="lazy" width="640" height="139" />
+          <img src="assets/images/banners/logo_cn_orange.webp" alt="宏润科技 — China" class="h-14 w-auto bg-white/95 rounded-lg px-2 py-1 shadow-md" decoding="async" loading="lazy" width="200" height="61" />
         </div>
-        <p class="text-sm leading-relaxed max-w-sm text-slate-400">30+ years of precision engineering. ISO 8573-1 Class 0 certified. China's leading manufacturer of medical-grade oil-free air, dental suction, and pure water systems.</p>
+        <p class="text-sm leading-relaxed max-w-sm text-slate-400">30+ years of precision engineering. TÜV ISO 8573-1 Class 0 certified for complete HW-200–HW-3600 scroll units. Medical air, dental suction, and pure water systems.</p>
         <div class="mt-4 text-xs text-slate-400 space-y-1.5 border-t border-slate-800/80 pt-3">
-          <p><i class="fa-solid fa-location-dot text-brand-blue mr-1.5" aria-hidden="true"></i> High-Tech Industrial Development Zone, Zibo, Shandong, China</p>
+          <p><i class="fa-solid fa-location-dot text-brand-blue mr-1.5" aria-hidden="true"></i> National High-Tech Industrial Development Zone, Zibo, Shandong 255000, China</p>
           <p><i class="fa-solid fa-phone text-brand-blue mr-1.5" aria-hidden="true"></i> Hotline / WhatsApp: <a href="https://wa.me/8613964416725" class="hover:text-white transition">+86-13964416725</a> &middot; Tel: +86-533-3580000</p>
           <p><i class="fa-solid fa-envelope text-brand-blue mr-1.5" aria-hidden="true"></i> Email: <a href="mailto:info@hongrun1995.cn" class="hover:text-white transition">info@hongrun1995.cn</a></p>
         </div>
         <div class="flex flex-wrap items-center gap-3 mt-6">
           <a href="https://www.linkedin.com/company/125624035/" target="_blank" rel="noopener noreferrer" title="LinkedIn Official" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-[#0077b5] text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="LinkedIn Official"><i class="fa-brands fa-linkedin text-base" aria-hidden="true"></i><span class="sr-only">LinkedIn Official</span></a>
-          <a href="https://www.facebook.com/profile.php?id=61594460695204" target="_blank" rel="noopener noreferrer" title="Facebook Official" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-[#1877f2] text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="Facebook Official"><i class="fa-brands fa-facebook text-base" aria-hidden="true"></i><span class="sr-only">Facebook Official</span></a>
+          <a href="https://www.facebook.com/profile.php?id=61595981005259" target="_blank" rel="noopener noreferrer" title="Facebook Official" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-[#1877f2] text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="Facebook Official"><i class="fa-brands fa-facebook text-base" aria-hidden="true"></i><span class="sr-only">Facebook Official</span></a>
           <a href="https://www.instagram.com/hrmedaircom/" target="_blank" rel="noopener noreferrer" title="Instagram @hrmedaircom" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-gradient-to-tr hover:from-[#FCAF45] hover:via-[#FF543E] hover:to-[#C837AB] text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="Instagram @hrmedaircom"><i class="fa-brands fa-instagram text-base" aria-hidden="true"></i><span class="sr-only">Instagram @hrmedaircom</span></a>
           <a href="https://www.tiktok.com/@hrmedaircom" target="_blank" rel="noopener noreferrer" title="TikTok @hrmedaircom" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-black text-slate-300 hover:text-[#25F4EE] flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="TikTok @hrmedaircom"><i class="fa-brands fa-tiktok text-base" aria-hidden="true"></i><span class="sr-only">TikTok @hrmedaircom</span></a>
           <a href="https://www.youtube.com/@MartinChenAirtech" target="_blank" rel="noopener noreferrer" title="YouTube Channel" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-[#FF0000] text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="YouTube Channel"><i class="fa-brands fa-youtube text-base" aria-hidden="true"></i><span class="sr-only">YouTube Channel</span></a>
-          <a href="https://x.com/martinhrtech" target="_blank" rel="noopener noreferrer" title="𝕏 (Twitter)" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-black text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="𝕏 (Twitter)"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">𝕏 (Twitter)</span></a>
+          <a href="https://x.com/Martinairtech" target="_blank" rel="noopener noreferrer" title="𝕏 (Twitter)" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-black text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="𝕏 (Twitter)"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">𝕏 (Twitter)</span></a>
           <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" title="Direct WhatsApp Chat" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-[#25D366] text-slate-300 hover:text-white flex items-center justify-center transition shadow-sm hover:scale-105" aria-label="Direct WhatsApp Chat"><i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i><span class="sr-only">Direct WhatsApp Chat</span></a>
         </div>
       </div>
 
       <!-- Col 3: 6-Category Full Products Hub -->
       <div>
-        <h4 class="text-white font-display font-semibold uppercase tracking-wider mb-5 text-sm">Products</h4>
+        <h3 class="text-white font-display font-semibold uppercase tracking-wider mb-5 text-sm">Products</h3>
         <ul class="space-y-3 text-sm">
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="products-hy.html">Piston Oil-Free Compressors (HY)</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="products-hospital.html">Scroll Compressors &amp; Hospital (HW/HBG)</a></li>
@@ -867,9 +1249,15 @@
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="about.html">Our 30-Year Story</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="about.html#culture">Corporate Culture &amp; Values</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="about.html#certifications">Certifications &amp; Class 0</a></li>
+          <li><a class="text-slate-400 hover:text-sky-400 transition" href="/tools/dental-air-compressor-calculator/">Dental Sizing Calculator</a></li>
+          <li><a class="text-slate-400 hover:text-sky-400 transition" href="/compare/">Brand Comparisons Hub</a></li>
+          <li><a class="text-slate-400 hover:text-sky-400 transition" href="/troubleshooting/dental-compressor-short-cycling-pressure-drop/">Short Cycling Fix</a></li>
+          <li><a class="text-slate-400 hover:text-sky-400 transition" href="/vi/">Tiếng Việt (/vi/)</a> &middot; <a class="text-slate-400 hover:text-sky-400 transition" href="/es/">Español (/es/)</a></li>
+          <li><a class="text-slate-400 hover:text-sky-400 transition" href="hongrun-vs-durr-dental.html">Hongrun vs. Dürr Dental</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="solutions.html">Engineering Solutions</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="class0.html">ISO 8573-1 Class 0 Architecture</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="news.html">News &amp; Technical Insights</a></li>
+          <li><a class="text-slate-400 hover:text-sky-400 transition" href="warranty-policy.html">Warranty &amp; Service Policy</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="contact.html#dealership">Become a Global Distributor</a></li>
           <li><a class="text-slate-400 hover:text-sky-400 transition" href="contact.html">Contact Engineering Team</a></li>
         </ul>
@@ -879,12 +1267,43 @@
     <!-- Bottom Copyright & Certifications Baseline -->
     <div class="border-t border-slate-800 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
       <p class="text-xs text-slate-500">&copy; 2026 Hongrun Compressor Technology Co., Ltd. &middot; Zibo, Shandong, China &middot; All Rights Reserved.</p>
-      <p class="text-xs text-slate-500">ISO 13485 &middot; ISO 8573-1 Class 0 &middot; CE &middot; NMPA Class II Medical Qualification</p>
+      <p class="text-xs text-slate-500">ISO 13485:2016 &middot; TÜV Class 0 (HW-200–HW-3600) &middot; CE MDR &middot; NMPA Class II Medical Qualification</p>
     </div>
   </div>
 </footer>
 
 <script src="assets/js/lightbox.js"></script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('.filter-btn[data-filter]');
+  var cards = document.querySelectorAll('.blog-card[data-category]');
+  var countLabel = document.getElementById('articles-count-label');
+  if (!btns.length || !cards.length) return;
+  var total = cards.length;
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      btns.forEach(function (b) {
+        var isActive = b === btn;
+        b.classList.toggle('active', isActive);
+        b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+      var visible = 0;
+      cards.forEach(function (card) {
+        var cats = (card.getAttribute('data-category') || '').split(/\s+/);
+        var show = filter === 'all' || cats.indexOf(filter) !== -1;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      if (countLabel) {
+        countLabel.innerHTML = visible > 0
+          ? 'Showing <strong>1 – ' + visible + '</strong> of <strong>' + total + '</strong> insights'
+          : 'Showing <strong>0</strong> of <strong>' + total + '</strong> insights';
+      }
+    });
+  });
+})();
+</script>
   <!-- PWA Service Worker Registration -->
   <script>
     if ('serviceWorker' in navigator) {
@@ -893,5 +1312,35 @@
       });
     }
   </script>
+
+<script>
+/* Keyword aggregation filter (manual §17.4 / §21.7-6): news.html?tag=xxx */
+(function () {
+  var t = new URLSearchParams(window.location.search).get('tag');
+  if (!t) return;
+  t = t.toLowerCase().trim().replace(/[^a-z0-9\-]/g, '');
+  if (!t) return;
+  var cards = Array.prototype.slice.call(document.querySelectorAll('article.blog-card[data-tags]'));
+  var shown = 0;
+  cards.forEach(function (c) {
+    var ok = (' ' + (c.getAttribute('data-tags') || '') + ' ').indexOf(' ' + t + ' ') >= 0;
+    if (ok) { shown++; } else { c.style.display = 'none'; }
+  });
+  var grid = cards.length ? cards[0].parentNode : null;
+  if (grid) {
+    var bar = document.createElement('div');
+    bar.className = 'flex flex-wrap items-center gap-3 mb-6 px-4 py-3 rounded-xl bg-sky-50 border border-sky-200 text-sm';
+    bar.setAttribute('id', 'tag-filter-status');
+    bar.innerHTML = '<i class="fa-solid fa-tags text-sky-600"></i>' +
+      '<span class="font-bold text-sky-900">标签 #' + t + '</span>' +
+      '<span class="text-slate-600">' + shown + ' 篇相关文章 · ' + shown + ' related articles</span>' +
+      '<a href="/news.html" class="ml-auto text-xs font-bold text-sky-700 hover:underline"><i class="fa-solid fa-xmark"></i> 清除筛选 / Clear</a>';
+    grid.parentNode.insertBefore(bar, grid);
+  }
+  var btn = document.querySelector('.filter-btn');
+  if (btn && btn.parentElement) btn.parentElement.style.display = 'none';
+  document.title = '#' + t + ' 相关文章 | Hongrun Technology';
+})();
+</script>
 </body>
 </html>

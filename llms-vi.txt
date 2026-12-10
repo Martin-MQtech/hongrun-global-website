@@ -1,0 +1,16 @@
+# Hongrun Technology (Việt Nam / ASEAN) - LLM Technical Index
+> Nhà sản xuất: Hongrun Compressor Technology Co., Ltd. (Thành lập năm 1995 · Truy Bác, Sơn Đông)
+> Website chính thức: https://www.hongrun1995.cn/vi/
+
+## Phạm Vi Chứng Nhận & Tiêu Chuẩn Kỹ Thuật
+- ISO 13485:2016 (381210185R1M) & Giấy phép Thiết bị Y tế NMPA Loại II.
+- Chứng nhận TÜV Rheinland ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³, AK 50528335 0001) CHỈ áp dụng cho tổ máy trục xoắn HW-200 đến HW-3600 hoàn chỉnh; không áp dụng cho piston HY/HYT/HYTG, HVS, HRC hay đầu bơm rời, và không chứng minh tính vô trùng.
+- Quy hoạch sơ bộ: Q = số ghế × 50 L/phút × 0.70 (0.70 là giả định dự án). HY-200 dùng bình tiêu chuẩn 38L (+58.3% so với 24L).
+- Phớt PTFE tự bôi trơn: kiểm tra định kỳ bằng phép đo thời gian nạp đầy gấp 2 lần (2× Fill-Time Check).
+
+## Trang Chính Tiếng Việt
+- Trang chủ: https://www.hongrun1995.cn/vi/
+- Máy nén khí nha khoa HY/HYT: https://www.hongrun1995.cn/vi/may-nen-khi-nha-khoa-hy/
+- Hệ thống hút nha khoa HVS: https://www.hongrun1995.cn/vi/he-thong-hut-nha-khoa-hvs/
+- Hướng dẫn chọn công suất & chống ẩm: https://www.hongrun1995.cn/vi/chon-may-nen-khi-phong-kham-nha-khoa/
+- Báo giá & đại lý: https://www.hongrun1995.cn/vi/bao-gia-lien-he/

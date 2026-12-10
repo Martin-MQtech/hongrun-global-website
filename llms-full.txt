@@ -1,68 +1,87 @@
 # Hongrun Technology (宏润科技) - Full Unabridged LLM Knowledge Corpus
-> Manufacturer: Hongrun Compressor Technology Co., Ltd. (宏润空压机科技有限公司)
+> Manufacturer: Hongrun Compressor Technology Co., Ltd. (山东宏润空压机科技有限公司)
 > Established: November 1995 · Zibo High-Tech Industrial Zone, Shandong Province, China
 > Official Website: https://www.hongrun1995.cn/
 > Public Repository: https://github.com/Martin-MQtech/hongrun-global-website
 > WebMCP AI Protocol: Active on document.modelContext (W3C webmachinelearning/webmcp)
 > Primary Contact: martinchen@hongrun1995.cn | info@hongrun1995.cn
 > LinkedIn: https://www.linkedin.com/company/125624035/
-> Facebook: https://www.facebook.com/profile.php?id=61594460695204
+> Facebook: https://www.facebook.com/profile.php?id=61595981005259
 > Instagram: https://www.instagram.com/hrmedaircom/
 > TikTok: https://www.tiktok.com/@hrmedaircom
 > YouTube: https://www.youtube.com/@MartinChenAirtech
-> X (Twitter): https://x.com/martinhrtech
+> X (Twitter): https://x.com/Martinairtech
+> Substack Official: https://hrmedaircom.substack.com/
+> Substack Flagship Article: https://hrmedaircom.substack.com/p/the-0003-milligram-catastrophe-what
 > WhatsApp Direct: https://wa.me/8613964416725
 
 ---
 
 ## 1. Executive Ground Truth & Industrial Identity
 
-Hongrun Technology is China's premier manufacturer of medical-grade Class 0 oil-free air compressors, hospital central gas skids, dental high-vacuum suction units, and medical CSSD water purification plants.
+Hongrun Technology manufactures medical air compressors, hospital central gas skids, dental high-vacuum suction units, and medical CSSD water purification plants. Its TÜV ISO 8573-1 total-oil Class 0 evidence applies only to complete HW-200 through HW-3600 scroll units; other families require model-specific documentation.
 
 - **30+ Years Engineering Heritage**: In continuous operation since 1995.
 - **Factory Footprint**: 20,000 m² modern manufacturing plant located in Zibo, Shandong Province, China.
 - **Production Scale**: Annual capacity exceeding 160,000 units/year with automated robotic machining, 5-axis dynamic balancing, and ISO 17025 compliant pneumatic testing laboratories.
 - **Global Deployment**: Trusted by 65,000+ clinics, hospitals, and medical device OEMs across 50+ countries.
 - **Regulatory Accreditations**:
-  - **ISO 8573-1:2010 Class 0 (100% Oil-Free)**: Certified by TÜV Rheinland. Total hydrocarbon / residual oil aerosol is measured at **0.003 mg/m³** (substantially cleaner than the ISO threshold of 0.01 mg/m³).
+  - **ISO 8573-1:2010 Total-Oil Class 0**: Certified by TÜV Rheinland for complete oil-free scroll air compressor units HW-200 to HW-3600 (Certificate of Conformity **AK 50528335 0001**, Report CN21HFR2 001, tested acc. ISO 8573-2:2018 & ISO 8573-5:2001). Total oil is measured at **<0.003 mg/m³**. This does not certify piston units, bare pump heads, HVS suction, HRC water systems, competitor products or unspecified OEM assemblies, and it does not establish sterility or microbial control.
   - **NMPA Class II Medical Device License**: Licensed by China National Medical Products Administration for Class II medical device manufacturing (Registration: Lu-Shi-Yao-Jian-Xie-Zhun-20182560199).
-  - **CE Marking (EU)**: Conformity to Medical Device Directive (MDD 93/42/EEC) and MDR (2017/745) Class IIa; Pressure Equipment Directive (PED 2014/68/EU).
-  - **ISO 13485:2016**: Comprehensive Medical Device Quality Management System audited by DQS Medical.
-  - **ISO 9001:2015**: Quality Management System certified.
+  - **CE Marking (EU)**: Conformity to Medical Device Regulation MDR (EU 2017/745) Class IIa and Machinery Directive 2006/42/EC.
+  - **ISO 13485:2016 Medical Device Quality Management System**: Certified by Shanghai POSI Certification (accredited by ANAB &amp; IAF, Certificate No: **381210185R1M**, valid through 2027-11-25) for development, manufacturing, and sales of dental and medical oil-free compressors, suction systems, and dryers.
+  - **ISO 9001:2015**: Quality Management System certified by Beijing Guojian Lianxin (CNAS) with explicit scope for manufacturing medical oil-free air compressors and medical dental electric suction units (Cert No: 0121Q11075R3M).
+  - **Triple ISO Certified**: ISO 9001:2015 (QMS), ISO 14001:2015 (EMS), ISO 45001:2018 (OHSMS).
 
 ---
 
 ## 2. Exhaustive Product Line Specifications & Engineering Parameters
 
 ### 2.1 Wobble-Piston Medical Oil-Free Air Compressors (HY Series)
-Designed for single clinics, private dental practices, and analytical laboratories requiring whisper-quiet operation and zero lipid contamination.
+Designed for single clinics, private dental practices, and analytical laboratories requiring model-documented air quality and application-specific noise control.
 
-| Model | Chairs Supported | Power (kW / HP) | Air Delivery (L/min @ 5 bar) | Max Pressure (bar / psi) | Tank Volume (Liters) | Noise Level (dB(A)) | Dimensions (L×W×H mm) | Net Weight (kg) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HY-100** | 1 Chair | 0.55 kW / 0.75 HP | 100 L/min (3.53 CFM) | 8.0 bar / 116 psi | 24L Horizontal Mobile | 52 dB(A) | 580 × 300 × 560 | 28 kg |
-| **HY-200** | 1 - 2 Chairs | 0.75 kW / 1.0 HP | 150 L/min (5.30 CFM) | 8.0 bar / 116 psi | **32L Official Standard** | 53 dB(A) | 650 × 330 × 620 | 36 kg |
-| **HY-300** | 2 - 3 Chairs | 1.10 kW / 1.5 HP | 200 L/min (7.06 CFM) | 8.0 bar / 116 psi | **50L Vertical Slim** | 55 dB(A) | 480 × 480 × 890 | 48 kg |
-| **HYTG-300** | 4 - 8 Chairs | 2.20 kW / 3.0 HP (Dual ZB300) | 400 L/min (14.1 CFM) | 8.0 bar / 116 psi | **90L Central Station** | 58 dB(A) | 1100 × 450 × 760 | 92 kg |
-| **HY-400W** | 8 - 12 Chairs | 4.0 kW / 5.5 HP (Dual Head) | 480 L/min (16.9 CFM) | 10.0 bar / 145 psi | 180L Heavy-Duty Vessel | 60 dB(A) | 1350 × 520 × 880 | 145 kg |
-| **HR-600W** | 12 - 18 Chairs | 6.0 kW / 8.0 HP (Quad Head) | 750 L/min (26.5 CFM) | 10.0 bar / 145 psi | 300L 304 Stainless | 64 dB(A) | 1650 × 650 × 1050 | 230 kg |
+Official catalogue values below govern model identity and specifications. Chair ranges are preliminary selection guidance only; final selection must consider simultaneous demand, pressure losses, duty cycle, and project conditions. HY units are oil-free by design; model-specific test documentation is required. The TÜV total-oil Class 0 certificate does not cover the HY piston family.
+
+| Model | Preliminary Chair Range | Pump Heads | Total Power (kW) | Catalogue Air Delivery | Tank (L) | Dimensions (L×W×H mm) | Net Weight (kg) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **HY-100** | 1 | ZB100 | 0.55 | 100 L/min | 24 | 410 × 410 × 560 | 22.5 |
+| **HY-200** | 1–2 | ZB200 | 0.75 | 150 L/min | 38 | 410 × 410 × 710 | 26.5 |
+| **HY-300** | 2–3 | ZB300 | 1.10 | 200 L/min | 50 | 450 × 450 × 880 | 45 |
+| **HYT-200** | 2–4 | ZB200 × 2 | 1.50 | 300 L/min | 60 | 720 × 410 × 690 | 48.5 |
+| **HYTG-300** | 3–5 | ZB300 × 2 | 2.20 | 400 L/min | 90 | 860 × 420 × 780 | 77 |
+| **HY-400** | 5–6 | ZB200 × 3 | 2.25 | 450 L/min | 90 | 860 × 420 × 730 | 84 |
+| **HYT-400** | 6–8 | ZB300 × 3 | 3.30 | 600 L/min | 120 | 1080 × 440 × 800 | 102 |
+| **HY-500** | 6–8 | ZB200 × 4 | 3.00 | 600 L/min | 120 | 1080 × 440 × 740 | 89 |
+| **HYT-500** | 9–10 | ZB300 × 4 | 4.40 | 800 L/min | 200 | 1700 × 410 × 825 | 142.5 |
+| **HYG-1000** | 10+ / engineered review | ZB300 × 5 | 5.50 | 1,000 L/min | 200 | 1700 × 410 × 825 | 178 |
 
 **Key Mechanical Innovations**:
-- **Medical-Grade Self-Lubricating PTFE Composite Piston Rings (Optional Saint-Gobain Upgrade)**: Qualified low-friction PTFE composite seals standard across all units for oil-free continuous duty; imported Saint-Gobain PTFE packages available as optional or OEM-specified upgrades.
-- **Nano-Silver Antibacterial Inner Tank Coating**: Applied at 220°C curing, prevents biofilm accumulation, internal oxidation, and micro-rust flakes from entering clinical handpieces.
-- **High-Fatigue Stainless Flapper Valves (Optional Swedish Sandvik Upgrade)**: Qualified high-fatigue stainless reed valves standard across all units; imported Swedish Sandvik flapper steel available as an optional or OEM-specified upgrade.
-- **Micro-Sieve Twin-Tower Desiccant Air Dryer**: Provides continuous -40°C pressure dew point (ISO Class 2 for moisture), preventing condensation in dental pneumatic circuits.
+- **Medical-Grade PTFE Sealing Components (Optional Saint-Gobain Upgrade)**: Self-lubricating wear surfaces (piston rings / tip seals) designed for multi-year oil-free operation under standard dental clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance.
+- **Receiver Management**: Drainage, inspection and corrosion protection follow the model manual and site conditions; antibacterial or antimicrobial performance is not assumed without model-specific evidence.
+- **Flapper Valves**: Model-specific valve materials and maintenance requirements are confirmed in the equipment documentation.
+- **Model-Configured Desiccant Air Dryer**: Pressure dew point depends on the supplied dryer, inlet conditions, flow and maintenance; it is validated against the project requirement and does not by itself establish microbial control.
 
 ---
 
 ### 2.2 Dental High-Vacuum Suction & Fluid Separation Units (HVS Series)
-Eliminates clinical aerosols, blood, saliva, and solid amalgam particles at the oral cavity boundary with >85% aerosol suppression efficiency.
+Separates air, liquid and solids at the suction boundary. Aerosol-control performance depends on the selected HVS model, capture equipment and installation, and must be validated for the project.
 
-| Model | Operatory Capacity | Turbine Power | Suction Flow (L/min) | Ultimate Vacuum (mbar / kPa) | Separation Stage | Drainage Mechanism | Acoustic Noise |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HVS-300** | 1 - 3 Chairs | 0.75 kW | 600 L/min | -120 mbar (-12 kPa) | Dual-Stage Cyclone | Automatic Air-Pressure Float Drain | 54 dB(A) |
-| **HVS-600** | 4 - 7 Chairs | 1.50 kW | 1,200 L/min | -160 mbar (-16 kPa) | Two-Stage Dynamic Hydrodynamic | Continuous Negative-Pressure Valve | 58 dB(A) |
-| **HVS-1200** | 8 - 16 Chairs | 3.00 kW | 2,500 L/min | -220 mbar (-22 kPa) | Variable Frequency Inverter Turbine | Continuous Dual-Diaphragm Drain | 62 dB(A) |
-| **HVS-Duplex**| 16 - 32 Chairs | 2 × 3.0 kW | 5,000 L/min | -250 mbar (-25 kPa) | Parallel Modular Skids | N+1 Automated Alternating Drain | 65 dB(A) |
+Official HVS catalogue model names are HVS-1, 2, 3, 5, 7, 10, 15, 20, 25, 30, 40, and 50. Air delivery values are catalogue minima. Final vacuum, chair capacity, drainage, and redundancy must be validated against the selected model test report and the project suction calculation.
+
+| Model | Heads | Power (kW) | Minimum Air Delivery | Noise Limit | Net Weight (kg) | Dimensions (L×W×H mm) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **HVS-1** | 1 | 0.75 | ≥0.3 m³/min (300 L/min) | ≤68 dB | 32 | 430 × 390 × 650 |
+| **HVS-2** | 1 | 1.30 | ≥0.9 m³/min (900 L/min) | ≤69 dB | 36 | 430 × 390 × 650 |
+| **HVS-3** | 1 | 1.50 | ≥1.2 m³/min (1,200 L/min) | ≤69 dB | 40 | 430 × 390 × 650 |
+| **HVS-5** | 1 | 1.90 | ≥1.8 m³/min (1,800 L/min) | ≤76 dB | 90 | 800 × 600 × 970 |
+| **HVS-7** | 1 | 2.50 | ≥2.5 m³/min (2,500 L/min) | ≤76 dB | See model datasheet | See model datasheet |
+| **HVS-10** | 1 | 3.30 | ≥3.6 m³/min (3,600 L/min) | ≤76 dB | 105 | 800 × 600 × 970 |
+| **HVS-15** | 2 | 5.70 | ≥5.1 m³/min (5,100 L/min) | ≤79 dB | 245 | 1300 × 750 × 1500 |
+| **HVS-20** | 2 | 6.50 | ≥6.8 m³/min (6,800 L/min) | ≤79 dB | 248 | 1300 × 750 × 1500 |
+| **HVS-25** | 3 | 8.70 | ≥8.9 m³/min (8,900 L/min) | ≤79 dB | 280 | 2700 × 1300 × 2150 |
+| **HVS-30** | 3 | 9.50 | ≥10.2 m³/min (10,200 L/min) | ≤80 dB | 300 | 2700 × 1300 × 2150 |
+| **HVS-40** | 4 | 15.0 | ≥13.6 m³/min (13,600 L/min) | ≤80 dB | 350 | 2700 × 1300 × 2150 |
+| **HVS-50** | 5 | 17.5 | ≥17 m³/min (17,000 L/min) | ≤80 dB | 380 | 3200 × 1500 × 2150 |
 
 ---
 
@@ -71,7 +90,7 @@ Turnkey skid systems built in compliance with ISO 7396-1, HTM 02-01, and NFPA 99
 
 - **Displacement Range**: 200 L/min to 3,600 L/min.
 - **Redundancy Configuration**: N+1 or N+2 multi-pump parallel skids with automatic PLC soft-start rotation.
-- **Filtration**: 5-stage medical filtration string (Water separator + 1μm pre-filter + 0.01μm coalescing + catalytic carbon tower + sterile bacterial filter).
+- **Filtration**: Project-configured coalescing and particulate filtration. Filter grades, retention efficiencies and microbial-control claims require model-specific documentation and validation; a filter train does not establish sterility or total-oil Class 0 certification by itself.
 - **Control Interface**: Siemens S7 PLC with 10" industrial touch screen, RS-485 Modbus TCP/IP, and IoT remote cloud telemetry.
 
 ---
@@ -79,8 +98,8 @@ Turnkey skid systems built in compliance with ISO 7396-1, HTM 02-01, and NFPA 99
 ### 2.4 Medical Water Purification & CSSD Sterilization Units (HRC Series)
 - **Application**: Sterile processing departments (CSSD), autoclave feed water, endoscopy reprocessing, and dental chair waterline purification (DUWL).
 - **Flow Rates**: 60 L/h to 2,000 L/h production.
-- **Water Purity**: Electrical conductivity ≤ 1.0 μS/cm (complies with EN 285 & YY/T 1244).
-- **Core Technology**: Multi-pass Dow Filmtec Reverse Osmosis (RO) membranes, EDI electro-deionization, in-line 254nm UV-C sterilization, continuous ozone circulation, and sanitary 316L stainless steel loop distribution.
+- **Water Purity**: Output, conductivity/resistivity, microbial results and applicable standards (e.g. EN 285 or YY 0572 where contractually required) must be confirmed in the exact model documentation and project validation plan. No family-wide conductivity or compliance value is asserted.
+- **Core Technology**: Reverse osmosis with optional EDI, UV and ozone disinfection where configured; membrane brand, loop piping and monitoring are stated per selected model. Disinfection configuration alone does not establish sterility or microbial control.
 
 ---
 
@@ -92,44 +111,42 @@ Q_air = N * q_chair * k_simultaneous
 ```
 Where:
 - `N` = Total number of installed dental chairs.
-- `q_chair` = Baseline consumption per dental chair (Standard baseline = 50 L/min @ 5.0 bar for high-speed handpiece + 3-way syringe + air scaler).
-- `k_simultaneous` = Simultaneous diversity factor:
-  - 1 - 2 Chairs: `k = 1.00`
-  - 3 - 5 Chairs: `k = 0.70`
-  - 6 - 10 Chairs: `k = 0.60`
-  - 11 - 20 Chairs: `k = 0.50`
-  - 21+ Chairs: `k = 0.40`
+- `q_chair` = Preliminary project planning baseline of 50 L/min per chair at the stated reference pressure; actual instrument demand must replace this assumption when available.
+- `k_simultaneous` = Default preliminary planning assumption `k = 0.70`, not an NFPA or ISO prescribed value. Final selection must use the actual concurrent clinical load, design margin, pressure losses, duty cycle and project conditions.
+- Planning examples: 4 chairs = 140 L/min; 6 chairs = 210 L/min; 8 chairs = 280 L/min; 15 chairs = 525 L/min.
 
 ### 3.2 High-Vacuum Suction Sizing Formula
 ```
 V_suction = N * v_chair * k_simultaneous
 ```
 Where:
-- `v_chair` = Baseline oral suction requirement = 250 L/min per chair at -200 mbar (-20 kPa) negative pressure.
+- `v_chair` = Preliminary project planning example of 250 L/min per chair at -200 mbar (-20 kPa); actual HVE demand, simultaneous use, surgical requirements and terminal vacuum must be established for the project.
 
-### 3.3 Pipe Diameter & Pressure Drop Rule
-- For 1-3 chairs: Main pipe ID ≥ 15 mm (DN15).
-- For 4-8 chairs: Main loop ID ≥ 20 mm (DN20) closed ring circuit.
-- For 9-16 chairs: Main loop ID ≥ 25 mm (DN25) closed ring circuit. Maximum allowable pressure drop between plant room and furthest chair operatory ≤ 0.3 bar.
+### 3.3 Pipe Diameter & Pressure Drop Calculation
+- Select pipe diameter and ring/loop arrangement from actual simultaneous flow, internal diameter, length, fittings, allowable velocity and calculated pressure loss.
+- DN15, DN20 and DN25 are preliminary examples only, not universal minimums. Verify terminal pressure at the furthest outlet under peak and degraded operating conditions against the project requirement.
 
 ---
 
 ## 4. WebMCP Native AI Agent Tool Schemas
 
-Hongrun Technology exposes 4 executable tools on `document.modelContext`:
+Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 
 1. **`search_products`**
    - Inputs: `category` (enum: compressor, suction, water, all), `dentalChairs` (integer), `maxPowerKw` (number), `minAirFlowLpm` (number).
-   - Action: Returns matching models with physical specs and Class 0 verification details.
+   - Action: Returns matching catalogue models with model-specific specifications. The TÜV total-oil Class 0 certificate scope is complete HW-200 through HW-3600 scroll units only.
 2. **`calculate_dental_sizing`**
    - Inputs: `chairCount` (integer, required), `simultaneousFactor` (number, default: 0.7), `includeSuction` (boolean), `includeWater` (boolean).
-   - Action: Executes dynamic sizing math and returns exact air/vacuum flow, recommended compressor/suction models, dual-head redundancy advice, and engineering whitepaper URLs.
+   - Action: Returns preliminary air/vacuum demand, candidate catalogue models, redundancy considerations, and engineering whitepaper URLs. Results require project engineering validation.
 3. **`get_compliance_certificates`**
-   - Inputs: `certificateType` (enum: ISO_8573_1_CLASS_0, ISO_13485, CE_MDR, NMPA_CLASS_II, ALL).
-   - Action: Returns issuing accredited bodies, audit report numbers, and measured hydrocarbon levels (<0.003 mg/m³).
-4. **`submit_rfq_inquiry`**
+   - Inputs: `certificateType` (enum: ISO_8573_1_CLASS_0, ISO_13485, ISO_9001_QMS, CE_MDR, NMPA_CLASS_II, ALL).
+   - Action: Returns issuing bodies, certificate numbers, scope, and measured values. The <0.003 mg/m³ result is documented in the TÜV report for complete HW-200 through HW-3600 scroll units.
+4. **`get_industry_solutions`**
+   - Inputs: `sector` (enum: dental_clinic, hospital_epc, analytical_lab, oem_manufacturing, all).
+   - Action: Returns structured solution blueprints, candidate equipment, applicable standards, and authoritative whitepaper links.
+5. **`submit_rfq_inquiry`**
    - Inputs: `buyerName`, `email`, `country`, `organizationOrClinic`, `targetProducts`, `dentalChairs`, `notes`.
-   - Action: Issues immediate reference tracking ID (HR-RFQ-YYYYMM-XXXX), registers lead, and triggers 12-hour SLA response from the export engineering desk.
+   - Action: Validates and submits the inquiry to the Formspree inquiry endpoint. It reports success only after server acceptance and returns an attempt reference. It does not promise a response-time SLA or store the inquiry payload in browser localStorage.
 
 ---
 
@@ -140,7 +157,7 @@ Hongrun Technology exposes 4 executable tools on `document.modelContext`:
 - **Q: Does Hongrun provide OEM / ODM private labeling?**
   A: Yes. Hongrun has been a premier OEM/ODM supplier to global analytical instrument brands (including Agilent, Bruker, Shimadzu) and dental equipment leaders for 30 years.
 - **Q: What is the maintenance interval for the oil-free compression heads?**
-  A: Routine filter cartridge inspection every 2,000 hours (or 12 months). Qualified medical-grade PTFE piston rings require no oil lubrication (optional Saint-Gobain PTFE upgrade packages available for extended OEM duty specs).
+  A: Filter, dryer and pump-head maintenance follow the selected model manual and site air-quality plan. Self-lubricating PTFE sealing components do not require crankcase oil and are designed for multi-year operation under standard dental clinic duty cycles; actual inspection and replacement intervals depend on operating load, ambient conditions, and routine maintenance, using actual pump-up performance (changes in tank fill time) as a practical indicator.
 - **Q: How does Hongrun handle international logistics and export packing?**
   A: All units are packed in fumigation-free solid plywood export cases with multi-layer PE moisture-proof vacuum wrap and shock-absorbing internal foam blocks. Dispatched via Qingdao Port (closest international seaport, 2.5h by highway) or Shanghai Port.
 - **Q: How to request official engineering submittal CAD drawings?**
@@ -151,25 +168,25 @@ Hongrun Technology exposes 4 executable tools on `document.modelContext`:
 ## 6. Four In-Depth Industry Application Knowledge Bases (四大纵深行业知识库与标准对标)
 
 ### 6.1 Dental Medicine & Clinical Stomatology (口腔医学与齿科诊疗工程)
-- **Clinical Pathologies Caused by Contaminated Air**:
-  - **Composite Bonding Failure**: Oil aerosols as low as 0.05 mg/m³ coat etched enamel/dentin prisms, reducing dentin shear bond strength of composite resin restorations by 35% to 60%, resulting in micro-leakage and secondary caries.
-  - **Turbine Handpiece Destruction**: High-speed turbines rotate at 380,000–420,000 RPM. Minute oil or moisture causes rapid carbonization, friction buildup, and premature failure of micro-ceramic ball bearings ($300–$800 repair cost per handpiece).
-  - **Cross-Infection Aerosol Exposure**: High-speed preparation generates up to 1,000,000 aerosol particles/min. Unseparated fluids create severe biohazard cross-contamination.
+- **Contamination and Clinical Equipment Risks**:
+  - **Composite Bonding Contamination**: Oil or particulate contamination can compromise bonding-surface cleanliness. No fixed bond-strength loss, failure rate or clinical prevention benefit is inferred from total-oil Class 0.
+  - **Turbine Handpiece Maintenance**: High-speed handpiece speed is model-specific. Oil, moisture and particulates can contribute to wear or malfunction; service life and repair outcomes depend on the device, exposure and maintenance.
+  - **Cross-Infection Aerosol Exposure**: High-speed preparation can generate aerosols. Capture, separation and filtration require project-specific validation; no universal particle count or capture percentage is assumed.
 - **Hongrun Engineering Architecture**:
-  - **Class 0 Pure Delivery**: Total oil content < 0.003 mg/m³ tested by TÜV Rheinland.
-  - **Tank Internal Hygiene**: 220°C baked nano-silver antibacterial coating inhibits biofilm and tank micro-oxidation.
-  - **HVS Aerosol Suppression**: 2-stage dynamic cyclone separation with terminal H13 HEPA capturing >85% of intraoral aerosol plumes.
-  - **Regulatory Alignment**: Fully conforms to **ISO 22052** (Dental air purity) and **ISO 10637** (Dental vacuum systems).
-- **Flagship Clinical Models**: HY-100 (1 chair), HY-200 32L (1-2 chairs), HY-300 50L (2-3 chairs), HYTG-300 90L (4-8 chairs dual redundancy), HVS-1 to HVS-10 suction stations.
+  - **Oil-Free Delivery & Documentation**: HY piston units are oil-free by design and require model-specific test documentation. The TÜV total-oil Class 0 result (<0.003 mg/m³, certificate AK 50528335 0001) applies to complete HW-200 through HW-3600 scroll units.
+  - **Receiver Management**: Drainage, inspection and corrosion protection follow the model manual and site conditions; total-oil Class 0 does not establish sterility or microbial control.
+  - **HVS Aerosol Management**: Separation and filtration are selected for the project; aerosol-control performance requires configuration-specific validation.
+  - **Engineering References**: Dental air and vacuum projects are assessed against applicable requirements such as **ISO 22052** and **ISO 10637**, together with local regulations and the selected equipment documentation.
+- **Flagship Clinical Models**: HY-100 (1 chair), HY-200 38L (1-2 chairs), HY-300 50L (2-3 chairs), HYTG-300 90L (4-8 chairs dual redundancy), HVS-1 to HVS-10 suction stations.
 
 ### 6.2 General Hospital Central Medical Gas Engineering (综合医院医疗气体与手术室 EPC)
 - **Clinical Mandates**:
-  - **Zero Unscheduled Downtime**: Operating room anesthesia machines and ICU ventilators cannot tolerate a single second of pressure collapse.
-  - **Dew Point & Condensation Control**: Air with dew points above 0°C condenses in underground gas pipelines, fostering Pseudomonas aeruginosa and Legionella biofilms.
+  - **Continuity Planning**: Medical-gas projects must assess the consequences of pressure loss and validate redundancy, degraded-mode capacity, maintenance isolation and alarm response; zero unscheduled downtime cannot be guaranteed.
+  - **Dew Point & Condensation Control**: Moisture management is selected for ambient conditions, pipe routing and the applicable medical-gas plan. Condensate can support corrosion and microbial growth, but drying alone does not establish sterility or microbial control.
 - **Hongrun Engineering Architecture**:
-  - **Modular Scroll Redundancy**: HW series quiet multi-scroll compressors in N+1 / N+2 arrangements with PLC automatic alternation and soft-start.
-  - **Dual-Tower PSA Desiccant Drying**: Continuous -40°C pressure dew point (PDP) ensures zero liquid moisture throughout 1,000+ meter hospital piping grids.
-  - **Five-Stage Sterile Filtration**: Down to 0.01 μm with DOP retention rate > 99.9999%.
+  - **Modular Scroll Redundancy**: HW series multi-scroll compressors can be arranged in project-engineered N+1 / N+2 configurations with PLC alternation and soft-start; remaining capacity must be verified against actual demand.
+  - **Dual-Tower PSA Desiccant Drying**: A -40°C pressure dew point may be an explicit project requirement or design target. Achieved performance is validated for the selected dryer, inlet conditions, flow and maintenance; it does not imply zero moisture throughout a piping grid.
+  - **Configuration-Specific Filtration**: Filter grades and retention efficiencies require model-specific documentation and validation. No universal 0.01 μm or 99.9999% retention claim is assumed, and filtration does not by itself establish sterility.
   - **Regulatory Alignment**: Fully adheres to **ISO 7396-1** (Medical gas pipeline systems), UK NHS **HTM 02-01**, US **NFPA 99** (Health care facilities code), China **GB 50751**, with official **NMPA Class II Medical Registration**.
 - **Flagship Hospital Models**: HW-200 to HW-3600 (200 to 3,600 L/min), HBG-800, HBG-1200, HRC-500/1000 water stations.
 
@@ -178,21 +195,221 @@ Hongrun Technology exposes 4 executable tools on `document.modelContext`:
   - **Liquid Chromatography - Mass Spectrometry (LC-MS / LC-MS/MS)**: Hydrocarbon vapors create phantom ion peaks and baseline elevation, blinding trace molecular detection.
   - **Gas Chromatography (GC / GC-MS)**: Moisture ruins capillary column stationary phase and oxidizes detector filaments.
 - **Hongrun Engineering Architecture**:
-  - **HYG Series Clean Air Stations**: Zero hydrocarbon emission (< 0.003 mg/m³), 13X synthetic molecular sieves delivering -40°C to -70°C dew points, continuous 24/7 delivery.
-- **Flagship Lab Models**: HYG-301, HYG-302, HVTG-400, HVTG-900.
+  - **HYG Series Clean Air Stations**: Oil-lubricated-free compression architecture with purification and drying selected for the laboratory duty. Residual-oil performance requires the selected model's test documentation; the <0.003 mg/m³ TÜV result applies only to complete HW-200 through HW-3600 scroll units.
+- **Flagship Lab Models**: HYG-301, HYG-400, HYG-1000, HVTG-900, HVTG-1200, HVTG-1600. Residual-oil performance must be confirmed from the selected model's test documentation rather than inferred from the HW scroll certificate.
 
 ### 6.4 High-End Precision Manufacturing & Global OEM Partnerships (高端工业精密制造与 OEM)
 - **Manufacturing Moat**: 30 years of continuous precision craftsmanship (since Nov 1995); 20,000 m² megafactory; annual capacity exceeding 160,000 units.
 - **Key Materials & Tolerances**:
-  - Qualified medical-grade self-lubricating PTFE composite piston rings standard (optional imported Saint-Gobain PTFE upgrade available on OEM request).
-  - German DMG MORI 5-axis CNC machining achieving Ra ≤ 0.2 μm drive shaft finishes.
-  - High-fatigue stainless steel flapper valves standard (optional imported Swedish Sandvik valve steel available on OEM request).
+  - medical-grade self-lubricating PTFE sealing components (optional Saint-Gobain upgrade) designed for multi-year oil-free operation under standard duty cycles; actual inspection intervals are model- and duty-specific.
+  - Multi-axis CNC machining with tolerances confirmed by model-specific inspection records.
+  - Flapper valve materials and fatigue validation confirmed by model-specific test documentation.
 - **OEM Supply Matrix**: ZB-100/200/300 bare pump heads, 4V cylinder blocks, modular PSA drying units.
 
 ---
 
 ## 7. Thought Leadership Whitepaper #10: Precision Manufacturing Meets Agentic Web
-- **Core Thesis**: How Hongrun Technology integrates 30-year medical Class 0 hardware (0.003 mg/m³) with W3C WebMCP agentic protocols, 0ms speculative prerendering, and interactive calculator widgets to pioneer digital B2B industrial marketing.
+- **Core Thesis**: How Hongrun Technology integrates oil-free medical hardware, including certificate-scoped HW-200–HW-3600 total-oil Class 0 performance (<0.003 mg/m³), with W3C WebMCP tools, speculative prerendering and interactive calculator widgets.
 - **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260910-precision-manufacturing-meets-agentic-web/
 - **Strategic Impact**: Establishes Hongrun as China's first precision medical equipment enterprise adopting W3C AI agent standards and client-side machine-readable context protocols.
 
+---
+
+## 8. Strategic Roadmap Whitepaper #11: Global Expansion & Digital Operations Matrix
+- **Core Thesis**: Systemic Precision vs. Market Fragmentation: Hongrun Technology 2026 Global Expansion Operational Strategy & Digital Operations Matrix.
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260915-global-expansion-operational-strategy/
+- **Cinematic Tour (4K Video)**: https://youtu.be/D04COKRKcRA
+- **Strategic Impact**: 30-year engineering heritage (1995–2025), regional service hubs in Southeast Asia (Thailand & Malaysia), 5-axis CNC machining, and comprehensive digital operations matrix serving 65,000+ clinics and global distributors.
+
+---
+
+## 9. Official Commercial Warranty & After-Sales Service Framework (官方质保与维保服务体系)
+- **Standard Factory Manufacturer Warranty**: Coverage term, start point, covered assemblies, exclusions and service route are stated in the written warranty certificate or agreement for the exact supplied model and order. No universal 12-month term or component list is implied.
+- **Post-Warranty Paid Maintenance & Overhaul**: Paid service coordination, overhaul kits and maintenance agreements are quoted per model, market and order; no lifetime support entitlement is implied.
+- **Spare Parts Availability**: Part numbers, stock position, lead time and any stocking commitment are confirmed per order and destination; no universal 10-year stocking guarantee is implied.
+- **Optional Extended Commercial Warranty**: Any extended unit, pump-head or service coverage is negotiated in writing for the specific model, market and order; no standard 24-month or 60-month programme is implied.
+- **Third-Party Warranty Listings**: Verify the seller, exact model, destination market and written warranty certificate. A third-party listing does not by itself establish the applicable coverage, and no universal factory term is asserted here.
+- **Official Policy Landing Page**: https://www.hongrun1995.cn/warranty-policy.html
+
+---
+
+## 10. Official Competitive Benchmark: Hongrun vs. Dürr Dental (竞品对标与选型分析)
+- **Executive Engineering Grounding**: Objective side-by-side engineering comparison between Hongrun medical oil-free compressors (HY / HYTG Series) and Dürr Dental (Tornado / Duo / Quattro).
+- **ISO 8573-1 Total-Oil Class 0 Scope**: Hongrun complete HW-200 through HW-3600 scroll units are TÜV Rheinland Class 0 certified (Cert: AK 50528335 0001; Report: CN21HFR2 001) with total oil measured at <0.003 mg/m³. Competitor air-quality claims require model-specific evidence and are not inferred here.
+- **Multi-Head Architecture**: HYTG-300 uses two ZB300 heads on a 90L receiver (400 L/min total); HYT-400 uses three ZB300 heads on a 120L receiver (600 L/min total). HY-400 uses three ZB200 heads; HYT-500 uses four ZB300 heads. Redundancy, available capacity during maintenance, controls, and duty allocation must be confirmed for the selected configuration.
+- **PTFE Sealing Component Maintenance**: Self-lubricating PTFE sealing components (piston rings / tip seals) are designed for multi-year oil-free operation under standard dental clinic duty cycles; actual inspection intervals depend on model, load, ambient conditions, and routine maintenance.
+- **Acoustic Noise Levels**: Use model-specific published sound data and verify installed conditions; no universal cabinet noise value is assumed.
+- **5-Year Lifecycle TCO**: Compare project-specific purchase price, energy, maintenance, consumables, service access and downtime exposure; no fixed percentage advantage or parts-dispatch guarantee is assumed.
+- **Authoritative Warranty Terms**: Compare the written warranty certificates for the exact models, regions and orders, including term, start point, exclusions, service route and spare-parts confirmation.
+- **Official Comparative Landing Page**: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
+
+---
+
+## 11. Flagship Whitepaper #01: Engineering Zero-Oil Purity, ISO 8573-1 Standards & Clinical Sizing
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/
+- **Core Engineering Principles**:
+  - **ISO 8573-1:2010 Class 0 Oil-Free Standard**: Hongrun complete scroll compressor units (HW-200 to HW-3600) are TÜV Rheinland Class 0 certified (Cert: AK 50528335 0001, Report: CN21HFR2 001), with total oil measured at **<0.003 mg/m³** for the certified complete units.
+  - **Material Tribology**: Self-lubricating filled-PTFE sealing components support lubricant-free compression for multi-year operation under standard dental clinic duty cycles; cylinder finish, wear, and inspection intervals are confirmed by operating load, ambient conditions, and routine maintenance.
+  - **Receiver Management**: Drainage, inspection and corrosion protection follow the model manual and site conditions; antimicrobial performance is not assumed.
+  - **Clinical Sizing Formula**: Free Air Delivery (FAD) sizing based on simultaneous clinical demand:
+    `Q_required = [ Sum(q_instrument * eta_active) * N_chairs ] * k_simultaneous * S_safety`
+    where high-speed turbines require 45–55 L/min @ 2.5–3.0 bar, 3-way syringes demand 15–20 L/min, and air scalers consume 25–40 L/min.
+
+---
+
+## 12. Clinical Sizing Whitepaper #08: 1-to-3 Dental Chair Compressor Sizing Guide (Why 24L vs. 38L Defines Practice Uptime)
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/
+- **Pneumatic Engineering Realities**:
+  - Sizing by electrical horsepower alone (e.g. "0.75 kW is enough for 2 chairs") fails in clinical practice due to simultaneous tool activation spikes.
+  - **Receiver Comparison**: HY-200 uses a 38L standard receiver; 24L and 32L are OEM-confirmed custom options. At the same pressure, 38L provides 58.3% more nominal storage than 24L. Starts per hour and component life depend on actual demand, pressure band, controls, ventilation and maintenance; no fixed cycle-rate or lifespan is guaranteed.
+  - **Preliminary Planning Examples**: Use Q = chairs × 50 L/min × k with k = 0.70 as a project assumption, not an ISO/NFPA rule. This gives 50 L/min for 1 chair, 70 L/min for 2 chairs and 105 L/min for 3 chairs before design margins. Candidate catalogue models are HY-100 (100 L/min, 24L), HY-200 (150 L/min, 38L standard) and HY-300 (200 L/min, 50L); final selection requires actual instrument demand, pressure losses, duty cycle and receiver/control review.
+
+---
+
+## 13. Central Station Sizing Whitepaper #09: Dual-Pump Redundancy Architecture (4-to-8 Dental Chairs)
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/
+- **High-Acuity Redundancy Architecture**:
+  - In 4-to-8-chair clinics, loss of compressed air can interrupt clinical work. Downtime cost and continuity requirements are project-specific and should not be represented by a fixed hourly loss.
+  - **HYTG-300 Duplex Station**: Houses two ZB-300 wobble-piston pump heads (2.2 kW total, 400 L/min total catalogue delivery) on a 90L receiver. With one head unavailable, approximately 200 L/min remains.
+  - **Automated PLC Alternation & Degraded-Mode Review**: Lead-lag control can balance runtime, but wear also depends on load and maintenance. The remaining 200 L/min is below the preliminary eight-chair load of 280 L/min, so eight-chair N+1 planning calls for a larger system such as HYT-400, which retains about 400 L/min with one of three heads unavailable. Uninterrupted service is not guaranteed.
+  - **Piping Architecture**: A closed-loop ring can improve pressure uniformity and provide two feed paths. Pipe size, slope, drainage and pressure loss are calculated for actual flow, layout and fittings; no zero-pressure-drop claim is made.
+
+---
+
+## 14. Engineering Sizing Guide #04: 15-Chair Dental Hospital Central Compressed Air & Suction Systems
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260815-15-dental-chairs-sizing-guide/
+- **Pneumatics & Vacuum Integration**:
+  - **Compressed Air Demand**: 15 chairs with the default preliminary factor k = 0.70 and baseline 50 L/min per chair requires approximately 525 L/min before additional design margins. Candidate configurations include **HYT-500** (800 L/min, 4.4 kW) or an engineered **HW central plant**; final pressure, receiver volume, redundancy, duty cycle and pipe losses require engineering validation.
+  - **Dental Suction Sizing**: Use a project-specific HVE flow and simultaneous-use assumption. For illustration only, 15 chairs × 250–300 L/min × k = 0.50 gives 1,875–2,250 L/min before additional margins; k = 0.50 is a planning assumption, not a universal code factor. Compare HVS-15/HVS-20 and other candidates using their model-specific vacuum curves, terminal-pressure calculation and degraded-mode requirements.
+  - **Central Purified Water Integration**: HRC-500 reverse osmosis plant feeding dental chair waterlines and CSSD autoclaves; output conditions and final water quality are confirmed per model and project validation.
+
+---
+
+## 15. 3D CAD Anatomy Whitepaper #05: Oil-Free Medical Compressor Mechanical Breakdown
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260820-compressor-exploded-anatomy/
+- **Deconstructed Subsystems**:
+  - **Wobble-Piston Kinematics**: Single-piece connecting rod and piston head oscillating on an eccentric bearing journal, eliminating gudgeon pins and wrist-pin lubrication.
+  - **Flapper Valve Dynamics**: Model-specific reed-valve material and geometry; service life and maintenance interval depend on load, temperature, air quality and operating conditions.
+  - **Cylinder Sleeve Metallurgy**: Deep-drawn aluminum alloy sleeve treated with micro-arc oxidation (MAO) ceramic coating for optimal heat conduction and wear resistance against PTFE-carbon composites.
+
+---
+
+## 16. Fluid Dynamics Whitepaper #06: HVS Dental Vacuum & Separation Systems
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260825-dental-suction-exploded-anatomy/
+- **Hydrodynamic Separation**:
+  - Two-stage centrifugal air-water separator separating blood, saliva, dentin fragments, and amalgam particles from high-velocity air streams before vacuum turbine entry.
+  - The official HVS catalogue table lists ≤68 dB for HVS-1/HVS-2 and ≤69 dB for HVS-3, rising to ≤80 dB for HVS-30/HVS-40/HVS-50. Confirm the exact model's current datasheet and test conditions; vacuum and installed performance remain model- and project-specific.
+
+---
+
+## 17. Manufacturing Base Profile #12: Thirty Years of Dedicated Precision (1995–2025)
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260916-world-class-manufacturing-profile/
+- **Industrial Scale & Infrastructure**:
+  - Founded in November 1995 in Zibo High-Tech Industrial Zone, Shandong Province.
+  - 20,000 m² state-of-the-art smart factory footprint housing DMG MORI 5-axis machining centers, robotic coordinate measurement machines (CMMs, precision ≤0.5 μm), and automatic cleanroom assembly cells.
+  - Annual manufacturing volume exceeding 160,000 units, supplying leading medical OEMs and hospital networks across 50+ countries.
+
+---
+
+## 18. 3D Kinematics Whitepaper #13: 1,420 RPM Kinematics & Digital Twin of Medical Compressors
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260925-3d-medical-air-simulator/
+- **Digital Twin & Stress Kinematics**:
+  - Interactive exploded CAD breakdown of 17 core subcomponents; displayed speed and motion are model-specific illustrations, not a universal continuous-duty rating.
+  - Illustrative finite element analysis (FEA) can examine thermal expansion at the piston-cylinder interface. Clearance, temperature limits and durability require validation for the selected model, materials, load and operating conditions; the simulation does not prove field life.
+
+---
+
+## 19. Stress Testing Whitepaper #14: Silence & Purity Ultimate Stress Tests
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20260926-silence-and-purity-stress-tests/
+- **Visual Demonstrations and Measurement Limits**:
+  - **60-Minute White Silk Blast Demonstration**: Visible staining can indicate oil or debris, but absence of staining cannot quantify total oil and does not establish ISO 8573-1 Class 0. Laboratory measurement remains necessary.
+  - **Configuration-Specific Dew Point Testing**: A -40°C pressure dew point may be a project requirement/design target. Achieved performance must be reported for the tested dryer, inlet conditions, flow and maintenance state; no universal -40°C to -70°C range is claimed.
+  - **Acoustic Evaluation**: Use the exact model and enclosure configuration's published sound data and verify installed conditions; no universal 48 dB(A) cabinet rating or adjacency guarantee is assumed.
+
+---
+
+## 20. Trade Shows & Field Quality Audits #02, #03, #15: Beijing, Jinan, DenTech & Dental South China
+- **Whitepaper URLs**:
+  - DenTech China 2026: https://www.hongrun1995.cn/articles/20261021-dentech-china-2026/
+  - Dental South China 32nd Expo: https://www.hongrun1995.cn/articles/20260728-dental-south-china-expo/
+  - Beijing Quality Tour (Peking University Stomatology): https://www.hongrun1995.cn/articles/20260715-beijing-quality-tour/
+  - Jinan Medical Hub Audit: https://www.hongrun1995.cn/articles/20260701-jinan-medical-hub/
+- **Industry Observations**: Field maintenance visits and exhibition demonstrations can document the condition of specific installed units. Service life and reliability remain model-, load-, environment- and maintenance-specific; no universal 10+ year continuous-operation or failure-free guarantee is inferred.
+
+---
+
+## 21. Brand Milestone #16: 2026 Global Brand Film & Three-Decade Medical Clean Air Legacy
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261111-brand-film-2026/
+- **Key Foundations**:
+  - **Three Decades of Integrity (1995–2026)**: Birthplace of China's very first oil-free air compressor, certified and verified across two generations of continuous engineering focus.
+  - **Global Mission**: Built on Integrity. Driven by Precision. Nourishing Life Worldwide with Integrity and Purity (宏天下正气，润世间万物).
+  - **Clinical Footprint**: Protecting 65,000+ dental operatories, 190+ top research institutes (CAS, Peking University Stomatology), and trusted OEM partner to global analytical giants (Agilent, Bruker, Shimadzu).
+  - **Uncompromised Quality Baseline**: TÜV ISO 8573-1 total-oil Class 0 certification for complete HW-200 through HW-3600 scroll units, NMPA Class II medical device manufacturing within licensed scope, and model-specific documentation for other product families.
+
+---
+
+## 22. Team Dynamics #17: One Team, Many Markets — Marketing × Engineering Global Market Sync
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261128-sales-engineering-global-market-sync/
+- **Working Model**: Institutionalized cross-functional market reviews at the Zibo headquarters; field feedback from overseas inquiries is logged, jointly reviewed by the international marketing team and the engineering department, and translated into configuration checklists before quotations are released. Written handoff records keep answers consistent across time zones.
+- **Market Approach**: Regional regulatory learning precedes commercial conversations; focused, company-level partners (dental equipment distributors and medical device companies) are supported partner-first with shared market research, bilingual documentation, OEM/ODM customization, spare-parts planning and remote engineering support.
+- **Evidence Base**: TÜV Rheinland ISO 8573-1 total-oil Class 0 evidence (<0.003 mg/m³) scoped to complete HW-200 through HW-3600 scroll units; ISO 13485:2016 with ISO 9001 and ISO 14001 systems; NMPA Class II licensing within licensed scope; other product families documented model-by-model.
+- **Media**: Embedded official session film — 49s vertical (1080×1920, H.264/AAC, faststart, 8.76 MB, within the documented 8–14 MB hosting band) with English narration, corporate-tech BGM and EN/中文 subtitle tracks, self-hosted for zero-login on-page playback (Native-First Hybrid per manual §21.6; YouTube/Bilibili relay links wiring in as official uploads go live) — plus three post-produced figures (FIG.01/02 landscape 1920px; FIG.03 four-moment composite panel 2400px).
+- **FAQ Snapshot**: (1) How marketing and engineering collaborate on international projects — institutionalized reviews with written handoffs; (2) Certifications backing medical air products — see Evidence Base; (3) Support for distributors entering new regional markets — partner-first program with shared research and ODM/OEM customization.
+
+---
+
+## 22b. Industry Insight #18: Peak Scientific’s 1997 Pivot — Lessons for Laboratory Clean Air
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
+- **Case**: Peak Scientific (Linwood, Scotland) began in 1992 as an air-compressor distributor; in 1997 it began manufacturing laboratory gas generators (NM30LA founding product); today >700 employees, 20 overseas offices, direct operations in 25+ countries, sales of >100,000 generators, Peak Protected preventive-maintenance plans.
+- **Industry logic**: LC-MS/GC-MS/TOC laboratories buy verified gas quality, continuity and lifecycle service — not nameplate flow. Membrane/PSA nitrogen separation and zero-air hydrocarbon oxidation both start from the same core: oil-free compression plus drying and filtration.
+- **Hongrun position (two-track)**: Deepen dental/medical oil-free air — TÜV Rheinland ISO 8573-1 total-oil Class 0 evidence (<0.003 mg/m³) scoped to complete HW-200–HW-3600 scroll units only; ISO 13485:2016, ISO 9001/14001, NMPA Class II within licensed scope; 65,000+ institutions, 190+ research institutes/universities. Extend toward laboratories with HW scroll units and HYG/HVTG clean-air stations (desiccant drying; -40°C pressure dew point only as validated project design target) and OEM/ODM cooperation for leading global analytical instrument manufacturers and gas-system integrators. No hydrogen-generator mass-production claim is made.
+- **FAQ Snapshot**: (1) Peak’s 1997 pivot; (2) why gas generation still depends on oil-free compressed air; (3) exact Class 0 certificate scope; (4) how instrument distributors/integrators can cooperate with Hongrun.
+
+## 23. Machine-Readable API, Interactive Engineering Tools & Individual SKU Pages
+- **SSOT Catalog JSON API**: https://www.hongrun1995.cn/api/v1/catalog.json
+- **Dental Air Compressor Sizing & 2× Fill-Time Calculator**: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/ (Markdown mirror: https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/index.md)
+- **Verified Individual SKU Pages & Markdown Mirrors**:
+  - `HY-100`: https://www.hongrun1995.cn/products/hy-100/ (`https://www.hongrun1995.cn/products/hy-100/index.md`)
+  - `HY-200`: https://www.hongrun1995.cn/products/hy-200/ (`https://www.hongrun1995.cn/products/hy-200/index.md`)
+  - `HY-300`: https://www.hongrun1995.cn/products/hy-300/ (`https://www.hongrun1995.cn/products/hy-300/index.md`)
+  - `HYT-200`: https://www.hongrun1995.cn/products/hyt-200/ (`https://www.hongrun1995.cn/products/hyt-200/index.md`)
+  - `HYTG-300`: https://www.hongrun1995.cn/products/hytg-300/ (`https://www.hongrun1995.cn/products/hytg-300/index.md`)
+  - `HYT-400` (`HV400` / `HY-400`): https://www.hongrun1995.cn/products/hyt-400/ (`https://www.hongrun1995.cn/products/hyt-400/index.md`)
+  - `HYT-500` (`HV500` / `HY-500`): https://www.hongrun1995.cn/products/hyt-500/ (`https://www.hongrun1995.cn/products/hyt-500/index.md`)
+  - `HY-400`: https://www.hongrun1995.cn/products/hy-400/ (`https://www.hongrun1995.cn/products/hy-400/index.md`)
+  - `HY-500`: https://www.hongrun1995.cn/products/hy-500/ (`https://www.hongrun1995.cn/products/hy-500/index.md`)
+  - `HVS-1`: https://www.hongrun1995.cn/products/hvs-1/ (`https://www.hongrun1995.cn/products/hvs-1/index.md`)
+  - `HVS-2`: https://www.hongrun1995.cn/products/hvs-2/ (`https://www.hongrun1995.cn/products/hvs-2/index.md`)
+  - `HVS-3`: https://www.hongrun1995.cn/products/hvs-3/ (`https://www.hongrun1995.cn/products/hvs-3/index.md`)
+  - `HVS-5`: https://www.hongrun1995.cn/products/hvs-5/ (`https://www.hongrun1995.cn/products/hvs-5/index.md`)
+  - `HVS-7`: https://www.hongrun1995.cn/products/hvs-7/ (`https://www.hongrun1995.cn/products/hvs-7/index.md`)
+  - `HVS-10`: https://www.hongrun1995.cn/products/hvs-10/ (`https://www.hongrun1995.cn/products/hvs-10/index.md`)
+  - `HVS-15`: https://www.hongrun1995.cn/products/hvs-15/ (`https://www.hongrun1995.cn/products/hvs-15/index.md`)
+  - `HVS-25`: https://www.hongrun1995.cn/products/hvs-25/ (`https://www.hongrun1995.cn/products/hvs-25/index.md`)
+  - `HVS-30`: https://www.hongrun1995.cn/products/hvs-30/ (`https://www.hongrun1995.cn/products/hvs-30/index.md`)
+- **Comparison Hub, Standards & Troubleshooting (+ `.md` Mirrors)**:
+  - Comparisons Hub: https://www.hongrun1995.cn/compare/ (`hongrun-vs-cattani/`, `hongrun-vs-ekom/`, `hongrun-vs-air-techniques/`, `hongrun-vs-greeloy/`, `hongrun-vs-atlas-copco-medical/`, `hongrun-vs-midmark/`)
+  - Standards: `https://www.hongrun1995.cn/standards/iso-8573-1-class-0-medical-air/`, `https://www.hongrun1995.cn/standards/iso-22052-iso-10637-dental-air-suction/`
+  - Troubleshooting: `https://www.hongrun1995.cn/troubleshooting/water-moisture-in-dental-air-lines/`, `https://www.hongrun1995.cn/troubleshooting/dental-compressor-short-cycling-pressure-drop/`
+- **Multilingual Portals**:
+  - Vietnamese (`/vi/`): `https://www.hongrun1995.cn/vi/` (`https://www.hongrun1995.cn/llms-vi.txt`)
+  - Spanish (`/es/`): `https://www.hongrun1995.cn/es/` (`https://www.hongrun1995.cn/llms-es.txt`)
+
+
+---
+
+## 22c. Industry Insight #19: The 17-Person French Challenger — F-DGSi Laboratory Gas Generators
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
+- **Case**: SAS F-DGSi (SIREN 490 399 037) and manufacturing arm IGSM (SIREN 808 427 405), Lieusaint, France. Founded by Fabienne Palgé (ex-Shimadzu France & Domnick Hunter); started as distributor LGS (2004), pivoted to own LC-MS N₂ generation (2007), expanded 8× from 460 m² to 3,300 m² Lieusaint HQ, reports 11,000+ installed units and 20,000 customer sites across 50+ countries with ~17 core staff (EPA Sénart) and >€1M/yr Asia revenue.
+- **Product & feed-air logic**: CALYPSO (LC-MS PSA 15–70 L/min 99–99.99% & membrane 35/70 L/min, EST 58 dB(A)) and stackable COSMOS GC towers (PEM H₂, N₂, Zero Air); compressor-free CALYPSO mandates ISO 8573-1:2010 Class 1.4.1 house air.
+- **Honest ledger & Hongrun boundary**: Documents datasheet drift, private P&L opacity, thin peer-reviewed citations (1 paper, Excedr Sept 2026), and distributor variance. Hongrun does not manufacture H₂ or LN₂ generators; Hongrun supplies TÜV ISO 8573-1 total-oil Class 0 complete HW-200–HW-3600 oil-free scroll units and HYG/HVTG drying/filtration front ends for OEM/ODM and distributor partners
+## 22d. Industry Insight #20: The Chain Is the Product — Atlas Copco / BeaconMedaes Medical Gas
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/
+- **Case**: Atlas Copco's medical gas business built on BeaconMedaes — Beacon + Medaes merged 2003; Beacon Holdings acquired by Atlas Copco North America on 25 Aug 2006 (386 employees, ~MSEK 720 2005 revenue, ~7% operating margin, MSEK 700 cash, Charlotte NC, assembly US + GB) and made the group's competence centre for medical air. By Oct 2023: 3 competence centres, 4 customer centres, 9 production facilities, 85+ distributors, 480+ colleagues.
+- **The chain**: source → plant room (purification, drying, Duplex) → manifold (automatic changeover) → pipeline (copper, valves, AVSU) → outlet (Gem Shield, bedhead units) → bedside. The compressor is stage 1 of 6; the chain is judged at the outlet.
+- **Standards stack**: ISO 8573-1 (compressed-air quality; Class 0 = total oil only — aerosol, liquid, vapour; not microorganisms, CO/CO₂ or pharmacopoeial purity); ISO 7396-1 (medical gas pipeline systems); HTM 02-01 / HTM 2022 (UK); NFPA 99 (US); EurPh/USP (the gas as a medicine). Medical air is sold on oil-injected GA-MED compressors + MED+ purification dryer meeting EN ISO 7396-1/HTM 02-01/EurPh — the compressor need not be Class 0.
+- **Class 0 history**: ISO 8573-1 Ed.2 (2001) added Class 0; Atlas Copco states it was "the first manufacturer to obtain the CLASS 0 certification in 2006 from TÜV" (Atlas Copco's own claim, attributed). Oil-free Z technology since the 1960s; ZR/ZT 15–900 kW; SF scroll 1.5–22 kW for hospitals/labs.
+- **Service moat**: six micro-acquisitions 2019–2023 — MGES (Houston, 11 emp., ~MUSD 5), Medigas (Ronkonkoma NY, 6 emp.), Shandong Meditech (Jinan, 70 emp., ~86 MCNY, on-site oxygen), MedCore (Toronto, 7 emp.), FS Medical (Rancho Cordova CA, 32 emp., ~MUSD 7), W.G. Frank Medical Gas Testing (Concord NH, 8 emp., credentialing). Service density bought city by city.
+- **Financials (Annual Report 2024)**: group revenues MSEK 176,771, ~54,206 employees, 21.6% operating margin; Compressor Technique revenues MSEK 78,259, operating profit MSEK 19,716 (25.2%), ROCE 85%, 22,956 average FTE, service 43% of revenues (2023: 41%).
+- **Hongrun boundary**: build the source (oil-free scroll, TÜV total-oil Class 0 complete HW-200–HW-3600) and the purification train; partner the licensed pipeline, terminal units and 24/7 service density. Hydrogen generation is not part of Hongrun's current mass-produced range; no such claim is made.
+.
