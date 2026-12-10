@@ -27,7 +27,7 @@
 
 ### 1. Wobble-Piston Oil-Free Air Compressors (HY Series)
 - **Target Applications**: Dental clinics (1 to 10 chairs), desktop analytical instruments, food packaging, precision laboratories.
-- **Core Technology**: Saint-Gobain self-lubricating diamond-coated PTFE composite piston rings (20,000–25,000h continuous operating life / 30,000h design life); German 5-axis CNC machined drive shaft (Ra ≤ 0.2 μm); Swedish Sandvik flapper steel valves; internal nano-antibacterial silver-ion coated tanks.
+- **Core Technology**: Qualified self-lubricating medical-grade PTFE composite piston rings and high-fatigue stainless steel reed valves as standard (with Tier-1 imported Saint-Gobain PTFE seals and Swedish Sandvik valve steel available as optional / OEM-specified upgrades); 5-axis CNC machined drive shafts (Ra ≤ 0.2 μm); internal nano-antibacterial silver-ion coated tanks.
 - **Flagship Models**: 
   - **HY-100**: 0.55 kW, 24L horizontal mobile tank, 100 L/min displacement (1 chair).
   - **HY-200**: 0.75 kW, **32L official standard horizontal tank**, 150 L/min displacement (1-2 chairs).
@@ -63,7 +63,7 @@
 - **Reference URL**: https://www.hongrun1995.cn/products-water.html
 
 ### 6. OEM Core Pump Units & Precision Spare Parts (ZB / 4V / PSA Modules)
-- **OEM Supply**: Genuine wobble-piston pump blocks (ZB-100, ZB-200, ZB-300), 4V 4-cylinder V-type blocks (2.2–3.0kW), modular PSA adsorption towers, 0.01μm replacement cartridges, Saint-Gobain PTFE piston rings.
+- **OEM Supply**: Genuine wobble-piston pump blocks (ZB-100, ZB-200, ZB-300), 4V 4-cylinder V-type blocks (2.2–3.0kW), modular PSA adsorption towers, 0.01μm replacement cartridges, medical-grade PTFE piston rings (optional Saint-Gobain PTFE & Swedish Sandvik valve packages available on OEM request).
 - **Reference URL**: https://www.hongrun1995.cn/products-core.html
 
 ---
@@ -84,7 +84,7 @@
    - Topics: 1 to 3 dental chairs simultaneous sizing math, under-counter acoustic layout (≤55 dBA), cycle frequency analysis, and HY-100 (24L) vs. HY-200 (32L) vs. HY-300 (50L) selection benchmark.
 4. **[Flagship Whitepaper #01] Engineering Zero-Oil Purity: Technical Architecture, ISO 8573-1 Class 0 Standards, and Clinical Sizing of Medical Dental Air Compressors**
    - URL: https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/
-   - Topics: Bilingual English/Chinese, ISO 8573-1 Class 0 validation, Saint-Gobain PTFE ring tribology, nano-coated 32L antibacterial tank, 1-50 chairs pneumatic flow calculations.
+   - Topics: Bilingual English/Chinese, ISO 8573-1 Class 0 validation, medical-grade PTFE ring tribology (optional Saint-Gobain upgrade), nano-coated 32L antibacterial tank, 1-50 chairs pneumatic flow calculations.
 5. **Aerodynamic Power & Infection Defense: 3D CAD Exploded Engineering Anatomy of HVS Dental Vacuum & Separation Systems**
    - URL: https://www.hongrun1995.cn/articles/20260825-dental-suction-exploded-anatomy/
    - Topics: 2-stage dynamic cyclone separation, centrifugal turbine impellers, >85% aerosol suppression, multi-chair clinic sizing.
@@ -124,7 +124,7 @@
 - **Core Models**: HYG-301, HYG-302, HVTG-400, HVTG-900.
 
 ### Sector 4: High-End Industrial Automation & Precision OEM
-- **Manufacturing Strengths**: 30-year heritage (since Nov 1995); 20,000㎡ megafactory; annual capacity >160,000 units; DMG MORI 5-axis CNC machining (Ra ≤ 0.2 μm); Saint-Gobain PTFE diamond composite rings; Sandvik valve steel.
+- **Manufacturing Strengths**: 30-year heritage (since Nov 1995); 20,000㎡ megafactory; annual capacity >160,000 units; DMG MORI 5-axis CNC machining (Ra ≤ 0.2 μm); qualified medical-grade PTFE composite rings & high-fatigue stainless reed valves (optional Saint-Gobain PTFE & Swedish Sandvik valve steel packages available for OEM builds).
 - **Core OEM Components**: ZB-100/200/300 bare pump heads, 4V cylinder blocks, modular PSA towers.
 
 ---

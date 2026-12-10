@@ -38,7 +38,7 @@
         tankVolumeL: 24,
         chairCapacity: "1 Dental Chair",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Nano-Silver Antibacterial Anti-Rust Internal Lining",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -55,7 +55,7 @@
         tankVolumeL: 32,
         chairCapacity: "1-2 Dental Chairs",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Nano-Silver Antibacterial Anti-Rust Internal Lining",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -72,7 +72,7 @@
         tankVolumeL: 50,
         chairCapacity: "2-3 Dental Chairs",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Nano-Silver Antibacterial Anti-Rust Internal Lining",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -89,7 +89,7 @@
         tankVolumeL: 60,
         chairCapacity: "2-4 Dental Chairs",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Nano-Silver Antibacterial Anti-Rust Internal Lining",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -106,7 +106,7 @@
         tankVolumeL: 90,
         chairCapacity: "3-5 Dental Chairs",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Nano-Silver Antibacterial Anti-Rust Internal Lining",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -123,7 +123,7 @@
         tankVolumeL: 120,
         chairCapacity: "6-8 Dental Chairs",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Nano-Silver Antibacterial Anti-Rust Internal Lining",
         url: "https://www.hongrun1995.cn/products-hy.html"
       },
@@ -140,7 +140,7 @@
         tankVolumeL: 0,
         chairCapacity: "1-2 Dental Chairs (Bare Pump Unit)",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Imported Saint-Gobain PTFE Compound (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "N/A (Bare Head)",
         url: "https://www.hongrun1995.cn/products-core.html"
       },
@@ -157,7 +157,7 @@
         tankVolumeL: 150,
         chairCapacity: "10-18 Dental Chairs / Hospital Gas Pipeline",
         oilFreeGrade: "ISO 8573-1 Class 0",
-        pistonRing: "Saint-Gobain PTFE Composite (20,000–25,000h wear life)",
+        pistonRing: "Medical-Grade PTFE Composite (Optional Saint-Gobain Upgrade)",
         tankCoating: "Medical Grade Vessel with Twin-Tower Desiccant (-40°C Dew Point)",
         url: "https://www.hongrun1995.cn/products-hospital.html"
       },
@@ -393,7 +393,7 @@
 
       if (n <= 3) {
         compressorModel = "HY-200 (32L) or HY-300 (50L)";
-        recommendedCompressor = "HY-200 (0.75kW, 150 L/min, 32L tank) or HY-300 (1.1kW, 200 L/min, 50L slim tank) with Saint-Gobain diamond-coated PTFE rings";
+        recommendedCompressor = "HY-200 (0.75kW, 150 L/min, 32L tank) or HY-300 (1.1kW, 200 L/min, 50L slim tank) with medical-grade self-lubricating PTFE rings (optional Saint-Gobain upgrade)";
         suctionModel = "HVS-1 or HVS-2";
         recommendedSuction = "HVS-1 / HVS-2 Single-Surgery Dynamic Vacuum Unit (0.75kW, 600 L/min, >85% intraoral aerosol capture)";
         redundancyAdvice = "Single-unit configuration with 32L/50L antibacterial vessel is optimal for 1-3 chair practices.";
@@ -558,7 +558,7 @@
             "Global dental and medical equipment brands require reliable, long-life, certified bare compressor blocks",
             "High temperature and continuous duty demands without lubrication oil"
           ],
-          solutionArchitecture: "Direct factory OEM bare blocks: Saint-Gobain diamond-coated PTFE rings (20,000h wear life), DMG MORI 5-axis CNC drive shafts (Ra ≤ 0.2 μm), Sandvik flapper valves (>100M cycles)",
+          solutionArchitecture: "Direct factory OEM bare blocks: qualified medical-grade PTFE rings & high-fatigue stainless reed valves standard (optional Saint-Gobain PTFE & Swedish Sandvik valve steel upgrades available on OEM request), DMG MORI 5-axis CNC drive shafts (Ra ≤ 0.2 μm)",
           recommendedEquipment: [
             { model: "ZB-100 / ZB-200 / ZB-300", application: "Wobble-Piston Bare Pump Heads", url: "https://www.hongrun1995.cn/products-core.html" },
             { model: "4V Cylinder Blocks (2.2-3.0kW)", application: "High-Capacity Compression Modules", url: "https://www.hongrun1995.cn/products-core.html" },
