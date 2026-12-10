@@ -203,6 +203,12 @@ card_open = target_card.split(">", 1)[0] if target_card else ""
 d10_ok = ("blog-card" in card_open and 'data-category="' in card_open and 'data-tags="' in card_open)
 chk("D10 News card has blog-card + data-category + data-tags", d10_ok, card_open[:100])
 
+# every card title must use font-display (Oswald) — global heading font; 'font-oswald' is a dead class
+card_title_blocks = re.findall(r"<article[^>]*blog-card[^>]*>.*?</article>", news, re.S)
+offenders = [c[:100] for c in card_title_blocks
+             if not re.search(r'<h3 class="[^"]*font-display', c)]
+chk("D12 Card titles use font-display (Oswald), not default sans", not offenders, f"offenders={offenders[:2]} n={len(card_title_blocks)}")
+
 m_all = re.search(r"All Articles \((\d+)\)", news)
 m_show = re.search(r"of <strong>(\d+)</strong> insights", news)
 n_cards = len(cards)
