@@ -94,8 +94,9 @@ chk("C11 Share matrix global (EN end)", 'article-share-matrix' in html and 'Glob
 chk("C12 Share matrix domestic (CN end)", 'article-share-matrix-cn' in html and all(x in html for x in ['fa-weixin','fa-bilibili','fa-weibo','fa-zhihu','fa-tiktok']))
 chk("C13 Inline hex colors (no dynamic bg classes)", 'style="background-color: #07C160' in html and 'bg-[#07C160]' not in html)
 chk("C14 WeChat modal + QR", 'wechat-share-modal' in html and 'qrserver.com' in html and 'openWechatShareModal' in html)
-c15_ok = html.count('href="/news.html?tag=') >= 8 and (('#PeakScientific' in html and '#MembraneVsPSA' in html) if 'peak-scientific' in SLUG else ('#F-DGSi' in html and '#LaboratoryCleanAir' in html))
-chk("C15 Hero tag band -> keyword hubs", c15_ok)
+_hero = html[:html.find('id="english-version"')] if 'id="english-version"' in html else html[:4000]
+c15_ok = _hero.count('href="/news.html?tag=') >= 8
+chk("C15 Hero tag band -> keyword hubs", c15_ok, f"heroPills={_hero.count('href="/news.html?tag=')}")
 hub = html[html.find('id="topic-tags"'):html.find('</div>', html.find('id="topic-tags"'))]
 chk("C16 Taxonomy hub >= 20 tags", 'taxonomy-hub' in html and hub.count('href="/news.html?tag=') >= 20, f"hubTags={hub.count('href=\"/news.html?tag=')}")
 
@@ -104,19 +105,20 @@ chk("C17 Keyword links total >= 55", html.count('href="/news.html?tag=') >= 55, 
 chk("C18 No public corrections log", 'Corrections' not in html and '更正记录' not in html)
 chk("C19 Sources & Method present", 'Sources &amp; Method' in html and '来源与方法' in html)
 chk("C20 Semantic tables >= 8", html.count('<table') >= 8, f"tables={html.count('<table')}")
-c21_ok = 'class="legend' in html and 'lg-grid' in html and (('76.8' in html and 'The compounding curve' in html) if 'peak-scientific' in SLUG else ('11,000' in html and '<svg' in html))
-chk("C21 Legend band + margin chart", c21_ok)
+c21_ok = 'class="legend' in html and 'lg-grid' in html and html.count('<svg') >= 2
+chk("C21 Legend band + rendered chart", c21_ok)
 
 # Chinese mirror — C21 only reads English markers, so the CN half can drift silently.
 cn = html.split('id="chinese-version"', 1)[1] if 'id="chinese-version"' in html else ""
-chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and ('传奇，用数字说话' in cn if 'peak-scientific' in SLUG else '11,000' in cn))
-chk("C23 CN mirror: margin chart rendered", '<svg' in cn and ('复合增速约 16%' in cn if 'peak-scientific' in SLUG else '轻资产' in cn) and '完整图表见英文版' not in cn)
+chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and 'lg-src' in cn)
+chk("C23 CN mirror: chart rendered", '<svg' in cn and '完整图表见英文版' not in cn)
 chk("C24 CN mirror: byline CMD only", 'Martin Chen · CMD' in cn and '首席' not in cn)
-en_part = html.split('id="chinese-version"', 1)[0] if 'id="chinese-version"' in html else html
-c25_ok = (html.count('class="vmap"') >= 2 and html.count('class="vcard"') >= 8) if 'peak-scientific' in SLUG else (en_part.count('<figure') >= 5 and cn.count('<svg') >= 1)
-chk("C25 Validation map / visual figure+SVG parity", c25_ok, f"en_fig={en_part.count('<figure')} cn_svg={cn.count('<svg')}")
-c26_ok = (cn.count('<figure') >= 7) if 'peak-scientific' in SLUG else (cn.count('<figure') >= 5 or (cn.count('<table') >= 4 and cn.count('<svg') >= 1))
-chk("C26 CN visual/tabular exhibits mirrored", c26_ok, f"fig={cn.count('<figure')} tbl={cn.count('<table')} svg={cn.count('<svg')}")
+_en_part = html.split('id="chinese-version"', 1)[0] if 'id="chinese-version"' in html else html
+_en_exh, _cn_exh = _en_part.count('class="exh-tab"'), cn.count('class="exh-tab"')
+c25_ok = html.count('class="exh-tab"') >= 12 and _en_exh >= 6 and _cn_exh >= 6
+chk("C25 Exhibit system mirrored EN+CN", c25_ok, f"EN={_en_exh} CN={_cn_exh}")
+c26_ok = cn.count('<figure') >= 1 and cn.count('<table') >= 4 and cn.count('<svg') >= 1
+chk("C26 CN visual exhibits mirrored", c26_ok, f"fig={cn.count('<figure')} tbl={cn.count('<table')} svg={cn.count('<svg')}")
 
 # ============ D. Site integration ============
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()

@@ -128,6 +128,9 @@
     - URL: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
     - Topics: F-DGSi (SAS F-DGSi & IGSM, Lieusaint, France) asset-light distributor model (~17 core staff, 3,300 m² HQ, 11,000+ units across 50+ countries), CALYPSO LC-MS nitrogen & COSMOS stackable GC towers, ISO 8573-1:2010 Class 1.4.1 inlet requirements, four documented shortcomings (datasheet drift, private P&L opacity, thin academic trail, distributor variance), and Hongrun's OEM/distributor clean-air roadmap.
 
+20. **[Industry Insight #20] The Chain Is the Product: How Atlas Copco Turned Compressors into a Hospital Gas Network**
+    - URL: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/
+    - Topics: Atlas Copco's medical gas business through BeaconMedaes (Beacon Holdings acquired 25 Aug 2006 — 386 employees, ~MSEK 720 2005 revenue, Charlotte NC); the medical gas chain from plant room to bedside (source, plant room, manifold, pipeline, outlet, bedside) and why the compressor is the cheapest link; the standards stack — ISO 8573-1 Class 0 certifies total oil only while ISO 7396-1, HTM 02-01, NFPA 99 and the pharmacopoeia make air medical; medical air sold on oil-injected GA-MED compressors + MED+ purification (the compressor need not be Class 0); the service moat assembled from six micro-acquisitions 2019–2023 (MGES 11, Medigas 6, Shandong Meditech 70 in Jinan, MedCore 7, FS Medical 32, W.G. Frank 8 employees); Compressor Technique FY2024 revenue MSEK 78,259, 25.2% operating margin, service 43%, ROCE 85%; Hongrun's clean-gas ladder — build the source and purification train, partner the licensed pipeline and the 2 a.m. response.
 ---
 
 ## 4 Core Industry Applications & Technical Standards Grounding (四大纵深行业标准事实)
