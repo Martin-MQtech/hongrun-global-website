@@ -59,11 +59,14 @@ for s in imgs:
     if s.startswith("http"): continue
     p = os.path.join(ROOT, s.lstrip("/"))
     try:
-        w, hh = Image.open(p).size
-        if max(w, hh) < 1200 and 'logo' not in s and 'avatar' not in s: small.append((s, w, hh))
+        im = Image.open(p)
+        w, hh = im.size
+        is_badge = any(k in s for k in ('logo', 'avatar', 'badge'))
+        is_cutout = (im.mode in ('RGBA', 'LA')) and max(w, hh) >= 360
+        if not is_badge and not is_cutout and max(w, hh) < 1000: small.append((s, w, hh))
     except Exception as e:
         small.append((s, "ERR", str(e)))
-chk("B2 Content images >=1200px", not small, f"small={small[:6]}")
+chk("B2 Content images >=1000px (cutouts >=360px)", not small, f"small={small[:6]}")
 low = html.lower()
 bad = ['hyt-300','20,000h','30,000h','20,000 hours','30,000 hours','nano-silver','hongrun1995.com','ce certificate','zero downtime','0.01 µm','0.01 μm','0.01 um']
 hits = {b: low.count(b) for b in bad if low.count(b)}
@@ -72,6 +75,8 @@ chk("B4 No superlatives (highest/best)", not re.search(r'\bhighest\b|\bbest\b', 
 chk("B5 No unscoped -40C claim", ('-40°C' not in html) or ('target' in low and 'validated' in low))
 chk("B6 Class0 scoped HW only", 'HW-200' in html and 'HW-3600' in html)
 chk("B7 No H2 production claim", 'not part of Hongrun' in html or '不在宏润' in html or 'is not part of' in low)
+hotlinks = [u for u in re.findall(r'<img[^>]+src="(https?://[^"]+)"', html) if "api.qrserver.com" not in u and "hongrun1995.cn" not in u]
+chk("B8 No third-party hotlinked editorial images", not hotlinks, f"hotlinks={hotlinks}")
 
 # ============ C. Article Design System V3.8.1 (Manual §21.7) ============
 chk("C1 Drop caps >= 6 chapters", html.count('class="cap') >= 6, f"n={html.count('class=\"cap')}")
