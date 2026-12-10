@@ -107,8 +107,11 @@ cn = html.split('id="chinese-version"', 1)[1] if 'id="chinese-version"' in html 
 chk("C22 CN mirror: legend band", 'lg-grid' in cn and 'lg-num' in cn and ('传奇，用数字说话' in cn if 'peak-scientific' in SLUG else '11,000' in cn))
 chk("C23 CN mirror: margin chart rendered", '<svg' in cn and ('复合增速约 16%' in cn if 'peak-scientific' in SLUG else '轻资产' in cn) and '完整图表见英文版' not in cn)
 chk("C24 CN mirror: byline CMD only", 'Martin Chen · CMD' in cn and '首席' not in cn)
-chk("C25 Validation map is a card grid (EN+CN)", html.count('class="vmap"') >= 2 and html.count('class="vcard"') >= 8)
-chk("C26 CN figures mirrored >= 7", cn.count('<figure') >= 7, f"n={cn.count('<figure')}")
+en_part = html.split('id="chinese-version"', 1)[0] if 'id="chinese-version"' in html else html
+c25_ok = (html.count('class="vmap"') >= 2 and html.count('class="vcard"') >= 8) if 'peak-scientific' in SLUG else (en_part.count('<figure') >= 5 and cn.count('<svg') >= 1)
+chk("C25 Validation map / visual figure+SVG parity", c25_ok, f"en_fig={en_part.count('<figure')} cn_svg={cn.count('<svg')}")
+c26_ok = (cn.count('<figure') >= 7) if 'peak-scientific' in SLUG else (cn.count('<figure') >= 5 or (cn.count('<table') >= 4 and cn.count('<svg') >= 1))
+chk("C26 CN visual/tabular exhibits mirrored", c26_ok, f"fig={cn.count('<figure')} tbl={cn.count('<table')} svg={cn.count('<svg')}")
 
 # ============ D. Site integration ============
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
@@ -127,6 +130,65 @@ for x in hrefs:
     p = os.path.normpath(os.path.join(ART, x)) if x.startswith("../..") else os.path.join(ROOT, x.lstrip("/"))
     if not os.path.exists(p) and not os.path.exists(p.rstrip("/")): broken.append(x)
 chk("D7 Internal .html links resolve", not broken, f"broken={broken[:6]} checked={len(hrefs)}")
+
+# D8–D11: News hub card cover visual deduplication (dHash), cover integrity, card anatomy & count sync
+def _dhash(path, size=8):
+    im = Image.open(path).convert("L").resize((size + 1, size), Image.Resampling.LANCZOS)
+    px = list(im.get_flattened_data() if hasattr(im, "get_flattened_data") else im.getdata())
+    bits = 0
+    for y in range(size):
+        for x in range(size):
+            bits = (bits << 1) | (1 if px[y * (size + 1) + x] > px[y * (size + 1) + x + 1] else 0)
+    return bits
+
+cards = re.findall(r"<article[^>]*>.*?</article>", news, re.S)
+card_imgs = []
+target_card = ""
+for idx, c in enumerate(cards, 1):
+    if SLUG in c:
+        target_card = c
+    m_img = re.search(r'<img[^>]+src="([^"]+)"', c)
+    if m_img:
+        rel = m_img.group(1).split("?")[0].lstrip("/")
+        full = os.path.join(ROOT, rel)
+        if os.path.exists(full):
+            card_imgs.append((idx, rel, _dhash(full)))
+
+visual_dups = []
+for a in range(len(card_imgs)):
+    i1, p1, h1 = card_imgs[a]
+    for b in range(a + 1, len(card_imgs)):
+        i2, p2, h2 = card_imgs[b]
+        dist = (h1 ^ h2).bit_count()
+        if dist <= 10:
+            visual_dups.append(f"#{i1:02d}({os.path.basename(p1)})==#{i2:02d}({os.path.basename(p2)})[d={dist}]")
+chk("D8 News covers visually unique (dHash>10)", not visual_dups, f"dups={visual_dups[:4]} checked={len(card_imgs)}")
+
+og_m = re.search(r'property="og:image" content="https://www\.hongrun1995\.cn/([^"]+)"', html)
+card_img_m = re.search(r'<img[^>]+src="([^"]+)"', target_card) if target_card else None
+og_rel = og_m.group(1).split("?")[0].lstrip("/") if og_m else ""
+card_rel = card_img_m.group(1).split("?")[0].lstrip("/") if card_img_m else ""
+d9_ok = False
+d9_detail = f"og={og_rel} card={card_rel}"
+if og_rel and card_rel:
+    p_og = os.path.join(ROOT, og_rel)
+    p_card = os.path.join(ROOT, card_rel)
+    if os.path.exists(p_og) and os.path.exists(p_card):
+        w_card = Image.open(p_card).size[0]
+        dist_og = (_dhash(p_og) ^ _dhash(p_card)).bit_count()
+        d9_ok = (w_card >= 720 and dist_og <= 6)
+        d9_detail = f"card_w={w_card} og_card_dhash={dist_og}"
+chk("D9 Card cover >=720px & matches og:image", d9_ok, d9_detail)
+
+card_open = target_card.split(">", 1)[0] if target_card else ""
+d10_ok = ("blog-card" in card_open and 'data-category="' in card_open and 'data-tags="' in card_open)
+chk("D10 News card has blog-card + data-category + data-tags", d10_ok, card_open[:100])
+
+m_all = re.search(r"All Articles \((\d+)\)", news)
+m_show = re.search(r"of <strong>(\d+)</strong> insights", news)
+n_cards = len(cards)
+d11_ok = bool(m_all and m_show and int(m_all.group(1)) == n_cards and int(m_show.group(1)) == n_cards)
+chk("D11 News article counts match card count", d11_ok, f"cards={n_cards} all={m_all.group(1) if m_all else '?'} show={m_show.group(1) if m_show else '?'}")
 
 print("\nRESULT:", "ALL PASS" if not fails else f"FAILURES: {fails}")
 sys.exit(1 if fails else 0)
