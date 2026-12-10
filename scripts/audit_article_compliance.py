@@ -6,7 +6,7 @@ Usage: python3 scripts/audit_article_compliance.py [article_dir_name]
 Every check below maps to a written manual rule. A FAIL means the article drifted
 from the manual — fix the article, never weaken the check, without a manual update.
 """
-import re, json, os, sys
+import re, json, os, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SLUG = sys.argv[1] if len(sys.argv) > 1 else "20261209-peak-scientific-laboratory-clean-air"
 ART = os.path.join(ROOT, "articles", SLUG)
@@ -119,6 +119,19 @@ c25_ok = html.count('class="exh-tab"') >= 12 and _en_exh >= 6 and _cn_exh >= 6
 chk("C25 Exhibit system mirrored EN+CN", c25_ok, f"EN={_en_exh} CN={_cn_exh}")
 c26_ok = cn.count('<figure') >= 1 and cn.count('<table') >= 4 and cn.count('<svg') >= 1
 chk("C26 CN visual exhibits mirrored", c26_ok, f"fig={cn.count('<figure')} tbl={cn.count('<table')} svg={cn.count('<svg')}")
+
+# C27 — duplicate components. A component that appears twice is a shipping defect even
+# though every presence-only check above still passes (this is how #20 shipped two
+# Sources & Method blocks with ALL PASS). Structural components must be exactly-once.
+def _txt(m): return re.sub(r"<[^>]+>", "", m.group(1)).strip()
+_h = [t for t in (_txt(m) for m in re.finditer(r"<h[2-4][^>]*>(.{0,200}?)</h[2-4]>", html, re.S)) if t]
+_dup_h = sorted(k for k, v in collections.Counter(_h).items() if v > 1)
+_tabs = [m.group(1).strip() for m in re.finditer(r'class="exh-tab">([^<]+)<', html)]
+_dup_t = sorted(k for k, v in collections.Counter(_tabs).items() if v > 1)
+_en_part2 = html.split('id="chinese-version"', 1)[0] if 'id="chinese-version"' in html else html
+_src_en, _src_cn = _en_part2.count("Sources &amp; Method"), cn.count("中文版来源与方法")
+c27_ok = not _dup_h and not _dup_t and _src_en == 1 and _src_cn == 1
+chk("C27 No duplicate components", c27_ok, f"dupH={_dup_h[:2]} dupTab={_dup_t[:2]} srcEN={_src_en} srcCN={_src_cn}")
 
 # ============ D. Site integration ============
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
