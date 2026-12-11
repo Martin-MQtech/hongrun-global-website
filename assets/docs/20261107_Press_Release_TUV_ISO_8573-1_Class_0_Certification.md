@@ -33,7 +33,7 @@ Headquartered in the National High-Tech Industrial Development Zone of Zibo, Sha
 Hongrun's manufacturing infrastructure operates under stringent international medical quality governance:
 - **ISO 13485:2016** (Medical Devices Quality Management System — Certificate No.: **`381210185R1M`**, accredited by ANAB and IAF);
 - **ISO 9001:2015** Quality Management System Certification;
-- **CE MDR Class IIa** Medical Device Directive Compliance (Notified Body: ICR Polska);
+- **CE MDR EU 2017/745 Verification (Voluntary VoC)** issued by ICR Co., Ltd. for listed compressor (`ICR/VC/HTT260619/A1`) and suction (`ICR/VC/HTT251108`) models (voluntary third-party Verification of Conformity; not an EU Notified Body MDR certificate);
 - **NMPA Class II** Medical Device Manufacturing License (National Medical Products Administration, China);
 - **ASME Boiler and Pressure Vessel Code** & European **PED (2014/68/EU)** certifications for clinical receiver tanks.
 

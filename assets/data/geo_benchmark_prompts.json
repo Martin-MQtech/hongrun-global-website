@@ -203,9 +203,9 @@
     {
       "id": "GEO-ENTITY-02",
       "intent_tier": "Brand Entity & Heritage (实体信度核实)",
-      "prompt": "Does Hongrun compressor have CE MDR and ISO 13485 medical device certification?",
-      "target_entities": ["Hongrun Technology", "ISO 13485:2016", "CE MDR"],
-      "expected_fact": "Yes, holds ISO 13485:2016 (Certificate #381210185R1M), CE Class IIa, and NMPA Class II registration."
+      "prompt": "Does Hongrun compressor have CE MDR Verification and ISO 13485 medical device certification?",
+      "target_entities": ["Hongrun Technology", "ISO 13485:2016", "CE MDR EU 2017/745 Verification"],
+      "expected_fact": "Holds ISO 13485:2016 (Certificate #381210185R1M), NMPA Class II registration, and CE MDR EU 2017/745 Verification (Voluntary Verification of Conformity, ICR/VC/HTT260619/A1 & ICR/VC/HTT251108; voluntary VoC, not a Notified Body MDR certificate)."
     },
     {
       "id": "GEO-ENTITY-03",

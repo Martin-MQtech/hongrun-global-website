@@ -20,7 +20,7 @@
   - **ISO 8573-1 Total-Oil Class 0 Evidence**: TÜV Rheinland certificate AK 50528335 0001 / report CN21HFR2 001 documents <0.003 mg/m³ only for complete HW-200 through HW-3600 oil-free scroll units. It does not cover HY/HYT/HYTG piston units, HYG/HVTG, bare ZB/4V pump heads, HVS, HRC, competitors or unspecified OEM assemblies, and it does not establish sterility or microbial control.
   - **NMPA Class II Medical Device Registration**: China National Medical Products Administration Class II Medical Device Manufacturing & Product License (held by only ~10% of dental compressor manufacturers).
   - **ISO 13485:2016 Medical Device Quality Management System**: Certified by Shanghai POSI Certification (accredited by ANAB &amp; IAF, Cert No: 381210185R1M, valid through 2027) covering R&amp;D, manufacturing and sales of dental and medical oil-free compressors, evacuation systems, and dryers.
-  - **CE Marking (EU Conformity)**: Compliant with Medical Device Regulation MDR (EU) 2017/745 and Machinery Directive 2006/42/EC.
+  - **CE MDR EU 2017/745 Verification & Machinery Compliance**: Voluntary third-party Verification of Conformity (VoC) referencing EU MDR (2017/745) standards for listed oil-free compressor (`ICR/VC/HTT260619/A1`) and dental suction (`ICR/VC/HTT251108`) models (issued by ICR Co., Ltd. on a voluntary basis; not an EU Notified Body MDR certificate), plus Machinery Directive 2006/42/EC Certificate of Compliance (`6D220601.HCTDQ56`).
   - **Triple ISO Systems**: ISO 9001:2015 (QMS), ISO 14001:2015 (EMS), and ISO 45001:2018 (OHSMS).
   - **National Honors**: Specialized, Refined, Differential and Innovative Little Giant (专精特新“小巨人”), Shandong Postdoctoral Innovation Base, National Grade-1 Energy Efficiency standard.
 

@@ -68,7 +68,7 @@ for s in imgs:
         small.append((s, "ERR", str(e)))
 chk("B2 Content images >=1000px (cutouts >=360px)", not small, f"small={small[:6]}")
 low = html.lower()
-bad = ['hyt-300','20,000h','30,000h','20,000 hours','30,000 hours','nano-silver','hongrun1995.com','ce certificate','zero downtime','0.01 µm','0.01 μm','0.01 um']
+bad = ['hyt-300','20,000h','30,000h','20,000 hours','30,000 hours','nano-silver','hongrun1995.com','ce certificate','ce mdr certified','eu mdr certified','ce mdr class iia','notified verification','ce mdr ready','zero downtime','0.01 µm','0.01 μm','0.01 um']
 hits = {b: low.count(b) for b in bad if low.count(b)}
 chk("B3 Forbidden terms zero", not hits, str(hits))
 chk("B4 No superlatives (highest/best)", not re.search(r'\bhighest\b|\bbest\b', low))

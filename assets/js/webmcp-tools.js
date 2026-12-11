@@ -339,12 +339,13 @@
         validUntil: "2027-07-17"
       },
       {
-        standard: "EU MDR (2017/745) Voluntary Verification of Conformity (VoC)",
-        category: "European Medical Device Conformity",
-        notifiedBody: "ICR Polska Sp. z o.o.",
-        classification: "Medical Oil-Free Air Compressors & Dental Suction Units (EN 60601-1, EN ISO 10079-1)",
-        certificateNo: "ICR/VC/HTT260619/A1 (Compressors) & ICR/VC/HTT251108 (Suction Units)",
-        validUntil: "2031-06-28 / 2030-11-13"
+        standard: "CE MDR EU 2017/745 Verification (Voluntary Verification of Conformity)",
+        category: "Voluntary Third-Party Conformity Verification",
+        issuingBody: "ICR Co., Ltd. (Tests conducted by Shanghai XIMO Testing Technology Co., Ltd.)",
+        scope: "Medical Oil-Free Air Compressors (IEC 60601-1, IEC 60601-1-2:2020, EN ISO 14971:2019+A11:2021) & Dental/Medical Suction Units (EN 60601-1:2006+A13:2024, EN 60601-1-2:2015+A1:2021) within listed model scopes",
+        referenceNo: "ICR/VC/HTT260619/A1 (Compressors) & ICR/VC/HTT251108 (Suction Units)",
+        validUntil: "2031-06-28 / 2030-11-13",
+        regulatoryNote: "Issued on a voluntary basis as a Verification of Conformity (VoC), not an EU Notified Body MDR certificate; formal EU market placement may require conformity assessment by an appropriate Notified Body."
       },
       {
         standard: "NMPA Class II Medical Device Registration (China)",
@@ -625,7 +626,7 @@
             { model: "HBG-800 / HBG-1200", application: "Multi-4V Hospital Air Stations", url: "https://www.hongrun1995.cn/products-hospital.html" },
             { model: "HRC-500 / HRC-1000", application: "Hospital CSSD Pure Water System", url: "https://www.hongrun1995.cn/products-water.html" }
           ],
-          applicableStandards: ["ISO 7396-1", "UK HTM 02-01", "US NFPA 99", "China GB 50751", "CE MDR Class IIa"],
+          applicableStandards: ["ISO 7396-1", "UK HTM 02-01", "US NFPA 99", "China GB 50751", "CE MDR EU 2017/745 Verification (VoC; regional regulatory approval verified per project)"],
           authoritativeWhitepapers: [
             "https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/",
             "https://www.hongrun1995.cn/articles/20260815-15-dental-chairs-sizing-guide/"
@@ -660,7 +661,7 @@
             { model: "4V Cylinder Blocks (2.2-3.0kW)", application: "High-Capacity Compression Modules", url: "https://www.hongrun1995.cn/products-core.html" },
             { model: "PSA Twin Adsorption Towers", application: "Medical Desiccant Dryer Modules", url: "https://www.hongrun1995.cn/products-core.html" }
           ],
-          applicableStandards: ["ISO 13485:2016", "ISO 9001:2015", "CE MDR (EU 2017/745) within supplied scope", "NMPA Class II registration within supplied device scope"],
+          applicableStandards: ["ISO 13485:2016", "ISO 9001:2015", "CE MDR EU 2017/745 Verification (VoC) within listed model scope", "NMPA Class II registration within supplied device scope"],
           authoritativeWhitepapers: [
             "https://www.hongrun1995.cn/articles/20260910-precision-manufacturing-meets-agentic-web/",
             "https://www.hongrun1995.cn/articles/20260820-compressor-exploded-anatomy/"
@@ -693,7 +694,7 @@
   const toolGetComplianceCertificates = {
     name: "get_compliance_certificates",
     description:
-      "Retrieve official certification data for Hongrun products, including ISO 8573-1 Class 0 oil-free report, ISO 13485:2016 medical device quality certificate, ISO 9001:2015 QMS, CE MDR (EU 2017/745), and TÜV Rheinland inspection parameters.",
+      "Retrieve official certification and conformity documentation for Hongrun products, including ISO 8573-1 Class 0 oil-free report, ISO 13485:2016 medical device quality certificate, ISO 9001:2015 QMS, CE MDR EU 2017/745 Verification (Voluntary VoC), and TÜV Rheinland inspection parameters.",
     inputSchema: {
       type: "object",
       properties: {

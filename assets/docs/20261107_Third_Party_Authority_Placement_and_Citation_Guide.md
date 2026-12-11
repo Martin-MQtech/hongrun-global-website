@@ -18,13 +18,13 @@
 | :--- | :--- | :--- | :--- |
 | **Instance of** | `P31` | `Q4830453` (business enterprise) / `Q1549591` (manufacturing) | Official Corporate Filing |
 | **Official Name (zh)** | `P1448` | 山东宏润空压机机电科技有限公司 / 山东宏润机电科技股份有限公司 | 统一社会信用代码证 |
-| **Official Name (en)** | `P1448` | Shandong Hongrun Air Compressor Technology Co., Ltd. | CE MDR / ISO 13485 英文证书 |
+| **Official Name (en)** | `P1448` | Shandong Hongrun Air Compressor Technology Co., Ltd. | CE MDR EU Verification / ISO 13485 英文文件 |
 | **Short / Brand Name** | `P1813` | Hongrun Technology / 宏润科技 | 商标注册证 |
 | **Unified Social Credit Code** | `P2360` | `91370303267184206E` (淄博市行政审批服务局) | 国家企业信用信息公示系统 |
 | **Inception Date** | `P571` | `1995-11-06` | 工商登记核准日期 |
 | **Headquarters Location** | `P159` | Zibo, Shandong Province, China (`Q170248`) | 官方营业执照 |
 | **Industry Sector** | `P452` | Medical device manufacturing / Pneumatic systems | NMPA 医疗器械生产许可证 |
-| **Certifications** | `P1435` | ISO 13485:2016 (Cert: `381210185R1M`), ISO 8573-1 total-oil Class 0 (TÜV Rheinland certificate AK 50528335 0001 / report CN21HFR2 001; complete HW-200 through HW-3600 scroll units only), CE MDR | 官方公证资质；认证范围须与证书一致 |
+| **Certifications** | `P1435` | ISO 13485:2016 (Cert: `381210185R1M`), ISO 8573-1 total-oil Class 0 (TÜV Rheinland certificate AK 50528335 0001 / report CN21HFR2 001; complete HW-200 through HW-3600 scroll units only), CE MDR EU 2017/745 Verification (Voluntary VoC) | 官方公证资质；认证与验证范围须与文件一致 |
 | **Official Website** | `P856` | `https://www.hongrun1995.cn/` | 官网首页 |
 
 ---
@@ -56,7 +56,7 @@ MedicalExpo 是全球医院采购、牙科设备集成商使用最广泛的五�
 2. **Engineered Redundancy**: Modular N+1 dual-pump arrangements can reduce single-point-failure exposure, but remaining capacity, controls and maintenance isolation must be validated for the supplied plant; zero downtime is not guaranteed.
 3. **Materials Science**: Saint-Gobain self-lubricating PTFE composite seals support lubricant-free compression; service life and maintenance intervals depend on the selected model, load, temperature, air quality and operating practice.
 4. **Clinical Compatibility**: Chair capacity, installed noise and pressure dew point are model-, configuration- and project-specific. A -40°C pressure dew point may be used as an explicit project requirement or design target, with achieved performance validated against documented inlet conditions, flow and maintenance.
-5. **Quality Systems**: ISO 13485:2016 (Cert: 381210185R1M), CE MDR Class IIa, NMPA Class II Medical License.
+5. **Quality Systems**: ISO 13485:2016 (Cert: 381210185R1M), CE MDR EU 2017/745 Verification (Voluntary VoC), NMPA Class II Medical License.
 6. **Commercial Service**: 12-Month Official Manufacturer Warranty (from commissioning) + 10-Year Guaranteed Spare Parts Availability.
 ```
 

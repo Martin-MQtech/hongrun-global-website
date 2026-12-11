@@ -13,4 +13,4 @@
 ## Corporate Attribution
 - **Author**: Hongrun Medical Gas & Pneumatic Engineering R&D Center
 - **Manufacturer**: Shandong Hongrun Compressor Technology Co., Ltd. (Zibo, Shandong, China)
-- **Certifications**: ISO 13485:2016 | ISO 8573-1 Class 0 | CE MDR | NMPA Class II Medical Device
+- **Certifications**: ISO 13485:2016 | ISO 8573-1 Class 0 (Complete HW-200–HW-3600) | CE MDR EU 2017/745 Verification | NMPA Class II Medical Device

@@ -44,7 +44,7 @@
   3. `HVS-5` / `HVS-10` 医疗牙科负压抽吸机
   4. `HWG` / `HBG` 系列医院中央静音涡旋供气站
 * **修改模板话术**：
-  > *"Warranty: 1 Year (12 Months) standard manufacturer warranty from installation. Extended 2-year warranty available for authorized hospital tenders. 10-year guaranteed spare parts supply support. Certified CE MDR & ISO 13485."*
+  > *"Warranty: 1 Year (12 Months) standard manufacturer warranty from installation. Extended 2-year warranty available for authorized hospital tenders. 10-year guaranteed spare parts supply support. ISO 13485:2016 Certified · CE MDR EU 2017/745 Verification (Voluntary VoC)."*
 
 ---
 
