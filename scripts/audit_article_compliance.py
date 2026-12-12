@@ -78,6 +78,15 @@ chk("B7 No H2 production claim", 'not part of Hongrun' in html or '不在宏润'
 hotlinks = [u for u in re.findall(r'<img[^>]+src="(https?://[^"]+)"', html) if "api.qrserver.com" not in u and "hongrun1995.cn" not in u]
 chk("B8 No third-party hotlinked editorial images", not hotlinks, f"hotlinks={hotlinks}")
 
+# B9/B10 — Manual §21.10 Terminology Standard (2026-12-12, 用户裁决: 牙科吸引→抽吸/负压吸引 返工事件)
+_cn_part = html.split('id="chinese-version"', 1)[1] if 'id="chinese-version"' in html else ""
+_bad_terms = ['牙科吸引', '吸引机房', '吸引机组', '存量基座', '设计入围', '软年', '产能头寸', '扩仓']
+_term_hits = {t: _cn_part.count(t) for t in _bad_terms if _cn_part.count(t)}
+chk("B9 CN standard terminology (no translationese)", not _term_hits, str(_term_hits))
+_untranslated = [w for w in ['staff', 'owns', 'onsite', 'duty', 'credentialing', 'summarised']
+                 if re.search(r'[^\x00-\x7f]' + w + '|' + w + r'[^\x00-\x7f]| ' + w + ' ', _cn_part)]
+chk("B10 CN no untranslated English words", not _untranslated, str(_untranslated))
+
 # ============ C. Article Design System V3.8.1 (Manual §21.7) ============
 chk("C1 Drop caps >= 6 chapters", html.count('class="cap') >= 6, f"n={html.count('class=\"cap')}")
 chk("C2 Chapter deks present", html.count('class="dek"') + html.count('class="dek ') >= 6, f"n={html.count('class=\"dek')}")
@@ -140,9 +149,9 @@ chk("D2 News card present", SLUG in news)
 chk("D3 News cards tagged (data-tags)", news.count('data-tags="') >= 18, f"n={news.count('data-tags=')}")
 chk("D4 News ?tag= filter live", 'Keyword aggregation filter' in news and 'tag-filter-status' in news)
 llms = open(os.path.join(ROOT, "llms.txt"), encoding="utf-8").read()
-chk("D5 llms.txt item", ("Industry Insight #18" if 'peak-scientific' in SLUG else "Industry Insight #19") in llms)
+chk("D5 llms.txt item", f"articles/{SLUG}/" in llms)
 llmsf = open(os.path.join(ROOT, "llms-full.txt"), encoding="utf-8").read()
-chk("D6 llms-full item", ("22b. Industry Insight #18" if 'peak-scientific' in SLUG else "22c. Industry Insight #19") in llmsf)
+chk("D6 llms-full item", f"articles/{SLUG}/" in llmsf)
 hrefs = set(re.findall(r'href="(/[^"#]+?\.html?)"', html)) | set(re.findall(r'href="(\.\./\.\./[^"#]+?\.html)"', html))
 broken = []
 for x in hrefs:
