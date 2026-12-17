@@ -1,0 +1,30 @@
+# ==============================================================================
+# Hongrun Technology (www.hongrun1995.cn) — 301 Permanent Redirects (_redirects)
+# Synchronized with .htaccess to recover GSC 404 & extensionless traffic
+# ==============================================================================
+
+# 1. GSC Verified 404 Legacy & Malformed Paths
+/privacy.html /privacy-policy.html 301
+/terms.html /warranty-policy.html 301
+/articles/20260915-global-expansion-operational-strategy/Direct /articles/20260915-global-expansion-operational-strategy/ 301
+/articles/20261021-dentech-china-2026/Direct /articles/20261021-dentech-china-2026/ 301
+/blog-compressor-exploded-anatomy.html /articles/20260820-compressor-exploded-anatomy/ 301
+/blog-suction-exploded-anatomy.html /articles/20260825-dental-suction-exploded-anatomy/ 301
+
+# 2. Extensionless Core Page Fallbacks
+/about /about.html 301
+/products /products.html 301
+/products-hy /products-hy.html 301
+/products-hvs /products-hvs.html 301
+/products-hospital /products-hospital.html 301
+/products-cleanair /products-cleanair.html 301
+/products-water /products-water.html 301
+/products-core /products-core.html 301
+/solutions /solutions.html 301
+/class0 /class0.html 301
+/news /news.html 301
+/contact /contact.html 301
+/oem-partner /oem-partner.html 301
+/warranty-policy /warranty-policy.html 301
+/privacy-policy /privacy-policy.html 301
+/hongrun-vs-durr-dental /hongrun-vs-durr-dental.html 301

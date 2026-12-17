@@ -10,6 +10,32 @@
   RewriteEngine On
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # 1b. GSC Verified 404 Legacy & Malformed Paths (Synced with _redirects)
+  RewriteRule ^privacy\.html$ /privacy-policy.html [L,R=301]
+  RewriteRule ^terms\.html$ /warranty-policy.html [L,R=301]
+  RewriteRule ^articles/20260915-global-expansion-operational-strategy/Direct/?$ /articles/20260915-global-expansion-operational-strategy/ [L,R=301]
+  RewriteRule ^articles/20261021-dentech-china-2026/Direct/?$ /articles/20261021-dentech-china-2026/ [L,R=301]
+  RewriteRule ^blog-compressor-exploded-anatomy\.html$ /articles/20260820-compressor-exploded-anatomy/ [L,R=301]
+  RewriteRule ^blog-suction-exploded-anatomy\.html$ /articles/20260825-dental-suction-exploded-anatomy/ [L,R=301]
+
+  # 1c. Extensionless Core Page Fallbacks (Synced with _redirects)
+  RewriteRule ^about/?$ /about.html [L,R=301]
+  RewriteRule ^products/?$ /products.html [L,R=301]
+  RewriteRule ^products-hy/?$ /products-hy.html [L,R=301]
+  RewriteRule ^products-hvs/?$ /products-hvs.html [L,R=301]
+  RewriteRule ^products-hospital/?$ /products-hospital.html [L,R=301]
+  RewriteRule ^products-cleanair/?$ /products-cleanair.html [L,R=301]
+  RewriteRule ^products-water/?$ /products-water.html [L,R=301]
+  RewriteRule ^products-core/?$ /products-core.html [L,R=301]
+  RewriteRule ^solutions/?$ /solutions.html [L,R=301]
+  RewriteRule ^class0/?$ /class0.html [L,R=301]
+  RewriteRule ^news/?$ /news.html [L,R=301]
+  RewriteRule ^contact/?$ /contact.html [L,R=301]
+  RewriteRule ^oem-partner/?$ /oem-partner.html [L,R=301]
+  RewriteRule ^warranty-policy/?$ /warranty-policy.html [L,R=301]
+  RewriteRule ^privacy-policy/?$ /privacy-policy.html [L,R=301]
+  RewriteRule ^hongrun-vs-durr-dental/?$ /hongrun-vs-durr-dental.html [L,R=301]
 </IfModule>
 
 # ----------------------------------------------------------------------
@@ -33,6 +59,11 @@
 
   # Cross-Site Scripting (XSS) Filter Defense for Legacy User-Agents
   Header always set X-XSS-Protection "1; mode=block"
+
+  # PDF Canonical Link Header (Synced with _headers)
+  <Files "engineering-whitepaper-hy-series.pdf">
+    Header set Link "<https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/>; rel=\"canonical\""
+  </Files>
 </IfModule>
 
 # ----------------------------------------------------------------------

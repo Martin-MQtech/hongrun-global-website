@@ -1,0 +1,18 @@
+# ==============================================================================
+# Hongrun Technology (www.hongrun1995.cn) — HTTP Response Headers (_headers)
+# PDF Canonical Link headers consolidate search equity back to HTML landing pages
+# ==============================================================================
+
+/articles/20260902-dental-air-purity-engineering-guide/engineering-whitepaper-hy-series.pdf
+  Link: <https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/>; rel="canonical"
+  X-Robots-Tag: index, follow
+
+/assets/docs/engineering-whitepaper-hy-series.pdf
+  Link: <https://www.hongrun1995.cn/articles/20260902-dental-air-purity-engineering-guide/>; rel="canonical"
+  X-Robots-Tag: index, follow
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
