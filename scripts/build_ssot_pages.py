@@ -10,6 +10,7 @@ Reads assets/data/catalog_ssot.json and generates:
 
 import html
 import json
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -58,7 +59,7 @@ COMMON_NAV_DRAWER = """<a href="#main-content" class="skip-link">Skip to main co
       </nav>
     </div>
     <div class="p-4 border-t border-slate-200 bg-slate-50 space-y-2.5">
-      <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 px-4 rounded-lg text-xs font-bold transition shadow-sm"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp: +86-13964416725</a>
+      <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 px-4 rounded-lg text-xs font-bold transition shadow-sm"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
       <a href="mailto:martinchen@hongrun1995.cn" class="w-full flex items-center justify-center gap-2 border border-slate-300 hover:bg-white text-slate-700 py-2 px-4 rounded-lg text-xs font-medium transition"><i class="fa-solid fa-envelope text-slate-400"></i> martinchen@hongrun1995.cn</a>
     </div>
   </div>
@@ -75,8 +76,8 @@ COMMON_FOOTER = """<footer class="bg-slate-900 text-slate-300 pt-16 pb-8 border-
         <p class="text-sm leading-relaxed max-w-sm text-slate-400">30+ years of precision engineering. TÜV Rheinland ISO 8573-1 total-oil Class 0, certificate AK 50528335 0001 / report CN21HFR2 001, applies only to complete HW-200 through HW-3600 oil-free scroll units; it does not cover HY/HYT/HYTG, HYG/HVTG, bare ZB/4V heads, HVS, HRC, competitors or incomplete OEM assemblies. Class 0 does not prove sterility or microbial control.</p>
         <div class="mt-4 text-xs text-slate-400 space-y-1.5 border-t border-slate-800/80 pt-3">
           <p><i class="fa-solid fa-location-dot text-brand-blue mr-1.5" aria-hidden="true"></i> National High-Tech Industrial Development Zone, Zibo, Shandong 255000, China</p>
-          <p><i class="fa-solid fa-phone text-brand-blue mr-1.5" aria-hidden="true"></i> Hotline / WhatsApp: <a href="https://wa.me/8613964416725" class="hover:text-white transition">+86-13964416725</a> &middot; Tel: +86-533-3580000</p>
-          <p><i class="fa-solid fa-envelope text-brand-blue mr-1.5" aria-hidden="true"></i> Email: <a href="mailto:info@hongrun1995.cn" class="hover:text-white transition">info@hongrun1995.cn</a></p>
+          <p><i class="fa-solid fa-phone text-brand-blue mr-1.5" aria-hidden="true"></i> Hotline / WhatsApp: <a href="https://wa.me/8613964416725" class="hover:text-white transition">WhatsApp</a> &middot; Tel: +86-533-3580000</p>
+          <p><i class="fa-solid fa-envelope text-brand-blue mr-1.5" aria-hidden="true"></i> Email: <a href="mailto:martinchen@hongrun1995.cn" class="hover:text-white transition">Email Engineering</a></p>
         </div>
       </div>
       <div>
@@ -393,6 +394,8 @@ def render_sku_html(prod: dict, by_slug: dict, scope: dict) -> str:
           <h3 class="text-base font-bold font-display uppercase tracking-wide text-brand-dark mb-3">Compare &amp; Calculate</h3>
           <p class="text-xs text-slate-600 mb-4 leading-relaxed">Verify chair demand, one-head-out reserve, and 2&times; fill-time diagnostics with our interactive engineering toolkit.</p>
           <div class="space-y-2.5">
+            <a href="https://wa.me/8613964416725?text={urllib.parse.quote('Hi Hongrun Engineering, I am evaluating ' + m['name'] + '. Please share the datasheet, voltage options, and quotation.')}" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition shadow-sm"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp This Model</a>
+            <a href="mailto:martinchen@hongrun1995.cn?subject={urllib.parse.quote('SKU Inquiry: ' + m['name'])}&amp;body={urllib.parse.quote('Hello Hongrun Engineering Team,\n\nI am evaluating: ' + m['name'] + '\nChair count / Application: \nVoltage & Frequency (50/60Hz): \nCountry: \n')}" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-brand-blue bg-sky-50 hover:bg-brand-blue hover:text-white text-brand-blue text-xs font-bold transition"><i class="fa-solid fa-envelope"></i> Email Engineering</a>
             <a href="/tools/dental-air-compressor-calculator/" class="w-full flex items-center justify-between px-4 py-2.5 rounded-lg bg-brand-blue text-white text-xs font-bold hover:bg-brand-deep transition"><span>Dental Sizing Calculator</span><i class="fa-solid fa-arrow-right"></i></a>
             <a href="/hongrun-vs-durr-dental.html" class="w-full flex items-center justify-between px-4 py-2.5 rounded-lg border border-slate-300 text-slate-700 text-xs font-bold hover:border-brand-blue hover:text-brand-blue transition"><span>Hongrun vs. Dürr Dental</span><i class="fa-solid fa-scale-balanced"></i></a>
             <a href="/api/v1/catalog.json" class="w-full flex items-center justify-between px-4 py-2.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 text-xs font-mono hover:border-brand-blue transition"><span>/api/v1/catalog.json</span><i class="fa-solid fa-code"></i></a>

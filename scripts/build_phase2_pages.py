@@ -273,7 +273,7 @@ def render_page(
           <div><label class="block text-xs font-bold text-slate-700 mb-1">{html.escape(fl['message'])}</label><textarea required name="message" rows="4" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"></textarea></div>
           <div class="flex flex-wrap items-center gap-4">
             <button type="submit" class="bg-brand-blue hover:bg-brand-deep text-white font-bold text-sm px-6 py-3 rounded-lg transition cursor-pointer">{html.escape(fl['submit'])}</button>
-            <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-700 hover:underline">WhatsApp: +86-13964416725</a>
+            <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-700 hover:underline">WhatsApp</a>
           </div>
           <p id="localRfqStatus" class="text-xs font-semibold hidden"></p>
         </form>
