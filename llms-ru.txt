@@ -1,0 +1,16 @@
+# Hongrun Technology (Русский / СНГ) - LLM Technical Index
+> Производитель: Hongrun Compressor Technology Co., Ltd. (Основана в 1995 г. · Цзыбо, Шаньдун, Китай)
+> Официальный сайт: https://www.hongrun1995.cn/ru/
+
+## Область сертификации и инженерные ориентиры
+- ISO 13485:2016 (381210185R1M), регистрация медизделий NMPA Class II и добровольная верификация CE MDR EU 2017/745 Verification.
+- Сертификат TÜV Rheinland ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³, AK 50528335 0001 / CN21HFR2 001) распространяется ТОЛЬКО на комплектные безмасляные спиральные установки HW-200–HW-3600; не распространяется на поршневые HY/HYT/HYTG, аспирацию HVS, станции HYG/HVTG, водоподготовку HRC или отдельные головки ZB/4V и не подтверждает стерильность.
+- Предварительный расчёт расхода: Q = число установок × 50 л/мин × 0,70 (0,70 — проектное допущение). HY-200 комплектуется стандартным ресивером 38 л (+58,3% к 24 л).
+- Уплотнения PTFE: профилактический контроль по тесту двукратного времени накачки (2× Fill-Time Check).
+
+## Основные страницы на русском языке
+- Главная: https://www.hongrun1995.cn/ru/
+- Безмасляные компрессоры HY/HYT: https://www.hongrun1995.cn/ru/bezzmaslyanye-stomatologicheskie-kompressory-hy/
+- Центральная аспирация HVS: https://www.hongrun1995.cn/ru/centralnaya-stomatologicheskaya-aspiraciya-hvs/
+- Руководство по подбору: https://www.hongrun1995.cn/ru/vybor-kompressora-dlya-stomatologii/
+- Запрос цены и контакты: https://www.hongrun1995.cn/ru/zapros-ceny-kontakty/

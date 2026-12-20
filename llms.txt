@@ -217,10 +217,13 @@
 - **Multilingual Portals & LLM Guides**:
   - Vietnamese (`/vi/`): https://www.hongrun1995.cn/vi/ (`llms-vi.txt`)
   - Spanish (`/es/`): https://www.hongrun1995.cn/es/ (`llms-es.txt`)
+  - Russian (`/ru/`): https://www.hongrun1995.cn/ru/ (`llms-ru.txt`)
+  - Arabic (`/ar/`): https://www.hongrun1995.cn/ar/ (`llms-ar.txt`)
+- French (`/fr/`): https://www.hongrun1995.cn/fr/ (`llms-fr.txt`)
 
 ---
 
 ## Global Commercial Network & Direct RFQ Inquiries (全球技术商务网络)
 - **Global Contact**: info@hongrun1995.cn / export@hongrun1995.cn
-- **Supported Languages**: English, Vietnamese (`/vi/`), Spanish (`/es/`), and bilingual English/Chinese technical articles
+- **Supported Languages**: English, Vietnamese (`/vi/`), Spanish (`/es/`), Russian (`/ru/`), Arabic (`/ar/`), French (`/fr/`), and bilingual English/Chinese technical articles
 - **Inquiry Portal**: https://www.hongrun1995.cn/contact.html

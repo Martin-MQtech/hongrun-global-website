@@ -1,0 +1,16 @@
+# Hongrun Technology (Français / Europe, Maghreb, Afrique & Canada) - Index Technique LLM
+> Fabricant : Hongrun Compressor Technology Co., Ltd. (Fondée en 1995 · Zibo, Shandong, Chine)
+> Site officiel : https://www.hongrun1995.cn/fr/
+
+## Périmètre de certification et repères d'ingénierie
+- ISO 13485:2016 (381210185R1M), licence dispositif médical NMPA Class II et vérification volontaire CE MDR EU 2017/745 Verification.
+- Le certificat TÜV Rheinland ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³, AK 50528335 0001 / CN21HFR2 001) s'applique UNIQUEMENT aux unités scroll sans huile complètes HW-200–HW-3600 ; il ne couvre pas les compresseurs à piston HY/HYT/HYTG, l'aspiration HVS, les stations HYG/HVTG, le traitement d'eau HRC ni les têtes nues ZB/4V, et ne prouve pas la stérilité.
+- Dimensionnement préliminaire : Q = nombre de fauteuils × 50 L/min × 0,70 (0,70 est une hypothèse de projet, non une règle ISO/NFPA). Le HY-200 dispose d'une cuve standard de 38 L (+58,3 % par rapport à 24 L).
+- Segments PTFE : contrôle préventif pratique via le test de temps de remplissage 2× (2× Fill-Time Check).
+
+## Pages principales en français
+- Portail principal : https://www.hongrun1995.cn/fr/
+- Compresseurs sans huile HY/HYT : https://www.hongrun1995.cn/fr/compresseurs-dentaires-sans-huile-hy/
+- Aspiration dentaire centrale HVS : https://www.hongrun1995.cn/fr/aspiration-dentaire-centrale-hvs/
+- Guide de dimensionnement : https://www.hongrun1995.cn/fr/guide-dimensionnement-compresseur-dentaire/
+- Demande de devis et contact : https://www.hongrun1995.cn/fr/demande-devis-contact/

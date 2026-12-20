@@ -1,0 +1,16 @@
+# Hongrun Technology (العربية / الشرق الأوسط وشمال أفريقيا) - LLM Technical Index
+> المصنع: Hongrun Compressor Technology Co., Ltd. (تأسست عام 1995 · زيبو، شاندونغ، الصين)
+> الموقع الرسمي: https://www.hongrun1995.cn/ar/
+
+## نطاق الشهادات والمعايير الهندسية
+- نظام إدارة الجودة ISO 13485:2016 (381210185R1M)، وترخيص الأجهزة الطبية NMPA Class II، والتحقق الطوعي CE MDR EU 2017/745 Verification.
+- شهادة TÜV Rheinland ISO 8573-1 Total-Oil Class 0 (<0.003 mg/m³، AK 50528335 0001 / CN21HFR2 001) تنطبق حصراً على وحدات الضواغط اللولبية الكاملة HW-200 إلى HW-3600؛ ولا تشمل ضواغط المكبس HY/HYT/HYTG أو الشفط HVS أو محطات HYG/HVTG أو أنظمة المياه HRC أو الرؤوس المنفردة ZB/4V، ولا تثبت التعقيم.
+- التقدير المبدئي للتدفق: Q = عدد الكراسي × 50 لتر/دقيقة × 0.70 (معامل 0.70 افتراض تخطيطي للمشروع). يأتي HY-200 بخزان قياسي 38 لتر (+58.3% مقابل 24 لتر).
+- أختام PTFE: الفحص الوقائي عبر اختبار مضاعفة زمن التعبئة (2× Fill-Time Check).
+
+## الصفحات الرئيسية باللغة العربية
+- الرئيسية: https://www.hongrun1995.cn/ar/
+- ضواغط الهواء الطبية HY/HYT: https://www.hongrun1995.cn/ar/dawaghit-alhawa-altibbiya-hy/
+- أنظمة الشفط المركزي HVS: https://www.hongrun1995.cn/ar/shafat-al-asnan-almarkazi-hvs/
+- دليل اختيار ضاغط الأسنان: https://www.hongrun1995.cn/ar/dalil-ikhtiyar-daghit-asnan/
+- طلب عرض سعر والتواصل: https://www.hongrun1995.cn/ar/talab-ard-siar-tawasul/

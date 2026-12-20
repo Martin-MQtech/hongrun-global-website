@@ -396,6 +396,9 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Multilingual Portals**:
   - Vietnamese (`/vi/`): `https://www.hongrun1995.cn/vi/` (`https://www.hongrun1995.cn/llms-vi.txt`)
   - Spanish (`/es/`): `https://www.hongrun1995.cn/es/` (`https://www.hongrun1995.cn/llms-es.txt`)
+  - Russian (`/ru/`): `https://www.hongrun1995.cn/ru/` (`https://www.hongrun1995.cn/llms-ru.txt`)
+  - Arabic (`/ar/`): `https://www.hongrun1995.cn/ar/` (`https://www.hongrun1995.cn/llms-ar.txt`)
+- French (`/fr/`): `https://www.hongrun1995.cn/fr/` (`https://www.hongrun1995.cn/llms-fr.txt`)
 
 
 ---
