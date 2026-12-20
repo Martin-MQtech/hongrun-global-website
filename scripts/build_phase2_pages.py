@@ -11,6 +11,7 @@ Generates from assets/data/phase2_content_ssot.json:
 
 import html
 import json
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -385,8 +386,10 @@ def render_page(
           <p class="text-blue-100 text-sm mt-1 max-w-2xl">{html.escape(u['cta_sub'])}</p>
         </div>
         <div class="flex flex-wrap gap-3 shrink-0">
-          <a href="{'/vi/bao-gia-lien-he/' if lang == 'vi' else ('/es/contacto-cotizacion/' if lang == 'es' else '/contact.html')}" class="bg-gradient-to-r from-brand-accent to-brand-gold text-white px-6 py-3 rounded-md font-bold text-sm shadow-lg">{html.escape(u['cta_btn'])} &rarr;</a>
-          <a href="/tools/dental-air-compressor-calculator/" class="border border-white/40 text-white hover:bg-white/10 px-5 py-3 rounded-md font-semibold text-sm">{html.escape(u['calc_btn'])}</a>
+          <a href="https://wa.me/8613964416725?text={urllib.parse.quote('Hello Hongrun Engineering, I am inquiring regarding: ' + h1)}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-3 rounded-md font-bold text-sm shadow-lg inline-flex items-center gap-2 transition"><i class="fa-brands fa-whatsapp text-base"></i> WhatsApp</a>
+          <a href="mailto:martinchen@hongrun1995.cn?subject={urllib.parse.quote('Inquiry: ' + h1)}&amp;body={urllib.parse.quote('Hello Hongrun Engineering Team,\n\nI am writing regarding: ' + h1 + '\nChair count / Application: \nVoltage & Frequency (50/60Hz): \nCountry: \n')}" class="bg-white text-brand-deep hover:bg-sky-50 px-5 py-3 rounded-md font-bold text-sm shadow-lg inline-flex items-center gap-2 transition"><i class="fa-solid fa-envelope"></i> Email Engineering</a>
+          <a href="{'/vi/bao-gia-lien-he/' if lang == 'vi' else ('/es/contacto-cotizacion/' if lang == 'es' else '/contact.html')}" class="bg-gradient-to-r from-brand-accent to-brand-gold text-white px-5 py-3 rounded-md font-bold text-sm shadow-lg">{html.escape(u['cta_btn'])} &rarr;</a>
+          <a href="/tools/dental-air-compressor-calculator/" class="border border-white/40 text-white hover:bg-white/10 px-4 py-3 rounded-md font-semibold text-sm">{html.escape(u['calc_btn'])}</a>
         </div>
       </div>
     </div>
