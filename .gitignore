@@ -10,3 +10,8 @@ __pycache__/
 !*_web.mp4
 !assets/videos/*.mp4
 .DS_Store
+
+# 内部执行手册与 SOP（严禁入仓或随 GitHub Pages 公开部署）
+20260810-项目执行手册-*.md
+PROJECT_MASTER_MANUAL.md
+OMNICHANNEL_SEO_GEO_AEO_SYNDICATION_SOP.md

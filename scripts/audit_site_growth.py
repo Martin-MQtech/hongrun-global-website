@@ -175,10 +175,10 @@ def main():
         "https://www.crunchbase.com/organization/shandong-hongrun-compressor-technology-co-ltd",
         "https://www.trustpilot.com/review/hongrun1995.cn",
         "https://hrmedaircom.substack.com/",
-        "https://github.com/Martin-MQtech/hongrun-global-website",
     ):
         assert anchor in idx_txt, f"Missing sameAs entity in index.html: {anchor}"
     assert "Q141713651" not in idx_txt, "Dead Wikidata entity Q141713651 must not appear in index.html"
+    assert "github.com/Martin-MQtech/hongrun-global-website" not in idx_txt, "Public repo URL must not be advertised in index.html sameAs"
 
     # 8. Verify inbound link thresholds on BOFU pages
     durr_in = inbound["https://www.hongrun1995.cn/hongrun-vs-durr-dental.html"]
