@@ -5,11 +5,12 @@
 ## 目录结构导航
 
 - `README.md`: 本文件，项目概览与快捷导航。
-- `AGENT_EXECUTION_HANDBOOK.md`: **AI Agent 专属自动化握手与部署 SOP 手册**（新的 AI 任务启动时，请优先读取此文件）。
-- `src/`: 网站源代码（HTML/CSS/JS/图片资源/博客内容）。
+- 仓库根目录直接承载静态站点文件（HTML/CSS/JS/图片/文章，GitHub Pages `legacy` 模式从 `main` 分支根目录构建；无 `src/` 子目录）。
+- 现行最高执行手册：`20260810-项目执行手册-宏润国际官网-V4.0.md`（⚠️ 含内部信息，待按 Martin 拍板迁出公开仓库）。
 
-## GitHub 关联信息
+## GitHub 与部署信息（2026-12-20 实测校正）
 
 - **远程仓库地址**: `https://github.com/Martin-MQtech/hongrun-global-website`
-- **项目可见性**: Private (私有仓库)
-- **部署模式**: GitHub Source → Cloudflare Pages (免费 CDN 全球加速) → 宏润科技独立国际域名
+- **项目可见性**: **Public（公开仓库）** — `_headers` / `_redirects` / `.htaccess` 在 GitHub Pages 下**不生效**，响应头与缓存规则均在 Cloudflare 控制台配置。
+- **部署模式**: GitHub Pages (`main` 分支根目录, `legacy` build) → Cloudflare 代理（Transform Rule + HTML Edge Cache + Web Analytics）→ `https://www.hongrun1995.cn/`
+- **注意**：本目录为唯一活跃官网仓库；`20260820 HONGRUN TECH/20260628 国际网站文件备份/hrtech/` 仅为备份镜像。

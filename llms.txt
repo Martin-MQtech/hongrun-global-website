@@ -206,6 +206,8 @@
   - HVS-15: https://www.hongrun1995.cn/products/hvs-15/ (`index.md`)
   - HVS-25: https://www.hongrun1995.cn/products/hvs-25/ (`index.md`)
   - HVS-30: https://www.hongrun1995.cn/products/hvs-30/ (`index.md`)
+- **Flagship Architecture & Technical Portals**:
+  - ISO 8573-1 Class 0 2.5D Architecture (complete HW-200–HW-3600 scroll units only): https://www.hongrun1995.cn/class0.html
 - **Comparison Hub, Standards & Troubleshooting (+ `.md` Mirrors)**:
   - Comparisons Hub: https://www.hongrun1995.cn/compare/ (Cattani, EKOM, Air Techniques, Greeloy, Atlas Copco Medical, Midmark, Dürr Dental)
   - ISO 8573-1 Class 0 Audit Guide: https://www.hongrun1995.cn/standards/iso-8573-1-class-0-medical-air/

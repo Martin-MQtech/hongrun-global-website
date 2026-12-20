@@ -69,6 +69,7 @@ def main():
             "products-hy.html",
             "products-hvs.html",
             "solutions.html",
+            "class0.html",
             "news.html",
             "hongrun-vs-durr-dental.html",
             "tools/dental-air-compressor-calculator/index.html",
@@ -82,6 +83,10 @@ def main():
     )
 
     forbidden_terms = ("hyt-300", "20,000h", "30,000h", "20,000 hours", "30,000 hours", "nano-silver", "zero downtime", "hongrun1995.com")
+    forbidden_regexes = (
+        re.compile(r"\b(?:8,000|10,000|15,000|20,000|30,000)\s*[-–]\s*(?:12,000|15,000|20,000|30,000)\s*h(?:ours)?\b", re.I),
+        re.compile(r"\b100%\s*continuous\b", re.I),
+    )
 
     for url, p in html_urls.items():
         rel = p.relative_to(ROOT).as_posix()
@@ -123,6 +128,11 @@ def main():
                 haystack = low_clean if term == "zero downtime" else low
                 if term in haystack:
                     compliance_violations.append((rel, term))
+            for rx in forbidden_regexes:
+                haystack_rx = low.replace("100% continuous peak reserve", "")
+                m_rx = rx.search(haystack_rx)
+                if m_rx:
+                    compliance_violations.append((rel, f"regex:{m_rx.group(0)}"))
 
         # 6. Internal link & image asset checks
         for hm in re.finditer(r'href=["\']([^"\'#?]+)(?:[?#][^"\']*)?["\']', txt):
@@ -161,7 +171,6 @@ def main():
     # 7. Verify index.html sameAs graph
     idx_txt = (ROOT / "index.html").read_text(encoding="utf-8")
     for anchor in (
-        "https://www.wikidata.org/wiki/Q141713651",
         "https://zenodo.org/communities/hongrun-medical/",
         "https://www.crunchbase.com/organization/shandong-hongrun-compressor-technology-co-ltd",
         "https://www.trustpilot.com/review/hongrun1995.cn",
@@ -169,6 +178,7 @@ def main():
         "https://github.com/Martin-MQtech/hongrun-global-website",
     ):
         assert anchor in idx_txt, f"Missing sameAs entity in index.html: {anchor}"
+    assert "Q141713651" not in idx_txt, "Dead Wikidata entity Q141713651 must not appear in index.html"
 
     # 8. Verify inbound link thresholds on BOFU pages
     durr_in = inbound["https://www.hongrun1995.cn/hongrun-vs-durr-dental.html"]
