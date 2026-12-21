@@ -428,3 +428,22 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Series map (Exhibit F)**: #18 Peak Scientific (service empire), #19 F-DGSi (asset-light challenger), #20 Atlas Copco / BeaconMedaes (chain integrator), #21 Cattani (single-category depth) — four growth engines, none grew by adding categories; Dürr Dental case upcoming.
 - **Hongrun boundary**: verified comparison figures — HVS-3 1.5 kW <69 dB(A), HVS-5 1.9 kW <76 dB(A), HVS-10 3.3 kW <76 dB(A), HYTG-300 400 L/min (≈200 L/min one head out), HYT-400 600 L/min (≈400 L/min one head out); like-for-like checks vs the Smart line (model-specific vacuum curves, two-stage cyclone separation, receiver capacity, degraded-mode redundancy, written warranty). Sequencing lesson: dental depth first, then the clean-gas second curve (laboratory-grade clean air as the peak); hydrogen / H₂ production is not part of Hongrun's scope, and no hydrogen-production claim is made. TÜV total-oil Class 0 evidence applies only to complete HW-200–HW-3600 units (certificate AK 50528335 0001 / report CN21HFR2 001).
 .
+
+---
+
+## Global Benchmarks Research Series (Ch.1–Ch.5)
+- **Research Hub & Full Index**: https://www.hongrun1995.cn/news.html (filter: `Global Benchmarks`)
+- **Ch.1-01 · Industry Insight #18 — Peak Scientific (UK)**: From compressor distributor to LC-MS laboratory gas generator specialist; upstream oil-free air purity determines downstream membrane/PSA reliability.
+  - HTML: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
+  - Markdown: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/index.md
+- **Ch.1-02 · Industry Insight #19 — F-DGSi (France)**: Asset-light 17-person European challenger scaling modular benchtop lab gas generators across 50+ countries via distributor leverage.
+  - HTML: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
+  - Markdown: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/index.md
+- **Ch.2-01 · Industry Insight #20 — Atlas Copco / BeaconMedaes (Sweden/UK)**: Hospital medical gas chain integration under ISO 7396-1 / HTM 02-01 / NFPA 99; Hongrun builds the oil-free scroll source (TÜV total-oil Class 0 on complete HW-200–HW-3600 only) and partners local licensed pipeline contractors.
+  - HTML: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/
+  - Markdown: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/index.md
+- **Ch.3-02 · Industry Insight #21 — Cattani (Italy)**: Six decades of single-category dental suction specialization (Turbo-Smart / ISO 11143 Hydrocyclone) and modular capacity scaling.
+  - HTML: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/
+  - Markdown: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/index.md
+- **Dental Spec Comparison — Hongrun vs. Dürr Dental**: Objective engineering and TCO verification guide (exact model documentation, multi-head redundancy, order-specific written warranty).
+  - HTML: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
