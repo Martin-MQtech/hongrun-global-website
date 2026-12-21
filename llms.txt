@@ -121,19 +121,23 @@
 17. **[Team Dynamics Whitepaper #17] One Team, Many Markets: Inside Hongrun’s Marketing × Engineering Global Market Sync**
     - URL: https://www.hongrun1995.cn/articles/20261128-sales-engineering-global-market-sync/
     - Topics: Institutionalized cross-functional market reviews at Zibo HQ, regional regulatory learning, partner-first international growth, engineering-backed certified evidence (TÜV total-oil Class 0 for complete HW-200–HW-3600 scroll units, ISO 13485:2016, NMPA Class II), bilingual digital portal with WebMCP/llms.txt AI-ready layer, and the natively self-hosted 49-second official vertical session film (English narration, bilingual subtitle tracks, corporate-tech BGM; zero-login on-page playback).
-18. **[Industry Insight #18] Peak Scientific’s 1997 Pivot: Lessons for Laboratory Clean Air**
+18. **[Global Benchmarks · Laboratory Clean Air] Peak Scientific’s 1997 Pivot: Lessons for Laboratory Clean Air**
     - URL: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
     - Topics: Peak Scientific’s move from air-compressor distribution (Linwood, 1992) to laboratory gas generation (1997, NM30LA), >700 employees / 20 overseas offices / >100,000 generators and Peak Protected services; why LC-MS/GC-MS laboratories redefine oil-free air value (verified purity, continuity, lifecycle cost); the shared oil-free compression + drying + filtration core behind membrane/PSA nitrogen and zero-air systems; Hongrun’s two-track path — deepening dental/medical clean air (TÜV total-oil Class 0 for complete HW-200–HW-3600 only, ISO 13485:2016, NMPA Class II) while extending toward laboratory HYG/HVTG clean air and OEM/ODM cooperation with analytical instrument manufacturers and gas integrators.
-19. **[Industry Insight #19] The 17-Person French Challenger: How F-DGSi Built an 11,000-Unit Global Footprint**
+19. **[Global Benchmarks · Laboratory Gas] The 17-Person French Challenger: How F-DGSi Built an 11,000-Unit Global Footprint**
     - URL: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
     - Topics: F-DGSi (SAS F-DGSi & IGSM, Lieusaint, France) asset-light distributor model (~17 core staff, 3,300 m² HQ, 11,000+ units across 50+ countries), CALYPSO LC-MS nitrogen & COSMOS stackable GC towers, ISO 8573-1:2010 Class 1.4.1 inlet requirements, four documented shortcomings (datasheet drift, private P&L opacity, thin academic trail, distributor variance), and Hongrun's OEM/distributor clean-air roadmap.
 
-20. **[Industry Insight #20] The Chain Is the Product: How Atlas Copco Turned Compressors into a Hospital Gas Network**
+20. **[Global Benchmarks · Hospital Medical Air] The Chain Is the Product: How Atlas Copco Turned Compressors into a Hospital Gas Network**
     - URL: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/
     - Topics: Atlas Copco's medical gas business through BeaconMedaes (Beacon Holdings acquired 25 Aug 2006 — 386 employees, ~MSEK 720 2005 revenue, Charlotte NC); the medical gas chain from plant room to bedside (source, plant room, manifold, pipeline, outlet, bedside) and why the compressor is the cheapest link; the standards stack — ISO 8573-1 Class 0 certifies total oil only while ISO 7396-1, HTM 02-01, NFPA 99 and the pharmacopoeia make air medical; medical air sold on oil-injected GA-MED compressors + MED+ purification (the compressor need not be Class 0); the service moat assembled from six micro-acquisitions 2019–2023 (MGES 11, Medigas 6, Shandong Meditech 70 in Jinan, MedCore 7, FS Medical 32, W.G. Frank 8 employees); Compressor Technique FY2024 revenue MSEK 78,259, 25.2% operating margin, service 43%, ROCE 85%; Hongrun's clean-gas ladder — build the source and purification train, partner the licensed pipeline and the 2 a.m. response.
-21. **[Industry Insight #21] The Machine That Grows: Cattani's Single-Category Dental Play**
+21. **[Global Benchmarks · Dental Suction Systems] The Machine That Grows: Cattani's Single-Category Dental Play**
     - URL: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/
-    - Topics: Cattani S.p.A. (Montecchio Maggiore, Italy) — dental air and suction only since 1967 (founded Parma, S.p.A. since 1981, NASA Cattani-ESAM supplier 2005 SMART suction, 2022 Turbo SMART HP); one Smart platform in four sizes (Micro 1–2 chairs 1.12 kW 64 dB(A) 900 L/min; Turbo ≤4 chairs 73.7 dB(A) HP to 8; Multi T3/T4/T5 12/16/20 chairs; Maxi 15 chairs per unit up to 60 parallel 11.8 kW 5000 L/min 77 dB(A)); Hydrocyclone amalgam separator with four independent TÜV test reports (RWTÜV 2974/04, 2972/04, 2973/04; TÜV NORD 12799411532) and company-reported >98% retention vs ISO 11143; embedded OEM + distributor channel in 60+ countries, 70% exported; warranty 7 years parts and labour on compressors, 3 years on suction; single-entity revenue €44.2m (2022) → €40.0m (2024), −9.5% — the single-category ceiling; the series map of four published benchmark cases (#18 Peak, #19 F-DGSi, #20 Atlas Copco/BeaconMedaes, #22 Cattani) and Hongrun's sequencing lesson — dental depth first, then the clean-gas second curve (HVS-3/5/10, HYTG-300, HYT-400 verified figures; hydrogen/H₂ production is not part of Hongrun's scope).
+    - Topics: Cattani S.p.A. (Montecchio Maggiore, Italy) — dental air and suction only since 1967 (founded Parma, S.p.A. since 1981, NASA Cattani-ESAM supplier 2005 SMART suction, 2022 Turbo SMART HP); one Smart platform in four sizes (Micro 1–2 chairs 1.12 kW 64 dB(A) 900 L/min; Turbo ≤4 chairs 73.7 dB(A) HP to 8; Multi T3/T4/T5 12/16/20 chairs; Maxi 15 chairs per unit up to 60 parallel 11.8 kW 5000 L/min 77 dB(A)); Hydrocyclone amalgam separator with four independent TÜV test reports (RWTÜV 2974/04, 2972/04, 2973/04; TÜV NORD 12799411532) and company-reported >98% retention vs ISO 11143; embedded OEM + distributor channel in 60+ countries, 70% exported; warranty 7 years parts and labour on compressors, 3 years on suction; single-entity revenue €44.2m (2022) → €40.0m (2024), −9.5% — the single-category ceiling; the series map of four published benchmark cases (Peak Scientific, F-DGSi, Atlas Copco/BeaconMedaes, Cattani) and Hongrun's sequencing lesson — dental depth first, then the clean-gas second curve (HVS-3/5/10, HYTG-300, HYT-400 verified figures; hydrogen/H₂ production is not part of Hongrun's scope).
+22. **[Global Benchmarks · Dental Air Ecosystem] The Clinic Air Room as an Ecosystem: Dürr Dental's System Play**
+    - URL: https://www.hongrun1995.cn/articles/20261221-durr-dental-clinic-air-ecosystem/
+    - Markdown: https://www.hongrun1995.cn/articles/20261221-durr-dental-clinic-air-ecosystem/index.md
+    - Topics: Dürr Dental SE (Bietigheim-Bissingen, Germany; founded Nov 1, 1941 by Karl & Wilhelm Dürr; CEO Martin Dürrstein; >€374M 2024 company-reported turnover, ~1,350 employees, 174 countries) — four-pillar clinic utility ecosystem spanning Tornado / Silver Airline / Power Tower / CAD-CAM oil-free compressors (membrane drying, ISO 22052, ISO 8573-1 [2:4:0], ULPA U16 EN 1822-1), Tyscor V/VS radial suction (up to 75% lower energy per Fraunhofer measurement cited by company), Orotol / System Hygiene consumables, and VistaSoft Monitor cloud IoT; paired with Cattani (Dental Suction Systems) as the dental plant-room twin pillars; Hongrun's open, non-proprietary alternative (HW-200–HW-3600 TÜV total-oil Class 0 scope only; HYTG-300 / HYT-400 / HVS-3/5/10 verified figures; hydrogen/H₂ production is not part of Hongrun's scope).
 ---
 
 ## 4 Core Industry Applications & Technical Standards Grounding (四大纵深行业标准事实)
@@ -222,18 +226,21 @@
 - French (`/fr/`): https://www.hongrun1995.cn/fr/ (`llms-fr.txt`)
 
 
-## Global Benchmarks Research Series (Ch.1–Ch.5)
+## Global Benchmarks Research Series
 - **Research Hub & Full Index**: https://www.hongrun1995.cn/news.html (filter: `Global Benchmarks`)
-- **Ch.1-01 · Industry Insight #18 — Peak Scientific (UK)**: From compressor distributor to LC-MS laboratory gas generator specialist; upstream oil-free air purity determines downstream membrane/PSA reliability.
+- **Laboratory Clean Air · Peak Scientific (UK)**: From compressor distributor to LC-MS laboratory gas generator specialist; upstream oil-free air purity determines downstream membrane/PSA reliability.
   - HTML: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
   - Markdown: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/index.md
-- **Ch.1-02 · Industry Insight #19 — F-DGSi (France)**: Asset-light 17-person European challenger scaling modular benchtop lab gas generators across 50+ countries via distributor leverage.
+- **Laboratory Gas · F-DGSi (France)**: Asset-light 17-person European challenger scaling modular benchtop lab gas generators across 50+ countries via distributor leverage.
   - HTML: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
   - Markdown: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/index.md
-- **Ch.2-01 · Industry Insight #20 — Atlas Copco / BeaconMedaes (Sweden/UK)**: Hospital medical gas chain integration under ISO 7396-1 / HTM 02-01 / NFPA 99; Hongrun builds the oil-free scroll source (TÜV total-oil Class 0 on complete HW-200–HW-3600 only) and partners local licensed pipeline contractors.
+- **Hospital Medical Air · Atlas Copco / BeaconMedaes (Sweden/UK)**: Hospital medical gas chain integration under ISO 7396-1 / HTM 02-01 / NFPA 99; Hongrun builds the oil-free scroll source (TÜV total-oil Class 0 on complete HW-200–HW-3600 only) and partners local licensed pipeline contractors.
   - HTML: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/
   - Markdown: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/index.md
-- **Ch.3-02 · Industry Insight #21 — Cattani (Italy)**: Six decades of single-category dental suction specialization (Turbo-Smart / ISO 11143 Hydrocyclone) and modular capacity scaling.
+- **Dental Air Ecosystem · Dürr Dental (Germany)**: Four-pillar dental clinic air-room ecosystem (Tornado/Silver Airline/CAD-CAM ISO 22052 compressors, ULPA U16 filtration, Tyscor radial suction, Orotol hygiene, and VistaSoft Monitor IoT) vs. Hongrun's open multi-head oil-free architecture.
+  - HTML: https://www.hongrun1995.cn/articles/20261221-durr-dental-clinic-air-ecosystem/
+  - Markdown: https://www.hongrun1995.cn/articles/20261221-durr-dental-clinic-air-ecosystem/index.md
+- **Dental Suction Systems · Cattani (Italy)**: Six decades of single-category dental suction specialization (Turbo-Smart / ISO 11143 Hydrocyclone) and modular capacity scaling.
   - HTML: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/
   - Markdown: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/index.md
 - **Dental Spec Comparison — Hongrun vs. Dürr Dental**: Objective engineering and TCO verification guide (exact model documentation, multi-head redundancy, order-specific written warranty).

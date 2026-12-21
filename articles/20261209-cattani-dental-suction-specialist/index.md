@@ -1,7 +1,7 @@
-# Industry Insight #21 (Ch.3-02): Cattani — Global Benchmarks Case Study
+# Global Benchmarks · Dental Suction Systems: Cattani Case Study
 
 - **Canonical HTML Edition (Bilingual EN/ZH)**: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/
-- **Series**: Hongrun Global Benchmarks Research Series (`Ch.3-02`)
+- **Series**: Global Benchmarks · Dental Suction Systems
 - **Publisher**: Hongrun Compressor Technology Co., Ltd. (https://www.hongrun1995.cn/)
 - **Updated**: 2026-12-21
 
@@ -31,8 +31,8 @@ Case study of Italy's Cattani S.p.A. (founded 1967), analyzing its modular Smart
 - [1–16 Chair Dental Sizing Calculator](https://www.hongrun1995.cn/tools/dental-air-compressor-calculator/)
 - [Hongrun vs. Cattani Comparison](https://www.hongrun1995.cn/compare/hongrun-vs-cattani/)
 - [Hongrun vs. Dürr Dental Comparison](https://www.hongrun1995.cn/hongrun-vs-durr-dental.html)
-- [Ch.1-01 · Peak Scientific (#18)](https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/)
-- [Ch.2-01 · Atlas Copco Medical (#20)](https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/)
+- [Laboratory Clean Air · Peak Scientific](https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/)
+- [Hospital Medical Air · Atlas Copco Medical](https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/)
 
 ## Technical Compliance Scope (§28 / §29)
 - TÜV Rheinland ISO 8573-1 total-oil Class 0 certification (`AK 50528335 0001` / `CN21HFR2 001`, `<0.003 mg/m³`) applies exclusively to complete `HW-200` through `HW-3600` oil-free scroll units. It does not apply to HY/HYT/HYTG piston models, HYG/HVTG, bare ZB/4V heads, HVS, HRC, competitors, or incomplete OEM assemblies.

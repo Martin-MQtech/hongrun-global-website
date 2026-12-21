@@ -1,7 +1,7 @@
-# Industry Insight #18 (Ch.1-01): Peak Scientific — Global Benchmarks Case Study
+# Global Benchmarks · Laboratory Clean Air: Peak Scientific Case Study
 
 - **Canonical HTML Edition (Bilingual EN/ZH)**: https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/
-- **Series**: Hongrun Global Benchmarks Research Series (`Ch.1-01`)
+- **Series**: Global Benchmarks · Laboratory Clean Air
 - **Publisher**: Hongrun Compressor Technology Co., Ltd. (https://www.hongrun1995.cn/)
 - **Updated**: 2026-12-21
 
@@ -28,8 +28,8 @@ Case study of Peak Scientific's 1997 pivot from compressor distribution to dedic
 - **What is Hongrun's verified Class 0 scope?** Complete HW-200 through HW-3600 oil-free scroll units hold TÜV ISO 8573-1 total-oil Class 0 verification (<0.003 mg/m³); it does not extend to HY/HYT/HYTG piston models or incomplete OEM assemblies.
 
 ## Related Benchmarks & Engineering Tools
-- [Ch.1-02 · F-DGSi Case Study (#19)](https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/)
-- [Ch.2-01 · Atlas Copco Medical Gas (#20)](https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/)
+- [Laboratory Gas · F-DGSi Case Study](https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/)
+- [Hospital Medical Air · Atlas Copco Medical Gas](https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/)
 - [ISO 8573-1 Class 0 Scroll Architecture](https://www.hongrun1995.cn/class0.html)
 
 ## Technical Compliance Scope (§28 / §29)

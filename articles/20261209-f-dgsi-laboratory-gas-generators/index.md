@@ -1,7 +1,7 @@
-# Industry Insight #19 (Ch.1-02): F-DGSi — Global Benchmarks Case Study
+# Global Benchmarks · Laboratory Gas: F-DGSi Case Study
 
 - **Canonical HTML Edition (Bilingual EN/ZH)**: https://www.hongrun1995.cn/articles/20261209-f-dgsi-laboratory-gas-generators/
-- **Series**: Hongrun Global Benchmarks Research Series (`Ch.1-02`)
+- **Series**: Global Benchmarks · Laboratory Gas
 - **Publisher**: Hongrun Compressor Technology Co., Ltd. (https://www.hongrun1995.cn/)
 - **Updated**: 2026-12-21
 
@@ -28,9 +28,9 @@ Case study of France's F-DGSi (~17-person core team, 11,000+ installed units acr
 - **How can distributors partner with Hongrun for lab clean air?** Distributors and OEMs can pair Hongrun's ISO 13485 manufacturing base and TÜV Class 0 complete HW-200–HW-3600 scroll units with local installation and service.
 
 ## Related Benchmarks & Engineering Tools
-- [Ch.1-01 · Peak Scientific Case Study (#18)](https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/)
-- [Ch.2-01 · Atlas Copco Medical Gas (#20)](https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/)
-- [Ch.3-02 · Cattani Dental Suction (#21)](https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/)
+- [Laboratory Clean Air · Peak Scientific Case Study](https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/)
+- [Hospital Medical Air · Atlas Copco Medical Gas](https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/)
+- [Dental Suction Systems · Cattani Dental Suction](https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/)
 - [ISO 8573-1 Class 0 Scroll Architecture](https://www.hongrun1995.cn/class0.html)
 
 ## Technical Compliance Scope (§28 / §29)

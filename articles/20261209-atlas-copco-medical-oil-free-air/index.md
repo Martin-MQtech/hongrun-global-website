@@ -1,7 +1,7 @@
-# Industry Insight #20 (Ch.2-01): Atlas Copco / BeaconMedaes — Global Benchmarks Case Study
+# Global Benchmarks · Hospital Medical Air: Atlas Copco / BeaconMedaes Case Study
 
 - **Canonical HTML Edition (Bilingual EN/ZH)**: https://www.hongrun1995.cn/articles/20261209-atlas-copco-medical-oil-free-air/
-- **Series**: Hongrun Global Benchmarks Research Series (`Ch.2-01`)
+- **Series**: Global Benchmarks · Hospital Medical Air
 - **Publisher**: Hongrun Compressor Technology Co., Ltd. (https://www.hongrun1995.cn/)
 - **Updated**: 2026-12-21
 
@@ -30,8 +30,8 @@ Case study of Atlas Copco and BeaconMedaes in hospital medical gas pipeline syst
 ## Related Benchmarks & Engineering Tools
 - [Hongrun vs. Atlas Copco Medical Comparison](https://www.hongrun1995.cn/compare/hongrun-vs-atlas-copco-medical/)
 - [ISO 8573-1 Class 0 Audit Guide](https://www.hongrun1995.cn/standards/iso-8573-1-class-0-medical-air/)
-- [Ch.1-01 · Peak Scientific Case Study (#18)](https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/)
-- [Ch.3-02 · Cattani Dental Suction (#21)](https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/)
+- [Laboratory Clean Air · Peak Scientific Case Study](https://www.hongrun1995.cn/articles/20261209-peak-scientific-laboratory-clean-air/)
+- [Dental Suction Systems · Cattani Dental Suction](https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/)
 
 ## Technical Compliance Scope (§28 / §29)
 - TÜV Rheinland ISO 8573-1 total-oil Class 0 certification (`AK 50528335 0001` / `CN21HFR2 001`, `<0.003 mg/m³`) applies exclusively to complete `HW-200` through `HW-3600` oil-free scroll units. It does not apply to HY/HYT/HYTG piston models, HYG/HVTG, bare ZB/4V heads, HVS, HRC, competitors, or incomplete OEM assemblies.
