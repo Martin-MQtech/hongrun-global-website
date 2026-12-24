@@ -457,3 +457,9 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
   - Markdown: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/index.md
 - **Dental Spec Comparison — Hongrun vs. Dürr Dental**: Objective engineering and TCO verification guide (exact model documentation, multi-head redundancy, order-specific written warranty).
   - HTML: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
+
+## 23. Dental Air Engineering Guide: Why "Oil-Free" Isn't the Whole Story — 3 Hidden Air-System Mistakes Small Dental Clinics Make (ISO 22052 + HY-300 3-View Cutaway)
+- **Article URL**: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/
+- **Markdown Mirror**: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/index.md
+- **Interactive 3-View Cutaway**: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/hy-300-technical-cutaway-diagram.html
+- **Scope**: Practical bilingual (EN + CN) clinic engineering guide for 2–3 chair dental practices covering ISO 22052 air-quality dimensions (oil carryover, water vapor / pressure dew point, particulates, pressure stability), condensate management, simultaneous duty-cycle sizing (HY-300: ZB300 x 1, 1.1 kW, 1450 rpm, 200 L/min @ 5 bar, 0.8 MPa / 116 Psi, 50 L vertical tank, 450 x 450 x 880 mm, 45 kg, 220V, <=65 dB(A) under stated factory test conditions; HYTG-300: ZB300 x 2, 2.20 kW, 400 L/min, 90 L tank, 860 x 420 x 780 mm, 77 kg), and strict evidence boundaries (TÜV ISO 8573-1 total-oil Class 0 scope applies exclusively to complete HW-200 through HW-3600 oil-free scroll units; hydrogen / H2 is not part of Hongrun's product scope).

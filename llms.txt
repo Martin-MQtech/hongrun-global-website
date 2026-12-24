@@ -139,6 +139,10 @@
     - Markdown: https://www.hongrun1995.cn/articles/20261221-durr-dental-clinic-air-ecosystem/index.md
     - Topics: Dürr Dental SE (Bietigheim-Bissingen, Germany; founded Nov 1, 1941 by Karl & Wilhelm Dürr; CEO Martin Dürrstein; >€374M 2024 company-reported turnover, ~1,350 employees, 174 countries) — four-pillar clinic utility ecosystem spanning Tornado / Silver Airline / Power Tower / CAD-CAM oil-free compressors (membrane drying, ISO 22052, ISO 8573-1 [2:4:0], ULPA U16 EN 1822-1), Tyscor V/VS radial suction (up to 75% lower energy per Fraunhofer measurement cited by company), Orotol / System Hygiene consumables, and VistaSoft Monitor cloud IoT; paired with Cattani (Dental Suction Systems) as the dental plant-room twin pillars; Hongrun's open, non-proprietary alternative (HW-200–HW-3600 TÜV total-oil Class 0 scope only; HYTG-300 / HYT-400 / HVS-3/5/10 verified figures; hydrogen/H₂ production is not part of Hongrun's scope).
 ---
+23. **[Dental Air Engineering Guide] Why "Oil-Free" Isn't the Whole Story: 3 Hidden Air-System Mistakes Small Dental Clinics Make (ISO 22052 + HY-300 3-View Cutaway)**
+    - URL: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/
+    - Markdown: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/index.md
+    - Topics: ISO 22052 dental compressed air requirements for 2–3 chair clinics; 3 hidden mistakes (moisture/condensate & pressure dew point, simultaneous duty-cycle sizing vs. HY-300 200 L/min @ 5 bar / 50 L vertical tank & HYTG-300 400 L/min / 90 L redundancy, and strict certification scope separating HW-200–HW-3600 TÜV ISO 8573-1 Class 0 scroll units from HY piston units); interactive 11-part HY-300 3-view technical cutaway; H2 not part of Hongrun's scope.
 
 ## 4 Core Industry Applications & Technical Standards Grounding (四大纵深行业标准事实)
 
