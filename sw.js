@@ -2,7 +2,7 @@
  * Hongrun Technology - Offline catalog and sizing service worker.
  * Only same-origin, successful basic GET responses are cached.
  */
-const CACHE_NAME = "hongrun-cache-v11";
+const CACHE_NAME = "hongrun-cache-v12";
 const PRECACHE_ASSETS = [
   "/",
   "/404.html",
