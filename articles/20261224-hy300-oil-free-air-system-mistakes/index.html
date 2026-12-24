@@ -665,7 +665,7 @@
         <span class="font-semibold flex items-center gap-2"><i class="fa-solid fa-drafting-compass text-sky-400"></i> HY-300 Blue-Label International 3-View Cutaway</span>
         <a href="/articles/20261224-hy300-oil-free-air-system-mistakes/hy-300-technical-cutaway-diagram.html" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-md bg-sky-600 hover:bg-sky-500 text-white font-semibold transition">Open Full-Screen Diagram &nearr;</a>
       </div>
-      <iframe src="/articles/20261224-hy300-oil-free-air-system-mistakes/hy-300-technical-cutaway-diagram.html" title="Hongrun HY-300 Interactive 3-View Technical Cutaway Diagram" class="w-full h-[640px] border-0 bg-slate-50" loading="lazy"></iframe>
+      <iframe id="hy300-cutaway-frame" src="/articles/20261224-hy300-oil-free-air-system-mistakes/hy-300-technical-cutaway-diagram.html" title="Hongrun HY-300 Interactive 3-View Technical Cutaway Diagram" class="w-full border-0 bg-slate-50" style="width:100%;height:1450px;min-height:920px;border:0;background:#f8fafc;display:block;" loading="lazy" onload="try{var h=this.contentWindow.document.body.scrollHeight;if(h>400)this.style.height=(h+24)+'px';}catch(e){}"></iframe>
     </div>
 
     <figure class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs my-8">
@@ -802,8 +802,8 @@
   </script>
 
   <!-- ==================== CHINESE VERSION ==================== -->
-  <section id="chinese-version" class="mt-16 pt-4">
-    <div class="cn-banner-dark rounded-2xl p-7 sm:p-10 mb-10 text-white relative overflow-hidden">
+  <section id="chinese-version" class="rp cn mt-16 pt-4" lang="zh-CN">
+    <div class="cn-banner-dark rounded-2xl p-7 sm:p-10 mb-10 text-white relative overflow-hidden" style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#0f4c81 100%);">
       <div class="flex flex-wrap items-center gap-2 mb-4">
         <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-sky-500/20 text-sky-200 border border-sky-400/30">中文深度工程指南</span>
         <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-slate-800 text-slate-200 border border-slate-700">ISO 22052 &middot; HY-300 三视图拆解</span>
@@ -822,22 +822,23 @@
     </div>
 
     <!-- CN Overview Legend -->
-    <div class="legend bg-white border border-slate-200 rounded-2xl p-6 mb-10">
-      <div class="lg-grid grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
-          <div class="lg-num text-2xl font-bold font-display text-brand-blue">200 L/min</div>
-          <div class="text-xs font-semibold text-slate-700 mt-1">HY-300 排气量（@ 5 bar）</div>
-          <div class="lg-src text-[11px] text-slate-500 mt-1">ZB300 单机头 &middot; 1.1 kW &middot; 50 L 立罐</div>
+    <div class="legend">
+      <div class="lg-kicker">核心工程参数与排查维度</div>
+      <div class="lg-grid">
+        <div class="lg-item">
+          <div class="lg-num">200 <span>L/min</span></div>
+          <div class="lg-label">HY-300 排气量（@ 5 bar）</div>
+          <div class="lg-src">ZB300 单机头 &middot; 1.1 kW &middot; 50 L 立罐</div>
         </div>
-        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
-          <div class="lg-num text-2xl font-bold font-display text-brand-blue">450 × 450 mm</div>
-          <div class="text-xs font-semibold text-slate-700 mt-1">紧凑立式占地尺寸</div>
-          <div class="lg-src text-[11px] text-slate-500 mt-1">高 880 mm &middot; 重 45 kg &middot; 220V 单相</div>
+        <div class="lg-item">
+          <div class="lg-num">450 × 450 <span>mm</span></div>
+          <div class="lg-label">紧凑立式占地尺寸</div>
+          <div class="lg-src">高 880 mm &middot; 重 45 kg &middot; 220V 单相</div>
         </div>
-        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
-          <div class="lg-num text-2xl font-bold font-display text-brand-blue">3 个隐形坑</div>
-          <div class="text-xs font-semibold text-slate-700 mt-1">水分、并发负载与认证边界</div>
-          <div class="lg-src text-[11px] text-slate-500 mt-1">对照 ISO 22052 与真机结构逐项核验</div>
+        <div class="lg-item">
+          <div class="lg-num">3 <span>个隐形坑</span></div>
+          <div class="lg-label">水分、并发负载与认证边界</div>
+          <div class="lg-src">对照 ISO 22052 与真机结构逐项核验</div>
         </div>
       </div>
     </div>
