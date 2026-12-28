@@ -896,7 +896,11 @@
 
             // Sync WhatsApp button link
             if (instantWaBtn && this.dataset.message) {
-              const waText = encodeURIComponent("Hello Hongrun Engineering! I'm interested in: " + (this.dataset.product || "") + ".\n" + this.dataset.message);
+              const ctx = typeof window.hrGetLeadContext === "function" ? window.hrGetLeadContext() : null;
+              const prefix = ctx
+                ? "Hi Hongrun Tech, reaching out from [hongrun1995.cn | " + ctx.category + "]\nPage: " + ctx.title + "\nURL: " + ctx.url + (ctx.ref ? "\nRef: " + ctx.ref : "") + "\n"
+                : "Hello Hongrun Engineering! ";
+              const waText = encodeURIComponent(prefix + "I'm interested in: " + (this.dataset.product || "") + ".\n" + this.dataset.message);
               instantWaBtn.href = "https://wa.me/8613964416725?text=" + waText;
             }
           });
@@ -957,6 +961,7 @@
 
           // Collect form payload
           const formData = new FormData(form);
+          const leadCtx = typeof window.hrGetLeadContext === "function" ? window.hrGetLeadContext() : null;
           const payload = {
             ticket_id: generatedTicketId,
             name: formData.get("name"),
@@ -968,12 +973,16 @@
             message: formData.get("message"),
             source_article: formData.get("source_article") || "",
             landing_page: formData.get("landing_page") || "",
-            referrer_host: formData.get("referrer_host") || "",
+            referrer_host: formData.get("referrer_host") || (leadCtx ? leadCtx.ref : "") || "",
+            first_referrer: (leadCtx ? leadCtx.ref : "") || formData.get("first_referrer") || "",
+            source_category: (leadCtx ? leadCtx.category : "") || formData.get("source_category") || "",
+            source_page_title: (leadCtx ? leadCtx.title : document.title) || "",
+            source_url: (leadCtx ? leadCtx.url : ("https://www.hongrun1995.cn" + (window.location.pathname || "/"))),
             utm_source: formData.get("utm_source") || "",
             utm_medium: formData.get("utm_medium") || "",
             utm_campaign: formData.get("utm_campaign") || "",
             submitted_at: new Date().toISOString(),
-            source_page: window.location.href
+            source_page: (leadCtx ? leadCtx.url : ("https://www.hongrun1995.cn" + (window.location.pathname || "/")))
           };
 
           // 60-second throttling stores only a non-reversible hash and timestamp, never the RFQ payload.
@@ -1000,9 +1009,16 @@
           const errorModal = document.getElementById("rfqErrorModal");
           const waLink = document.getElementById("rfqWhatsappFallback");
           const mailLink = document.getElementById("rfqEmailFallback");
-          const leadSummary = encodeURIComponent("Hi Hongrun, I submitted RFQ [" + generatedTicketId + "]: Name: " + payload.name + ", Email: " + payload.email + ", Country: " + payload.country + ", Product: " + payload.product + ". Please quote.");
+          const fallbackLines = [
+            "Hi Hongrun Tech, reaching out from [hongrun1995.cn | " + (payload.source_category || "Company & Compliance") + "]",
+            "Page: " + payload.source_page_title,
+            "URL: " + payload.source_url
+          ];
+          if (payload.first_referrer) fallbackLines.push("Ref: " + payload.first_referrer);
+          fallbackLines.push("RFQ [" + generatedTicketId + "] | Name: " + payload.name + ", Email: " + payload.email + ", Country: " + payload.country + ", Product: " + payload.product + ". Please quote.");
+          const leadSummary = encodeURIComponent(fallbackLines.join("\n"));
           if (waLink) waLink.href = "https://wa.me/8613964416725?text=" + leadSummary;
-          if (mailLink) mailLink.href = "mailto:martinchen@hongrun1995.cn?subject=" + encodeURIComponent("Engineering RFQ: " + generatedTicketId) + "&body=" + leadSummary;
+          if (mailLink) mailLink.href = "mailto:martinchen@hongrun1995.cn?subject=" + encodeURIComponent("[hongrun1995.cn | " + (payload.source_category || "Company & Compliance") + "] Engineering RFQ: " + generatedTicketId) + "&body=" + leadSummary;
 
           // Dispatch to live Webhook endpoint (Formspree / Cloudflare / Email worker endpoint)
           const endpoint = form.action && form.action !== "#" && !form.action.endsWith("#")

@@ -245,9 +245,221 @@
     document.body.appendChild(btn);
   }
 
+  /* ---------------- Site-wide WhatsApp, Email & Form Lead Attribution ----------------
+     Automatically pre-fills Site, Category, Page Title, normalized URL, and external
+     Referrer into all WhatsApp (+86-13964416725), info@/martinchen@ mailto links, and
+     inquiry forms so the team immediately knows where every inquiry originated. */
+  function getLeadContext() {
+    const rawLang = (document.documentElement.lang || "").toLowerCase();
+    const path = (window.location.pathname || "/").toLowerCase();
+    const lang = rawLang.indexOf("vi") === 0 || path.indexOf("/vi/") === 0
+      ? "vi"
+      : (rawLang.indexOf("zh") === 0 ? "zh" : "en");
+
+    let catEn = "Hongrun Official Website";
+    let catVi = "Website Chính Thức Hongrun";
+    let catZh = "宏润科技官网";
+
+    if (
+      path.indexOf("/compare") !== -1 ||
+      path.indexOf("-vs-") !== -1 ||
+      path.indexOf("cattani") !== -1 ||
+      path.indexOf("durr") !== -1 ||
+      path.indexOf("atlas-copco") !== -1 ||
+      path.indexOf("f-dgsi") !== -1 ||
+      path.indexOf("peak-scientific") !== -1
+    ) {
+      catEn = "Global Benchmark / Technical Case";
+      catVi = "So Sánh Chuẩn Quốc Tế / Hồ Sơ Kỹ Thuật";
+      catZh = "国际标杆对比 / 技术案例";
+    } else if (
+      path.indexOf("/articles/") !== -1 ||
+      path.indexOf("/blog") !== -1 ||
+      path.indexOf("/news") !== -1 ||
+      path.indexOf("/standards/") !== -1 ||
+      path.indexOf("/troubleshooting/") !== -1
+    ) {
+      catEn = "Technical Whitepaper / Article";
+      catVi = "Tài Liệu Kỹ Thuật / Bài Viết";
+      catZh = "技术白皮书 / 专栏文章";
+    } else if (
+      /(^|[\/\-])hvs([\/\-]|\.|$)/.test(path) ||
+      path.indexOf("suction") !== -1 ||
+      path.indexOf("succion") !== -1 ||
+      path.indexOf("aspiration") !== -1 ||
+      path.indexOf("aspiraciya") !== -1 ||
+      path.indexOf("shafat") !== -1 ||
+      /(^|[\/\-])hut([\/\-]|\.|$)/.test(path)
+    ) {
+      catEn = "Dental Suction System (HVS)";
+      catVi = "Hệ Thống Hút Nha Khoa Trung Tâm (HVS)";
+      catZh = "HVS 负压抽吸系统";
+    } else if (
+      /(^|[\/\-])(hy|hyt|hytg)([\/\-]|\.|$)/.test(path) ||
+      path.indexOf("compressor") !== -1 ||
+      path.indexOf("compresor") !== -1 ||
+      path.indexOf("compresseur") !== -1 ||
+      path.indexOf("kompressor") !== -1 ||
+      path.indexOf("may-nen-khi") !== -1 ||
+      path.indexOf("daghit") !== -1 ||
+      path.indexOf("dawaghit") !== -1
+    ) {
+      catEn = "Oil-Free Dental Air Compressor (HY/HYT)";
+      catVi = "Máy Nén Khí Nha Khoa Không Dầu (HY/HYT)";
+      catZh = "HY/HYT 无油牙科空压机";
+    } else if (
+      path.indexOf("/about") !== -1 ||
+      path.indexOf("/contact") !== -1 ||
+      path.indexOf("/class0") !== -1 ||
+      path.indexOf("/warranty") !== -1 ||
+      path.indexOf("/privacy") !== -1 ||
+      path.indexOf("/oem-") !== -1 ||
+      path.indexOf("bao-gia-lien-he") !== -1 ||
+      path.indexOf("contacto-cotizacion") !== -1 ||
+      path.indexOf("demande-devis-contact") !== -1 ||
+      path.indexOf("talab-ard-siar-tawasul") !== -1 ||
+      path.indexOf("zapros-ceny-kontakty") !== -1
+    ) {
+      catEn = "Company & Compliance";
+      catVi = "Doanh Nghiệp & Chứng Nhận";
+      catZh = "企业实力与合规认证";
+    }
+
+    let refHost = "";
+    try {
+      if (document.referrer) {
+        const rHost = new URL(document.referrer).hostname.replace(/^www\./, "").toLowerCase();
+        if (rHost && rHost.indexOf("hongrun1995.cn") === -1) {
+          refHost = rHost;
+          sessionStorage.setItem("hr_first_ref", rHost);
+        }
+      }
+      if (!refHost) {
+        refHost = sessionStorage.getItem("hr_first_ref") || "";
+      }
+    } catch (e) {}
+
+    let title = (document.title || "Hongrun Technology").replace(/\s+/g, " ").trim();
+    if (title.length > 90) title = title.slice(0, 87) + "...";
+
+    const cleanPath = window.location.pathname || "/";
+    const url = "https://www.hongrun1995.cn" + cleanPath;
+    const category = lang === "vi" ? catVi : (lang === "zh" ? catZh : catEn);
+
+    return {
+      lang: lang,
+      category: category,
+      categoryEn: catEn,
+      title: title,
+      url: url,
+      ref: refHost
+    };
+  }
+
+  function initLeadAttributionLinks() {
+    const ctx = getLeadContext();
+
+    let waMsg;
+    let mailSubject;
+    let mailBody;
+
+    if (ctx.lang === "vi") {
+      waMsg =
+        "Xin chào Hongrun Tech, tôi liên hệ từ [hongrun1995.cn | " + ctx.category + "]\n" +
+        "Trang: " + ctx.title + "\n" +
+        "Liên kết: " + ctx.url +
+        (ctx.ref ? "\nNguồn: " + ctx.ref : "") +
+        "\nTôi muốn hỏi thêm về: ";
+      mailSubject = "[hongrun1995.cn | " + ctx.category + "] " + ctx.title;
+      mailBody =
+        "Xin chào đội ngũ Hongrun Tech,\n\n" +
+        "[Website] Hongrun Tech (hongrun1995.cn)\n" +
+        "[Danh mục] " + ctx.category + "\n" +
+        "[Trang] " + ctx.title + "\n" +
+        "[Liên kết] " + ctx.url +
+        (ctx.ref ? "\n[Nguồn] " + ctx.ref : "") +
+        "\n\nNội dung cần tư vấn:\n";
+    } else if (ctx.lang === "zh") {
+      waMsg =
+        "您好宏润科技，我来自 [hongrun1995.cn | " + ctx.category + "]\n" +
+        "页面：" + ctx.title + "\n" +
+        "链接：" + ctx.url +
+        (ctx.ref ? "\n来源：" + ctx.ref : "") +
+        "\n我想咨询：";
+      mailSubject = "[hongrun1995.cn | " + ctx.category + "] " + ctx.title;
+      mailBody =
+        "您好宏润科技团队，\n\n" +
+        "【站点】宏润科技 (hongrun1995.cn)\n" +
+        "【栏目】" + ctx.category + "\n" +
+        "【页面】" + ctx.title + "\n" +
+        "【链接】" + ctx.url +
+        (ctx.ref ? "\n【来源】" + ctx.ref : "") +
+        "\n\n我想咨询的具体需求：\n";
+    } else {
+      waMsg =
+        "Hi Hongrun Tech, reaching out from [hongrun1995.cn | " + ctx.category + "]\n" +
+        "Page: " + ctx.title + "\n" +
+        "URL: " + ctx.url +
+        (ctx.ref ? "\nRef: " + ctx.ref : "") +
+        "\nI would like to inquire about: ";
+      mailSubject = "[hongrun1995.cn | " + ctx.category + "] " + ctx.title;
+      mailBody =
+        "Hi Hongrun Tech Team,\n\n" +
+        "[Site] Hongrun Tech (hongrun1995.cn)\n" +
+        "[Category] " + ctx.category + "\n" +
+        "[Page] " + ctx.title + "\n" +
+        "[URL] " + ctx.url +
+        (ctx.ref ? "\n[Ref] " + ctx.ref : "") +
+        "\n\nMy inquiry:\n";
+    }
+
+    const waHref = "https://wa.me/8613964416725?text=" + encodeURIComponent(waMsg);
+    document.querySelectorAll('a[href*="wa.me/8613964416725"]').forEach(function(a) {
+      a.setAttribute("href", waHref);
+    });
+
+    const mailQuery = "?subject=" + encodeURIComponent(mailSubject) + "&body=" + encodeURIComponent(mailBody);
+    document.querySelectorAll('a[href^="mailto:info@hongrun1995.cn"], a[href^="mailto:martinchen@hongrun1995.cn"]').forEach(function(a) {
+      const cur = a.getAttribute("href") || "";
+      if (!/[?&]subject=/i.test(cur)) {
+        const baseAddr = cur.split("?")[0];
+        a.setAttribute("href", baseAddr + mailQuery);
+      }
+    });
+
+    // Sync attribution metadata into all inquiry forms (e.g. multilingual FormData RFQs)
+    document.querySelectorAll("form").forEach(function(form) {
+      const fields = {
+        source_category: ctx.category,
+        source_page: ctx.title,
+        source_url: ctx.url,
+        first_referrer: ctx.ref || ""
+      };
+      Object.keys(fields).forEach(function(name) {
+        let input = form.querySelector('input[name="' + name + '"]');
+        if (!input) {
+          input = document.createElement("input");
+          input.type = "hidden";
+          input.name = name;
+          form.appendChild(input);
+        }
+        input.value = fields[name];
+      });
+      if (ctx.ref) {
+        const refInput = form.querySelector('input[name="referrer_host"]');
+        if (refInput && (!refInput.value || refInput.value === "direct")) {
+          refInput.value = ctx.ref;
+        }
+      }
+    });
+  }
+
+  window.hrGetLeadContext = getLeadContext;
+
   function initGlobalEnhancements() {
     initMobileNav();
     initFloatingWhatsApp();
+    initLeadAttributionLinks();
   }
 
   if (document.readyState === "loading") {
