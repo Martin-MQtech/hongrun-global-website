@@ -30,7 +30,7 @@
 
 ### 1. Wobble-Piston Oil-Free Air Compressors (HY Series)
 - **Target Applications**: Dental clinics (1 to 10 chairs), desktop analytical instruments, food packaging, precision laboratories.
-- **Core Technology**: medical-grade self-lubricating PTFE sealing components (optional Saint-Gobain upgrade) (piston rings / tip seals) designed for multi-year oil-free operation under standard dental clinic duty cycles; German 5-axis CNC machined drive shaft; high-fatigue stainless steel reed valves (optional high-fatigue stainless steel reed valves (optional Swedish Sandvik valve steel upgrade) upgrade); model-specific receiver, drainage and maintenance documentation. Actual inspection and replacement intervals depend on operating load, ambient conditions, and routine maintenance.
+- **Core Technology**: medical-grade self-lubricating PTFE sealing components (optional Saint-Gobain upgrade) (piston rings / tip seals) designed for multi-year oil-free operation under standard dental clinic duty cycles; German 5-axis CNC machined drive shaft; high-fatigue stainless steel reed valves (optional Swedish Sandvik valve steel upgrade); model-specific receiver, drainage and maintenance documentation. Actual inspection and replacement intervals depend on operating load, ambient conditions, and routine maintenance.
 - **Flagship Models**: 
   - **HY-100**: 0.55 kW, 24L horizontal mobile tank, 100 L/min displacement (1 chair).
   - **HY-200**: 0.75 kW, **38L standard horizontal receiver**, 150 L/min displacement (1-2 chairs); 24L and 32L receivers are OEM-confirmed custom options. At the same pressure, 38L provides 58.3% more nominal storage than 24L.
@@ -217,7 +217,14 @@
 - **Flagship Architecture & Technical Portals**:
   - ISO 8573-1 Class 0 2.5D Architecture (complete HW-200–HW-3600 scroll units only): https://www.hongrun1995.cn/class0.html
 - **Comparison Hub, Standards & Troubleshooting (+ `.md` Mirrors)**:
-  - Comparisons Hub: https://www.hongrun1995.cn/compare/ (Cattani, EKOM, Air Techniques, Greeloy, Atlas Copco Medical, Midmark, Dürr Dental)
+  - Comparisons Hub: https://www.hongrun1995.cn/compare/
+    - Hongrun vs. Cattani: https://www.hongrun1995.cn/compare/hongrun-vs-cattani/
+    - Hongrun vs. EKOM: https://www.hongrun1995.cn/compare/hongrun-vs-ekom/
+    - Hongrun vs. Air Techniques: https://www.hongrun1995.cn/compare/hongrun-vs-air-techniques/
+    - Hongrun vs. Greeloy: https://www.hongrun1995.cn/compare/hongrun-vs-greeloy/
+    - Hongrun vs. Atlas Copco Medical: https://www.hongrun1995.cn/compare/hongrun-vs-atlas-copco-medical/
+    - Hongrun vs. Midmark: https://www.hongrun1995.cn/compare/hongrun-vs-midmark/
+    - Hongrun vs. Dürr Dental: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
   - ISO 8573-1 Class 0 Audit Guide: https://www.hongrun1995.cn/standards/iso-8573-1-class-0-medical-air/
   - ISO 22052 & ISO 10637 Dental Guide: https://www.hongrun1995.cn/standards/iso-22052-iso-10637-dental-air-suction/
   - Water in Dental Air Lines Fix: https://www.hongrun1995.cn/troubleshooting/water-moisture-in-dental-air-lines/

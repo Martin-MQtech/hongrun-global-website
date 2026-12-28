@@ -2,7 +2,10 @@
 # Compliant with 2026 Generative Engine Optimization (GEO) & Search Crawling Standards
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, use=reference
 Allow: /
+Disallow: /drafts-hy300-blog/
+Disallow: /scripts/
 
 # 1. Global Traditional & AI Hybrid Search Engine Crawlers
 User-agent: Googlebot
@@ -69,5 +72,9 @@ Allow: /
 # Meta AI & Llama Ingestion Agent
 User-agent: Meta-ExternalAgent
 Allow: /
+
+# LLM & AI Agent Knowledge Index
+# llms.txt: https://www.hongrun1995.cn/llms.txt
+# llms-full.txt: https://www.hongrun1995.cn/llms-full.txt
 
 Sitemap: https://www.hongrun1995.cn/sitemap.xml
