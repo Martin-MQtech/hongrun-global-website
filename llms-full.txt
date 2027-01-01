@@ -438,6 +438,18 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 
 ---
 
+## 22g. Global Benchmarks (Dental Laboratory & Digital Prosthetics): Owning the Channel — Modern Dental Group
+- **Whitepaper URL**: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/
+- **Markdown Mirror**: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/index.md
+- **Case**: Modern Dental Group (HKEX: 3600; founded 1986 in Hong Kong as a sole proprietorship, production moved to Shenzhen 1992, listed on the Main Board 15 December 2015; FY2025 revenue HK$3,736.5M (+11.1%), gross margin 55.8% (2024: 53.5%), EBITDA HK$938.1M, net profit HK$601.2M (+47.7%), 8,538 employees, 2,851,083 units sold; Europe 50.5% / North America 18.6% / Greater China 16.5% / Australia 7.7% / other 6.7%).
+- **The method**: forward vertical integration — distributors first, subsidiaries later (Labocast a customer since 1996, acquired 2011; Permadental since 2000, acquired 2013; Elysee since 2001, acquired 2014; Southern Cross since 2000, acquired 2015; MicroDental 2016 for a US$65M base consideration; Hexa Ceram 74% in January 2025 for ~HK$214M). The 2015 prospectus states the intent as "capturing the margins we previously ceded to our distributors"; largest customer share fell from 14.6% (2012) to 0.6% (2025); goodwill HK$1,286.7M at end-2025.
+- **The digital core**: digital solution cases produced in Mainland China, Thailand and Vietnam facilities reached approximately 1,039,188 in 2025 (+32.7% versus the restated 2024 figure of 783,100 in the same announcement), ≈35–40% of total volume (36.5% by calculation); each year's announcement restates the prior year to a wider basis, so only same-announcement growth is quoted and no three-year digital trend is drawn. Chairside systems keep fast single-unit work; multi-unit, implant-supported and removable work stays with the laboratory.
+- **Industry and competitors**: Western laboratory layer shrinking (US private dental laboratories 6,764 in 2014 → 4,944 in 2024 per BLS QCEW; Germany 6,994 in 2024) while China had 2,186 registered custom-denture manufacturers (2022); US imports of HS 9021.21/9021.29 from China fell 51% in 2025 (UN Comtrade). Gross margins by layer, 2025: Straumann core 70.1%, Align 67.2%, Angelalign 62.9%, Modern Dental 55.8%, Envista 54.7%, Dentsply Sirona 50.0%; Kangtaijian 46.2% (2024), Jiahong 34.8% (2023). Glidewell, NDX/SPEKTRA and DDS Lab disclose no revenue.
+- **Hongrun read**: for digital clinics and laboratories, compressed air becomes production infrastructure — buyers verify free air delivered (not displacement) at working pressure points before and after drying, staged drying and filtration, a buffer receiver for CAD/CAM load, multi-head alternating start with N+1, phase-loss and overload protection, and the certificates needed for local registration. Preliminary sizing Q = chairs × 50 L/min × 0.70 with milling added separately. Route abroad: projects first, then channel; showcase clinic, general-distributor starter package, spare-parts support; long-term service and market partnership rather than promises before the first order; pricing in the empty performance band rather than at the floor.
+- **Series map & Hongrun boundary**: the "organisation and channel" sample beside the "category and standards" samples Cattani (Dental Suction Systems) and Dürr Dental (Dental Air Ecosystem). Hongrun evidence scope: TÜV total-oil Class 0 applies strictly to complete HW-200–HW-3600 scroll units (certificate AK 50528335 0001 / report CN21HFR2 001), not to piston units, HBG multi-head piston stations or HVS suction; CE MDR EU 2017/745 Verification denotes a voluntary VoC, not a Notified Body certificate; dew points and filtration ratings are design targets validated per project; hydrogen / H₂ production is not part of Hongrun's scope.
+
+---
+
 ## Global Benchmarks Research Series
 - **Research Hub & Full Index**: https://www.hongrun1995.cn/news.html (filter: `Global Benchmarks`)
 - **Laboratory Clean Air · Peak Scientific (UK)**: From compressor distributor to LC-MS laboratory gas generator specialist; upstream oil-free air purity determines downstream membrane/PSA reliability.
@@ -455,6 +467,9 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Dental Suction Systems · Cattani (Italy)**: Six decades of single-category dental suction specialization (Turbo-Smart / ISO 11143 Hydrocyclone) and modular capacity scaling.
   - HTML: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/
   - Markdown: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/index.md
+- **Dental Laboratory & Digital Prosthetics · Modern Dental Group (Hong Kong)**: A Chinese-manufacturing company that bought its own distributors to own the Western front end, then centralised digital production (1,039,188 digital cases in 2025; 55.8% gross margin) — the customer-side benchmark for what digital clinics and labs will demand from air suppliers.
+  - HTML: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/
+  - Markdown: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/index.md
 - **Dental Spec Comparison — Hongrun vs. Dürr Dental**: Objective engineering and TCO verification guide (exact model documentation, multi-head redundancy, order-specific written warranty).
   - HTML: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
 

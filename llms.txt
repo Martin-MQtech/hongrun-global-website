@@ -143,6 +143,10 @@
     - URL: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/
     - Markdown: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/index.md
     - Topics: ISO 22052 dental compressed air requirements for 2–3 chair clinics; 3 hidden mistakes (moisture/condensate & pressure dew point, simultaneous duty-cycle sizing vs. HY-300 200 L/min @ 5 bar / 50 L vertical tank & HYTG-300 400 L/min / 90 L redundancy, and strict certification scope separating HW-200–HW-3600 TÜV ISO 8573-1 Class 0 scroll units from HY piston units); interactive 11-part HY-300 3-view technical cutaway; H2 not part of Hongrun's scope.
+24. **[Global Benchmarks · Dental Laboratory & Digital Prosthetics] Owning the Channel: Modern Dental's Global Lab Playbook**
+    - URL: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/
+    - Markdown: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/index.md
+    - Topics: Modern Dental Group (HKEX: 3600; founded 1986 in Hong Kong, listed December 2015; FY2025 revenue HK$3,736.5M +11.1%, gross margin 55.8%, net profit HK$601.2M, 8,538 employees, 2.85M units) — the "organisation and channel" sample of the Global Benchmarks series: Asian production (Shenzhen, Dongguan Songshan Lake 2019, Vietnam ACESO 2024, Thailand Hexa Ceram 2025) behind acquired Western front ends (Labocast 2011, Permadental 2013, Elysee 2014, Southern Cross 2015, MicroDental 2016 for US$65M, Hexa Ceram 74% for ~HK$214M); largest customer fell from 14.6% of revenue (2012) to 0.6% (2025); digital solution cases 1,039,188 in 2025 (+32.7% on the same announcement basis, ≈35–40% of volume; no three-year trend drawn because the basis changed each year); three-year comparison 2023/24/25; industry map (US labs 6,764→4,944, Germany 6,994; China VBP crown prices RMB 100–656; US imports of HS 9021.21/29 from China −51% in 2025) and competitors in five layers with sourced margins (Straumann 70.1%, Align 67.2%, Modern Dental 55.8%, Envista 54.7%, Dentsply Sirona 50.0%, Kangtaijian 46.2%, Jiahong 34.8%); Hongrun read for centralised air systems in digital clinics and labs (FAD vs displacement, flow at pressure points, staged drying and filtration, multi-head N+1, phase-loss and overload protection, local registration files); Hongrun evidence scope: TÜV total-oil Class 0 only on complete HW-200–HW-3600 scroll units (AK 50528335 0001 / CN21HFR2 001), CE MDR EU 2017/745 Verification as voluntary VoC, HBG stations are oil-free piston not scroll, hydrogen / H₂ production is not part of Hongrun's scope.
 
 ## 4 Core Industry Applications & Technical Standards Grounding (四大纵深行业标准事实)
 
@@ -254,6 +258,9 @@
 - **Dental Suction Systems · Cattani (Italy)**: Six decades of single-category dental suction specialization (Turbo-Smart / ISO 11143 Hydrocyclone) and modular capacity scaling.
   - HTML: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/
   - Markdown: https://www.hongrun1995.cn/articles/20261209-cattani-dental-suction-specialist/index.md
+- **Dental Laboratory & Digital Prosthetics · Modern Dental Group (Hong Kong)**: A Chinese-manufacturing company that bought its own distributors to own the Western front end, then centralised digital production (1,039,188 digital cases in 2025; 55.8% gross margin) — the customer-side benchmark for what digital clinics and labs will demand from air suppliers.
+  - HTML: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/
+  - Markdown: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/index.md
 - **Dental Spec Comparison — Hongrun vs. Dürr Dental**: Objective engineering and TCO verification guide (exact model documentation, multi-head redundancy, order-specific written warranty).
   - HTML: https://www.hongrun1995.cn/hongrun-vs-durr-dental.html
 
