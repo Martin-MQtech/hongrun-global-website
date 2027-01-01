@@ -36,6 +36,8 @@
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
 <link rel="stylesheet" href="/assets/css/tailwind.css"/>
 <style>
+/* Unified News card cover: one fixed 16:9 box for every card (2027-01-02) */
+.blog-card .news-cover { aspect-ratio: 16 / 9; }
 .blog-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
 .blog-card:hover { transform: translateY(-4px); box-shadow: 0 16px 32px -8px rgba(15,76,129,0.18); }
 .tag-badge { transition: all 0.2s ease; }
@@ -316,8 +318,8 @@
       <!-- ==================== Article (2026-12-30): 2027 Annual Gala & 2026 Awards Ceremony ==================== -->
       <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="modern-dental dental-lab digital-dentistry dental-compressor oil-free-air clean-gas-source oem-odm second-curve manufacturing benchmarks cad-cam dental-air dental-suction iso-8573-1 class-0 sizing tariffs microdental hexa-ceram dongguan chairside dso benchmark">
         <div>
-          <a href="/articles/20270101-modern-digital-prosthetics/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20270101-news-modern-dental.webp" alt="Modern Dental Group global lab network — Hongrun Global Benchmarks cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+          <a href="/articles/20270101-modern-digital-prosthetics/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20270101-news-modern-dental.webp" alt="Modern Dental Group global lab network — Hongrun Global Benchmarks cover" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-tooth text-sky-300"></i> Global Benchmarks &middot; Dental Laboratory &amp; Digital Prosthetics
             </span>
@@ -344,10 +346,10 @@
         </div>
       </article>
 
-<article data-category="films" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="annual-gala company-news awards culture global-expansion manufacturing films">
+<article data-category="films" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="annual-gala company-news awards culture global-expansion manufacturing films">
         <div>
-          <a href="/articles/20261230-hongrun-2027-annual-gala/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261230-news-annual-gala.webp" alt="Setting Sail into a New Chapter: Hongrun Technology 2027 Annual Gala & 2026 Awards Ceremony" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
+          <a href="/articles/20261230-hongrun-2027-annual-gala/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261230-news-annual-gala.webp" alt="Setting Sail into a New Chapter: Hongrun Technology 2027 Annual Gala & 2026 Awards Ceremony" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-champagne-glasses text-amber-300"></i> Annual Gala 2027
             </span>
@@ -377,8 +379,8 @@
       <!-- ==================== Article (2026-12-21): Dürr Dental clinic air-room ecosystem — Global Benchmarks ==================== -->
             <article data-category="whitepapers guides" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air iso-22052 hy-300 hytg-300 hw-scroll oil-free-piston dental-compressor moisture-control pressure-dew-point 2-3-chair-clinic technical-cutaway evidence-boundaries buyer-guide clinic-engineering whitepapers guides">
         <div>
-          <a href="/articles/20261224-hy300-oil-free-air-system-mistakes/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261224-news-hy300.webp" alt="Why Oil-Free Isn't the Whole Story — Hongrun HY-300 3-view dental air guide cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+          <a href="/articles/20261224-hy300-oil-free-air-system-mistakes/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261224-news-hy300.webp" alt="Why Oil-Free Isn't the Whole Story — Hongrun HY-300 3-view dental air guide cover" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-tooth text-sky-300"></i> Dental Air Guide &middot; HY-300 3-View Cutaway
             </span>
@@ -407,8 +409,8 @@
 
 <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="durr-dental dental-compressor dental-air dental-suction oil-free-air iso-22052 iso-8573-1 ulpa-u16 membrane-dryer cad-cam-air tyscor power-tower vistasoft-monitor clinic-air-room clean-gas-source oem-odm dental-chair dental-noise germany cattani atlas-copco tuv service-network benchmark benchmarks">
         <div>
-          <a href="/articles/20261221-durr-dental-clinic-air-ecosystem/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261221-news-durr.webp" alt="Dürr Dental clinic air-room ecosystem — Hongrun Global Benchmarks cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+          <a href="/articles/20261221-durr-dental-clinic-air-ecosystem/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261221-news-durr.webp" alt="Dürr Dental clinic air-room ecosystem — Hongrun Global Benchmarks cover" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-tooth text-sky-300"></i> Global Benchmarks &middot; Dental Air Ecosystem
             </span>
@@ -436,8 +438,8 @@
       </article>
       <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="cattani dental-suction dental-compressor dental-air hydrocyclone amalgam-separator oil-free-air clean-gas-source oem-odm laboratory-clean-air warranty dental-chair iso-11143 dental-noise smart-platform second-curve turbo-smart maxi-smart atlas-copco durr-dental tuv italy service-network benchmark benchmarks">
         <div>
-          <a href="/articles/20261209-cattani-dental-suction-specialist/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261209-news-cattani.webp" alt="Cattani dental suction plant room — Hongrun Global Benchmarks cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="960" height="540" />
+          <a href="/articles/20261209-cattani-dental-suction-specialist/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261209-news-cattani.webp" alt="Cattani dental suction plant room — Hongrun Global Benchmarks cover" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-hospital text-teal-300"></i> Global Benchmarks &middot; Dental Suction Systems
             </span>
@@ -465,10 +467,10 @@
       </article>
 
       <!-- ==================== Article (2026-12-10): Atlas Copco / BeaconMedaes medical gas chain — Global Benchmarks ==================== -->
-      <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="atlas-copco beaconmedaes medical-gas medical-air htm-02-01 iso-7396-1 iso-8573-1 class-0 oil-free-air clean-gas-source hospital manifold medical-pipeline service-network dental-air laboratory-clean-air benchmarks">
+      <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="atlas-copco beaconmedaes medical-gas medical-air htm-02-01 iso-7396-1 iso-8573-1 class-0 oil-free-air clean-gas-source hospital manifold medical-pipeline service-network dental-air laboratory-clean-air benchmarks">
         <div>
-          <a href="/articles/20261209-atlas-copco-medical-oil-free-air/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261209-news-atlas.webp" alt="Atlas Copco medical air plant room with ZR compressor and MDG dryer — Hongrun Global Benchmarks" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+          <a href="/articles/20261209-atlas-copco-medical-oil-free-air/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261209-news-atlas.webp" alt="Atlas Copco medical air plant room with ZR compressor and MDG dryer — Hongrun Global Benchmarks" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-hospital text-teal-300"></i> Global Benchmarks &middot; Hospital Medical Air
             </span>
@@ -496,10 +498,10 @@
       </article>
 
       <!-- ==================== Article (2026-12-09): F-DGSi 17-Person French Challenger — Global Benchmarks ==================== -->
-      <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="f-dgsi laboratory-clean-air clean-gas-source nitrogen-generator calypso cosmos cryogen deimos lc-ms gc-ms membrane-vs-psa zero-air iso-8573-1 oil-free-scroll oem-odm distributor-network made-in-france dental-air medical-air hyg-clean-air peak-scientific benchmarks">
+      <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="f-dgsi laboratory-clean-air clean-gas-source nitrogen-generator calypso cosmos cryogen deimos lc-ms gc-ms membrane-vs-psa zero-air iso-8573-1 oil-free-scroll oem-odm distributor-network made-in-france dental-air medical-air hyg-clean-air peak-scientific benchmarks">
         <div>
-          <a href="/articles/20261209-f-dgsi-laboratory-gas-generators/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261209-news-fdgsi-hq.webp" alt="F-DGSi 3,300 m² Lieusaint headquarters and laboratory gas generation — Hongrun Global Benchmarks" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+          <a href="/articles/20261209-f-dgsi-laboratory-gas-generators/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261209-news-fdgsi-hq.webp" alt="F-DGSi 3,300 m² Lieusaint headquarters and laboratory gas generation — Hongrun Global Benchmarks" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-flask-vial text-sky-400"></i> Global Benchmarks &middot; Laboratory Gas
             </span>
@@ -527,10 +529,10 @@
       </article>
 
       <!-- ==================== Article (2026-12-09): Peak Scientific 1997 Pivot — Global Benchmarks ==================== -->
-      <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="peak-scientific laboratory-clean-air clean-gas-source nitrogen-generator lc-ms gc-ms membrane-vs-psa zero-air peak-protected iso-8573-1 oil-free-scroll oem-odm dental-air medical-air nm30la genius-xe noblegen act-ecolabel hydrogen agilent sciex waters thermo-fisher iflow benchmarks">
+      <article data-category="whitepapers benchmarks" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="peak-scientific laboratory-clean-air clean-gas-source nitrogen-generator lc-ms gc-ms membrane-vs-psa zero-air peak-protected iso-8573-1 oil-free-scroll oem-odm dental-air medical-air nm30la genius-xe noblegen act-ecolabel hydrogen agilent sciex waters thermo-fisher iflow benchmarks">
         <div>
-          <a href="/articles/20261209-peak-scientific-laboratory-clean-air/" class="block relative aspect-video overflow-hidden bg-slate-900">
-            <img src="/assets/images/news/20261209-news-peak-clean-air.webp" alt="Peak Scientific headquarters building — Hongrun Global Benchmarks" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
+          <a href="/articles/20261209-peak-scientific-laboratory-clean-air/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261209-news-peak-clean-air.webp" alt="Peak Scientific headquarters building — Hongrun Global Benchmarks" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="960" height="540" />
             <span class="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2.5 py-1 rounded flex items-center gap-1.5 border border-white/15 shadow-sm" style="background-color: rgba(15, 23, 42, 0.90);">
               <i class="fa-solid fa-flask-vial text-sky-400"></i> Global Benchmarks &middot; Laboratory Clean Air
             </span>
@@ -558,11 +560,11 @@
       </article>
 
       <!-- ==================== Article (2026-11-28): Marketing × Engineering Market Sync ==================== -->
-      <article data-category="films" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative ring-2 ring-blue-500/20" data-tags="sales-engineering global-expansion oem-odm distributor dental-air medical-air quality">
+      <article data-category="films" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="sales-engineering global-expansion oem-odm distributor dental-air medical-air quality">
         <div>
-          <!-- Thumbnail with Standard h-44 Height -->
-          <a href="/articles/20261128-sales-engineering-global-market-sync/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img src="/assets/images/news/20261128-news-market-sync.webp" alt="One Team, Many Markets: Hongrun Marketing × Engineering Global Market Sync" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20261128-sales-engineering-global-market-sync/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261128-news-market-sync.webp" alt="One Team, Many Markets: Hongrun Marketing × Engineering Global Market Sync" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-slate-900/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5 border border-white/10">
               <i class="fa-solid fa-clapperboard text-sky-400 text-[10px]"></i> Official Film · 49s Inside
@@ -604,11 +606,11 @@
       </article>
 
       <!-- ==================== Article (2026-11-11): 2026 Global Brand Film ==================== -->
-      <article data-category="films" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="brand-film corporate manufacturing dental-air medical-air quality global-expansion">
+      <article data-category="films" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="brand-film corporate manufacturing dental-air medical-air quality global-expansion">
         <div>
-          <!-- Thumbnail with Standard h-44 Height -->
-          <a href="/articles/20261111-brand-film-2026/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img src="/assets/images/news/20261128-news-brand-film.webp" alt="Hongrun Technology 2026 Flagship Brand Film" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20261111-brand-film-2026/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261128-news-brand-film.webp" alt="Hongrun Technology 2026 Flagship Brand Film" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" fetchpriority="high" width="720" height="405" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-slate-900/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5 border border-white/10">
               <i class="fa-solid fa-play text-sky-400 text-[10px]"></i> Brand Film · CN 2:36 / EN 2:03
@@ -650,11 +652,11 @@
       </article>
 
       <!-- ==================== Article (2026-10-21): DenTech China 2026 ==================== -->
-      <article data-category="tour-expos" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-md hover:shadow-lg transition overflow-hidden flex flex-col justify-between group relative" data-tags="exhibition dental-air smart-dental-room quality">
+      <article data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="exhibition dental-air smart-dental-room quality">
         <div>
-          <!-- Thumbnail with Standard h-44 Height -->
-          <a href="/articles/20261021-dentech-china-2026/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img src="/assets/images/news/20261128-news-dentech.webp" alt="DenTech China 2026: Hongrun Technology Booth M47-48, M69-70" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="378" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20261021-dentech-china-2026/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261128-news-dentech.webp" alt="DenTech China 2026: Hongrun Technology Booth M47-48, M69-70" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="378" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-rose-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5">
               <i class="fa-solid fa-fire text-amber-300 text-[11px]"></i> Oct 22–25 &middot; Booth M47-70
@@ -695,11 +697,11 @@
       </article>
 
       <!-- ==================== Article 12 (MILESTONE STRESS TESTS RELEASE - 2026-09-26): Silence & Purity ==================== -->
-      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-md hover:shadow-lg transition overflow-hidden flex flex-col justify-between group relative" data-tags="stress-test silence purity iso-8573-1 dental-air quality oil-free-scroll">
+      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="stress-test silence purity iso-8573-1 dental-air quality oil-free-scroll">
         <div>
-          <!-- Thumbnail with Standard h-44 Height -->
-          <a href="/articles/20260926-silence-and-purity-stress-tests/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img src="/assets/images/news/20261128-news-stress-tests.webp" alt="Silence & Purity: The Ultimate Stress Tests" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20260926-silence-and-purity-stress-tests/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261128-news-stress-tests.webp" alt="Silence & Purity: The Ultimate Stress Tests" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-play text-white text-[11px]"></i> 93s Film &middot; Stress Tests</span>
           </a>
@@ -738,10 +740,10 @@
       </article>
 
       <!-- ==================== Article (2026-09-25): 3D Medical Air Simulator ==================== -->
-      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="simulator digital dental-air medical-air wobble-piston piston">
+      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="simulator digital dental-air medical-air wobble-piston piston">
         <div>
-          <a href="/articles/20260925-3d-medical-air-simulator/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img src="/assets/images/news/20261128-news-simulator.webp" alt="3D CAD Simulator: 1,420 RPM Kinematics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
+          <a href="/articles/20260925-3d-medical-air-simulator/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261128-news-simulator.webp" alt="3D CAD Simulator: 1,420 RPM Kinematics" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-emerald-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-cube text-white text-[11px]"></i> 110s 3D CAD &middot; Kinematics</span>
           </a>
@@ -778,10 +780,10 @@
       </article>
 
       <!-- ==================== Article (2026-09-16): World-Class Manufacturing Profile ==================== -->
-      <article data-category="films tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="manufacturing factory capacity quality dental-air medical-air oem-odm">
+      <article data-category="films tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="manufacturing factory capacity quality dental-air medical-air oem-odm">
         <div>
-          <a href="/articles/20260916-world-class-manufacturing-profile/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img src="/assets/images/news/20261128-news-manufacturing.webp" alt="Thirty Years of Dedicated Precision: Inside Hongrun's Manufacturing Base" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
+          <a href="/articles/20260916-world-class-manufacturing-profile/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img src="/assets/images/news/20261128-news-manufacturing.webp" alt="Thirty Years of Dedicated Precision: Inside Hongrun's Manufacturing Base" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="405" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-blue-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-building text-white text-[11px]"></i> 90s Brand Film &middot; Plant Tour</span>
           </a>
@@ -818,11 +820,11 @@
       </article>
 
       <!-- ==================== Article 11 (VIDEO FIRST RELEASE - 2026-09-15): Global Expansion Operational Strategy ==================== -->
-      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 hover:border-brand-blue shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between group relative" data-tags="global-expansion sales-engineering distributor dental-air oem-odm">
+      <article data-category="films whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="global-expansion sales-engineering distributor dental-air oem-odm">
         <div>
-          <!-- Thumbnail with Standard h-44 Height -->
-          <a href="/articles/20260915-global-expansion-operational-strategy/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img data-zoom data-hd="assets/images/news/20261128-news-global-expansion.webp" src="assets/images/news/20261128-news-global-expansion.webp" alt="Hongrun Technology Global Expansion Operational Strategy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="459" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20260915-global-expansion-operational-strategy/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/news/20261128-news-global-expansion.webp" src="assets/images/news/20261128-news-global-expansion.webp" alt="Hongrun Technology Global Expansion Operational Strategy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="459" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-red-600/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-play text-white text-[11px]"></i> 4K Video &middot; Strategy</span>
           </a>
@@ -861,11 +863,11 @@
       </article>
 
       <!-- ==================== Article 10 (FLAGSHIP RELEASE - 2026-09-10): Precision Engineering Meets Agentic Web ==================== -->
-      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg overflow-hidden flex flex-col justify-between group relative" data-tags="webmcp digital manufacturing dental-air quality">
+      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="webmcp digital manufacturing dental-air quality">
         <div>
           <!-- Thumbnail -->
-          <a href="/articles/20260910-precision-manufacturing-meets-agentic-web/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img data-zoom data-hd="assets/images/news/20261128-news-agentic-web.webp" src="assets/images/news/20261128-news-agentic-web.webp" alt="Hongrun Intelligent Hospital Medical Air Plant Room with Digital Twin Telemetry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="402" />
+          <a href="/articles/20260910-precision-manufacturing-meets-agentic-web/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/news/20261128-news-agentic-web.webp" src="assets/images/news/20261128-news-agentic-web.webp" alt="Hongrun Intelligent Hospital Medical Air Plant Room with Digital Twin Telemetry" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="720" height="402" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-microchip text-sky-300"></i> AI &amp; Agentic Web</span>
           </a>
@@ -908,11 +910,11 @@
       </article>
 
       <!-- ==================== Article 00 (2026-09-08): 4 to 8 Dental Chairs Dual Pump Redundancy ==================== -->
-      <article data-category="sizing" class="blog-card bg-white rounded-xl border-2 border-brand-accent shadow-lg overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing dual-pump hospital-central-supply oil-free-scroll quality">
+      <article data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing dual-pump hospital-central-supply oil-free-scroll quality">
         <div>
           <!-- Thumbnail -->
-          <a href="/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/" class="block h-44 bg-slate-50 relative overflow-hidden cursor-pointer border-b border-slate-100">
-            <img data-zoom data-hd="assets/images/products/hd/HYTG-300.webp" src="assets/images/news/news_13_hytg300_hero.webp" alt="4 to 8 Dental Chairs Dual Pump Redundancy HYTG-300" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1920" height="1534" />
+          <a href="/articles/20260908-4-to-8-dental-chairs-dual-pump-redundancy/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/products/hd/HYTG-300.webp" src="assets/images/news/news_13_hytg300_hero.webp" alt="4 to 8 Dental Chairs Dual Pump Redundancy HYTG-300" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1920" height="1534" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-accent/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-server text-amber-300"></i> N+1 Redundancy</span>
           </a>
@@ -953,11 +955,11 @@
       </article>
 
       <!-- ==================== Article 0 (2026-09-05): 1 to 3 Dental Chairs Sizing Guide ==================== -->
-      <article data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing piston quality">
+      <article data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing piston quality">
         <div>
           <!-- Thumbnail -->
-          <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_12_1to3chairs_blueprint.webp" src="assets/images/news/news_12_1to3chairs_blueprint.webp" alt="1 to 3 Dental Chairs Sizing Guide Blueprint" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
+          <a href="/articles/20260905-1-to-3-dental-chairs-compressor-selection-guide/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/news/news_12_1to3chairs_blueprint.webp" src="assets/images/news/news_12_1to3chairs_blueprint.webp" alt="1 to 3 Dental Chairs Sizing Guide Blueprint" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/90 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-calculator text-amber-300"></i> Clinical Sizing</span>
           </a>
@@ -997,11 +999,11 @@
       </article>
 
       <!-- ==================== Article 0 (FLAGSHIP WHITEPAPER - 2026-09-02): Dental Air Purity & HY Series Engineering Guide ==================== -->
-      <article data-category="whitepapers sizing" class="blog-card bg-white rounded-xl border-2 border-brand-blue shadow-lg overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air iso-8573-1 purity sizing whitepaper oil-free-scroll">
+      <article data-category="whitepapers sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air iso-8573-1 purity sizing whitepaper oil-free-scroll">
         <div>
           <!-- Thumbnail -->
-          <a href="/articles/20260902-dental-air-purity-engineering-guide/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom src="assets/images/products/hy-family-portfolio.webp?v=20260902_v4" data-hd="assets/images/products/hy-family-portfolio.webp?v=20260902_v4" alt="Hongrun Medical Dental Compressor Family Portfolio" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="2560" height="1280" />
+          <a href="/articles/20260902-dental-air-purity-engineering-guide/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom src="/assets/images/news/20261128-news-hy-family.webp" data-hd="assets/images/products/hy-family-portfolio.webp?v=20260902_v4" alt="Hongrun Medical Dental Compressor Family Portfolio" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="2560" height="1280" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white text-[11px] font-bold bg-brand-blue/85 backdrop-blur px-2.5 py-1 rounded shadow-md flex items-center gap-1.5"><i class="fa-solid fa-file-waveform text-sky-300"></i> Engineering Whitepaper</span>
           </a>
@@ -1041,11 +1043,11 @@
       </article>
 
       <!-- ==================== Article 1 (LATEST RELEASE - 2026-08-25): HVS Dental Suction 3D Exploded Anatomy ==================== -->
-      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-teal-500/40 shadow-md overflow-hidden flex flex-col justify-between group relative" data-tags="dental-suction dental-air anatomy whitepaper">
+      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="dental-suction dental-air anatomy whitepaper">
         <div>
           <!-- 3D Exploded View Thumbnail -->
-          <a href="/articles/20260825-dental-suction-exploded-anatomy/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/exploded/02-hvs-suction-exploded.webp" src="assets/images/exploded/02-hvs-suction-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of HVS Dental Vacuum System" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
+          <a href="/articles/20260825-dental-suction-exploded-anatomy/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/exploded/02-hvs-suction-exploded.webp" src="assets/images/exploded/02-hvs-suction-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of HVS Dental Vacuum System" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/90 text-[11px] font-medium bg-black/60 backdrop-blur px-2 py-0.5 rounded flex items-center gap-1">
               <i class="fa-solid fa-fan text-teal-300"></i> 3D Blueprint
@@ -1086,11 +1088,11 @@
       </article>
 
       <!-- ==================== Article 2 (FEATURED WHITEPAPER - 2026-08-24): Air Compressor 3D CAD Exploded Anatomy ==================== -->
-      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border-2 border-brand-blue/40 shadow-md overflow-hidden flex flex-col justify-between group relative" data-tags="compressor oil-free-scroll anatomy dental-air whitepaper">
+      <article data-category="whitepapers" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="compressor oil-free-scroll anatomy dental-air whitepaper">
         <div>
           <!-- 3D Exploded View Thumbnail -->
-          <a href="/articles/20260820-compressor-exploded-anatomy/" class="block h-44 bg-white relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.webp" src="assets/images/exploded/01-hy-compressor-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of Medical Oil-Free Compressor" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
+          <a href="/articles/20260820-compressor-exploded-anatomy/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/exploded/01-hy-compressor-exploded.webp" src="assets/images/exploded/01-hy-compressor-exploded.webp" alt="3D CAD Exploded Engineering Anatomy of Medical Oil-Free Compressor" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1376" height="768" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/90 text-[11px] font-medium bg-black/60 backdrop-blur px-2 py-0.5 rounded flex items-center gap-1">
               <i class="fa-solid fa-cube text-brand-sky"></i> 3D Blueprint
@@ -1132,11 +1134,11 @@
       </article>
 
       <!-- ==================== Article 3 (ID 11): 15 Dental Chairs Sizing Guide ==================== -->
-      <article id="article-11" data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="dental-air sizing hospital-central-supply quality">
+      <article id="article-11" data-category="sizing" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="dental-air sizing hospital-central-supply quality">
         <div>
-          <!-- Clean 16:10 Aspect Thumbnail -->
-          <div class="h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_11_15chairs_1.webp" src="assets/images/news/news_11_15chairs_1.webp" alt="15 Dental Chairs Engineering Sizing" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1080" height="559" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <div class="news-cover relative overflow-hidden bg-slate-900 cursor-pointer">
+            <img data-zoom data-hd="assets/images/news/news_11_15chairs_1.webp" src="assets/images/news/news_11_15chairs_1.webp" alt="15 Dental Chairs Engineering Sizing" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="1080" height="559" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 4 Photos
@@ -1177,11 +1179,11 @@
       </article>
 
       <!-- ==================== Article 2 (ID 8): Beijing Quality Tour ==================== -->
-      <article id="article-8" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="quality-tour quality manufacturing dental-air medical-air">
+      <article id="article-8" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="quality-tour quality manufacturing dental-air medical-air">
         <div>
-          <!-- Clean 16:10 Aspect Thumbnail -->
-          <a href="/articles/20260715-beijing-quality-tour/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_8_beijing_1.webp" src="assets/images/news/news_8_beijing_1.webp" alt="Hongrun Quality Tour Beijing" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="553" height="415" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20260715-beijing-quality-tour/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/news/news_8_beijing_1.webp" src="assets/images/news/news_8_beijing_1.webp" alt="Hongrun Quality Tour Beijing" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="553" height="415" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 3 Photos
@@ -1222,11 +1224,11 @@
       </article>
 
       <!-- ==================== Article 3 (ID 10): Dental South China Expo ==================== -->
-      <article id="article-10" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="exhibition dental-air quality">
+      <article id="article-10" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="exhibition dental-air quality">
         <div>
-          <!-- Clean 16:10 Aspect Thumbnail -->
-          <a href="/articles/20260728-dental-south-china-expo/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_10_expo_2.webp" src="assets/images/news/news_10_expo_2.webp" alt="Dental South China Expo" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="553" height="369" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20260728-dental-south-china-expo/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/news/news_10_expo_2.webp" src="assets/images/news/news_10_expo_2.webp" alt="Dental South China Expo" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="553" height="369" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 4 Photos
@@ -1267,11 +1269,11 @@
       </article>
 
       <!-- ==================== Article 4 (ID 9): Jinan Quality Tour ==================== -->
-      <article id="article-9" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between group" data-tags="medical-air hospital-central-supply quality-tour quality dental-air">
+      <article id="article-9" data-category="tour-expos" class="blog-card bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group relative" data-tags="medical-air hospital-central-supply quality-tour quality dental-air">
         <div>
-          <!-- Clean 16:10 Aspect Thumbnail -->
-          <a href="/articles/20260701-jinan-medical-hub/" class="block h-44 bg-slate-900 relative overflow-hidden cursor-pointer">
-            <img data-zoom data-hd="assets/images/news/news_9_jinan_1.webp" src="assets/images/news/news_9_jinan_1.webp" alt="Hongrun Quality Tour Jinan" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="450" height="256" />
+          <!-- Thumbnail: unified 16:9 cover -->
+          <a href="/articles/20260701-jinan-medical-hub/" class="news-cover block relative overflow-hidden bg-slate-900">
+            <img data-zoom data-hd="assets/images/news/news_9_jinan_1.webp" src="assets/images/news/news_9_jinan_1.webp" alt="Hongrun Quality Tour Jinan" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" width="450" height="256" />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
             <span class="absolute bottom-2.5 right-3 text-white/80 text-[11px] font-medium bg-black/50 backdrop-blur px-2 py-0.5 rounded">
               <i class="fa-solid fa-camera"></i> 4 Photos

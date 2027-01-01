@@ -58,7 +58,7 @@ Martin Chen · Hongrun Technology International Team
 
 Direct Answer: Modern Dental Group (HKEX: 3600) grew from a 1986 Hong Kong prosthetics lab into a HK$3.74 billion (2025, +11.1%) dental prosthetics network with a 55.8% gross margin by doing three things at once: moving production to Shenzhen, Dongguan and now Vietnam and Thailand; buying the European, Australian and North American distributors it had previously supplied (Labocast 2011, Permadental 2013, Elysee 2014, Southern Cross 2015, MicroDental 2016, Hexa Ceram 2025); and centralising digital design and manufacturing so that more cases arrive as intraoral-scan files — 1,039,188 digital solution cases in 2025, +32.7% on the same reporting basis, roughly 35–40% of volume. The transferable lesson for equipment suppliers is that once a customer’s workflow becomes digital infrastructure, buying shifts from unit price to verified capacity, air quality, redundancy and compliance files.
 
-Design on screen, delivery by hand. Two views of the same workflow inside MicroDental Laboratories, Modern Dental’s North American network: digital design of a multi-unit restoration (left) and finished cases being packed for shipping (right). The group’s competitive edge lives in both halves at once — centralised digital production and a local front end that dentists know by name. Image: MicroDental Laboratories (microdental.com), a Modern Dental Group subsidiary.FIG.01
+The product at the end of the chain. An all-on-6 zirconia implant bridge from MicroDental Laboratories, Modern Dental’s North American laboratory network — a full-arch, implant-supported restoration of the kind that is still designed, finished and delivered by a local laboratory. Image: MicroDental Laboratories (microdental.com), a Modern Dental Group subsidiary.FIG.01
 
 A 39-year channel-building benchmark, in numbers · 用公开数字读懂现代牙科
 
@@ -647,7 +647,7 @@ LinkedIn · More Industry Insights
  阅读时长 ≈ 26 分钟
  English 版
 
-_设计在屏幕上完成，交付仍靠人。现代牙科北美网络 MicroDental Laboratories 内同一套流程的两个切面：多单位修复体的数字设计（左），以及完成病例的打包发运（右）。这家集团的竞争力恰恰在于两头都要有——中央化的数字生产，加上牙医叫得出名字的本地前端。图片来源：MicroDental Laboratories（microdental.com），现代牙科集团子公司。FIG.01_
+_链条尽头的那件东西。现代牙科北美实验室网络 MicroDental Laboratories 的一件 all-on-6 氧化锆种植桥——全牙弓、种植支持的修复体，正是仍需由本地技工所设计、精修与交付的那一类工作。图片来源：MicroDental Laboratories（microdental.com），现代牙科集团子公司。FIG.01_
 
 用公开数字读懂 39 年渠道建造 · A 39-year channel-building benchmark
 
