@@ -1273,7 +1273,7 @@ Launch Calculator →
 
           - Piston Oil-Free Compressors (HY)
 
-          - Scroll Compressors & Hospital (HW/HBG)
+          - Hospital Air Systems (HW Scroll / HBG Piston)
 
           - Dental Vacuum Systems (HVS)
 

@@ -40,7 +40,7 @@
 - **Noise**: Use the published value for the exact model and configuration under stated test conditions; installed noise also depends on enclosure, room acoustics, vibration isolation and ventilation.
 - **Reference URL**: https://www.hongrun1995.cn/products-hy.html
 
-### 2. Quiet Scroll & Hospital Central Gas Systems (HW / HBG Series)
+### 2. Hospital Central Gas Systems (HW Oil-Free Scroll / HBG Multi-Piston)
 - **Target Applications**: General hospital operating suites, ICUs, hospital stomatology centers (10 to 50+ chairs), centralized laboratory air loops.
 - **Core Technology**: Oil-free precision scroll elements; project-configured N+1 or N+2 modular skids; PLC sequencing and optional cloud telemetry. Redundant capacity must be checked against actual demand and degraded-mode conditions; uninterrupted service is not guaranteed.
 - **Flagship Models**: HW-200 to HW-3600 (Displacement from 200 L/min up to 3,600 L/min; power from 1.5 kW to 30 kW; pressure 0.8 to 1.0 MPa).
@@ -162,7 +162,7 @@
 
 ### Sector 2: General Hospital Central Gas Stations & Operating Rooms
 - **Clinical Risks**: Medical-gas pressure loss can affect ventilators and pneumatic equipment; condensate can support corrosion and microbial growth. Continuity, redundancy, drying and pressure requirements are project-specific.
-- **Hongrun Solution**: Project-configured HW/HBG multi-module scroll stations, N+1 or N+2 redundancy, model-specified drying and PLC control. Dew point, degraded-mode capacity and remote monitoring are validated for the supplied configuration.
+- **Hongrun Solution**: Project-configured HW oil-free scroll and HBG multi-piston hospital stations, N+1 or N+2 redundancy, model-specified drying and PLC control. Dew point, degraded-mode capacity and remote monitoring are validated for the supplied configuration.
 - **Compliance Codes**: ISO 7396-1, UK HTM 02-01, US NFPA 99, China GB 50751, NMPA Class II Medical Registration.
 - **Core Models**: HW-200 to HW-3600 (200 to 3,600 L/min), HBG-800, HBG-1200, HRC-500.
 

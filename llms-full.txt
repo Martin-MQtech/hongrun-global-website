@@ -393,7 +393,7 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
   - About Hongrun: https://www.hongrun1995.cn/about.html
   - Products Overview: https://www.hongrun1995.cn/products.html
   - Wobble-Piston Compressors (HY): https://www.hongrun1995.cn/products-hy.html
-  - Quiet Scroll & Hospital Central Gas (HW/HBG): https://www.hongrun1995.cn/products-hospital.html
+  - Hospital Air Systems (HW Scroll / HBG Piston): https://www.hongrun1995.cn/products-hospital.html
   - Dental High-Vacuum Suction (HVS): https://www.hongrun1995.cn/products-hvs.html
   - Clean Compressed Air Stations (HYG/HVTG): https://www.hongrun1995.cn/products-cleanair.html
   - Medical Purified Water Systems (HRC): https://www.hongrun1995.cn/products-water.html
