@@ -179,6 +179,7 @@
 
       <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
         <form id="localRfqForm" action="https://formspree.io/f/mqazkndr" method="post" class="space-y-4">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
           <input type="hidden" name="_subject" value="Multilingual Engineering RFQ (AR)"/>
           <input type="hidden" name="lead_source" value="multilingual-ar-rfq"/>
           <input type="hidden" name="landing_page" value=""/>
@@ -187,17 +188,17 @@
           <input type="hidden" name="utm_medium" value=""/>
           <input type="hidden" name="utm_campaign" value=""/>
           <div class="grid md:grid-cols-2 gap-4">
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">الاسم الكامل *</label><input required name="name" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">البريد الإلكتروني للعمل / العيادة *</label><input required name="email" type="email" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-name" class="block text-xs font-bold text-slate-700 mb-1">الاسم الكامل *</label><input id="rfq-name" required name="name" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-email" class="block text-xs font-bold text-slate-700 mb-1">البريد الإلكتروني للعمل / العيادة *</label><input id="rfq-email" required name="email" type="email" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
           </div>
           <div class="grid md:grid-cols-3 gap-4">
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">الدولة / المدينة</label><input name="country" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">خط المنتجات المطلوب</label><select name="product" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white"><option>ضواغط الأسنان HY / HYT</option><option>أنظمة الشفط المركزي HVS</option><option>محطات المستشفيات HW Scroll</option><option>محطات التجفيف HYG</option><option>توزيع / OEM</option></select></div>
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">عدد كراسي الأسنان (إن وجد)</label><input name="chair_capacity" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-country" class="block text-xs font-bold text-slate-700 mb-1">الدولة / المدينة</label><input id="rfq-country" name="country" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-product" class="block text-xs font-bold text-slate-700 mb-1">خط المنتجات المطلوب</label><select id="rfq-product" name="product" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white"><option>ضواغط الأسنان HY / HYT</option><option>أنظمة الشفط المركزي HVS</option><option>محطات المستشفيات HW Scroll</option><option>محطات التجفيف HYG</option><option>توزيع / OEM</option></select></div>
+            <div><label for="rfq-chairs" class="block text-xs font-bold text-slate-700 mb-1">عدد كراسي الأسنان (إن وجد)</label><input id="rfq-chairs" name="chair_capacity" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
           </div>
-          <div><label class="block text-xs font-bold text-slate-700 mb-1">المتطلبات الفنية والكمية المطلوبة *</label><textarea required name="message" rows="4" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"></textarea></div>
+          <div><label for="rfq-message" class="block text-xs font-bold text-slate-700 mb-1">المتطلبات الفنية والكمية المطلوبة *</label><textarea id="rfq-message" required name="message" rows="4" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"></textarea></div>
           <div class="flex flex-wrap items-center gap-4">
-            <button type="submit" class="bg-brand-blue hover:bg-brand-deep text-white font-bold text-sm px-6 py-3 rounded-lg transition cursor-pointer">إرسال طلب عرض السعر</button>
+            <button type="submit" class="bg-brand-blue hover:bg-brand-deep text-white font-bold text-sm px-6 py-3 rounded-lg transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">إرسال طلب عرض السعر</button>
             <a href="https://wa.me/8613964416725?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D9%87%D9%88%D9%86%D8%BA%20%D8%B1%D9%88%D9%86%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D8%AD%D9%88%D9%84%3A%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%88%D8%B4%D8%B1%D8%A7%D9%83%D8%A9%20%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%20%28AR%29." target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-700 hover:underline inline-flex items-center gap-1.5"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
             <a href="mailto:martinchen@hongrun1995.cn?subject=%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9%20%D9%88%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%3A%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%88%D8%B4%D8%B1%D8%A7%D9%83%D8%A9%20%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%20%28AR%29&amp;body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D9%87%D9%88%D9%86%D8%BA%20%D8%B1%D9%88%D9%86%D8%8C%0A%0A%D8%A3%D9%87%D8%AA%D9%85%20%D8%A8%D9%80%3A%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%88%D8%B4%D8%B1%D8%A7%D9%83%D8%A9%20%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%20%28AR%29%0A%D8%B9%D8%AF%D8%AF%20%D9%83%D8%B1%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%2F%20%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%3A%20%0A%D8%A7%D9%84%D8%AC%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AF%D8%AF%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%20%28220V%2F380V%20-%2050%2F60Hz%29%3A%20%0A%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9%20%2F%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%3A%20%0A" class="text-sm font-bold text-brand-blue hover:underline inline-flex items-center gap-1.5"><i class="fa-solid fa-envelope"></i> مراسلة الهندسة</a>
           </div>
@@ -217,8 +218,21 @@
           f.addEventListener("submit", function(e) {
             e.preventDefault();
             var st = document.getElementById("localRfqStatus");
+            var submitBtn = f.querySelector('button[type="submit"]');
+            var origText = submitBtn ? submitBtn.textContent : "";
+            if (submitBtn) {
+              submitBtn.disabled = true;
+              submitBtn.textContent = "جاري الإرسال...";
+            }
             var data = new FormData(f);
-            fetch(f.action, { method: "POST", body: data, headers: { "Accept": "application/json" } })
+            var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+            var timeoutId = controller ? setTimeout(function() { controller.abort(); }, 15000) : null;
+            fetch(f.action, {
+              method: "POST",
+              body: data,
+              headers: { "Accept": "application/json" },
+              signal: controller ? controller.signal : undefined
+            })
               .then(function(r) {
                 if (!r.ok) throw new Error("HTTP " + r.status);
                 st.className = "text-xs font-semibold text-emerald-700";
@@ -228,6 +242,13 @@
               .catch(function() {
                 st.className = "text-xs font-semibold text-amber-700";
                 st.textContent = "تعذر إرسال النموذج. يرجى التواصل معنا مباشرة عبر WhatsApp أو مراسلة الهندسة.";
+              })
+              .finally(function() {
+                if (timeoutId) clearTimeout(timeoutId);
+                if (submitBtn) {
+                  submitBtn.disabled = false;
+                  submitBtn.textContent = origText;
+                }
               });
           });
         })();

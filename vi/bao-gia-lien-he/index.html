@@ -178,6 +178,7 @@
 
       <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
         <form id="localRfqForm" action="https://formspree.io/f/mqazkndr" method="post" class="space-y-4">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
           <input type="hidden" name="_subject" value="Multilingual Engineering RFQ (VI)"/>
           <input type="hidden" name="lead_source" value="multilingual-vi-rfq"/>
           <input type="hidden" name="landing_page" value=""/>
@@ -186,38 +187,69 @@
           <input type="hidden" name="utm_medium" value=""/>
           <input type="hidden" name="utm_campaign" value=""/>
           <div class="grid md:grid-cols-2 gap-4">
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">Họ và Tên *</label><input required name="name" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">Email Công Ty / Phòng Khám *</label><input required name="email" type="email" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-name" class="block text-xs font-bold text-slate-700 mb-1">Họ và Tên *</label><input id="rfq-name" required name="name" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-email" class="block text-xs font-bold text-slate-700 mb-1">Email Công Ty / Phòng Khám *</label><input id="rfq-email" required name="email" type="email" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
           </div>
           <div class="grid md:grid-cols-3 gap-4">
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">Quốc Gia / Thành Phố (VD: Vietnam - HCM / Hà Nội)</label><input name="country" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">Dòng Sản Phẩm Quan Tâm</label><select name="product" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white"><option>HY / HYT Dental Compressor</option><option>HVS Dental Suction</option><option>HW Hospital Scroll System</option><option>HYG Clean Air Dryer</option><option>OEM / Distributor</option></select></div>
-            <div><label class="block text-xs font-bold text-slate-700 mb-1">Số Ghế Nha Khoa (Nếu Có)</label><input name="chair_capacity" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-country" class="block text-xs font-bold text-slate-700 mb-1">Quốc Gia / Thành Phố (VD: Vietnam - HCM / Hà Nội)</label><input id="rfq-country" name="country" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
+            <div><label for="rfq-product" class="block text-xs font-bold text-slate-700 mb-1">Dòng Sản Phẩm Quan Tâm</label><select id="rfq-product" name="product" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white"><option>HY / HYT Dental Compressor</option><option>HVS Dental Suction</option><option>HW Hospital Scroll System</option><option>HYG Clean Air Dryer</option><option>OEM / Distributor</option></select></div>
+            <div><label for="rfq-chairs" class="block text-xs font-bold text-slate-700 mb-1">Số Ghế Nha Khoa (Nếu Có)</label><input id="rfq-chairs" name="chair_capacity" type="text" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"/></div>
           </div>
-          <div><label class="block text-xs font-bold text-slate-700 mb-1">Yêu Cầu Kỹ Thuật / Số Lượng *</label><textarea required name="message" rows="4" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"></textarea></div>
+          <div><label for="rfq-message" class="block text-xs font-bold text-slate-700 mb-1">Yêu Cầu Kỹ Thuật / Số Lượng *</label><textarea id="rfq-message" required name="message" rows="4" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"></textarea></div>
           <div class="flex flex-wrap items-center gap-4">
-            <button type="submit" class="bg-brand-blue hover:bg-brand-deep text-white font-bold text-sm px-6 py-3 rounded-lg transition cursor-pointer">Gửi Yêu Cầu Báo Giá</button>
+            <button type="submit" class="bg-brand-blue hover:bg-brand-deep text-white font-bold text-sm px-6 py-3 rounded-lg transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">Gửi Yêu Cầu Báo Giá</button>
             <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-emerald-700 hover:underline">WhatsApp</a>
           </div>
           <p id="localRfqStatus" class="text-xs font-semibold hidden"></p>
         </form>
         <script>
-        document.getElementById("localRfqForm").addEventListener("submit", function(e) {
-          e.preventDefault();
-          var f = e.target, st = document.getElementById("localRfqStatus");
-          var data = new FormData(f);
-          fetch(f.action, { method: "POST", body: data, headers: { "Accept": "application/json" } })
-            .then(function(r) {
-              if (!r.ok) throw new Error("HTTP " + r.status);
-              st.className = "text-xs font-semibold text-emerald-700";
-              st.textContent = "\u0110\u00e3 g\u1eedi y\u00eau c\u1ea7u th\u00e0nh c\u00f4ng! \u0110\u1ed9i ng\u0169 Hongrun s\u1ebd ph\u1ea3n h\u1ed3i s\u1edbm.";
-              f.reset();
+        (function() {
+          var f = document.getElementById("localRfqForm");
+          if (!f) return;
+          var sp = new URLSearchParams(window.location.search);
+          var setVal = function(n, v) { var el = f.querySelector('input[name="' + n + '"]'); if (el) el.value = v || ""; };
+          setVal("landing_page", window.location.href);
+          try { setVal("referrer_host", document.referrer ? new URL(document.referrer).hostname : ""); } catch (err) {}
+          setVal("utm_source", sp.get("utm_source"));
+          setVal("utm_medium", sp.get("utm_medium"));
+          setVal("utm_campaign", sp.get("utm_campaign"));
+          f.addEventListener("submit", function(e) {
+            e.preventDefault();
+            var st = document.getElementById("localRfqStatus");
+            var submitBtn = f.querySelector('button[type="submit"]');
+            var origText = submitBtn ? submitBtn.textContent : "";
+            if (submitBtn) {
+              submitBtn.disabled = true;
+              submitBtn.textContent = "Đang gửi...";
+            }
+            var data = new FormData(f);
+            var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+            var timeoutId = controller ? setTimeout(function() { controller.abort(); }, 15000) : null;
+            fetch(f.action, {
+              method: "POST",
+              body: data,
+              headers: { "Accept": "application/json" },
+              signal: controller ? controller.signal : undefined
             })
-            .catch(function() {
-              st.className = "text-xs font-semibold text-amber-700";
-              st.textContent = "Kh\u00f4ng th\u1ec3 g\u1eedi bi\u1ec3u m\u1eabu. Vui l\u00f2ng li\u00ean h\u1ec7 tr\u1ef1c ti\u1ebfp qua WhatsApp ho\u1eb7c Email.";
-            });
-        });
+              .then(function(r) {
+                if (!r.ok) throw new Error("HTTP " + r.status);
+                st.className = "text-xs font-semibold text-emerald-700";
+                st.textContent = "\u0110\u00e3 g\u1eedi y\u00eau c\u1ea7u th\u00e0nh c\u00f4ng! \u0110\u1ed9i ng\u0169 Hongrun s\u1ebd ph\u1ea3n h\u1ed3i s\u1edbm.";
+                f.reset();
+              })
+              .catch(function() {
+                st.className = "text-xs font-semibold text-amber-700";
+                st.textContent = "Kh\u00f4ng th\u1ec3 g\u1eedi bi\u1ec3u m\u1eabu. Vui l\u00f2ng li\u00ean h\u1ec7 tr\u1ef1c ti\u1ebfp qua WhatsApp ho\u1eb7c Email.";
+              })
+              .finally(function() {
+                if (timeoutId) clearTimeout(timeoutId);
+                if (submitBtn) {
+                  submitBtn.disabled = false;
+                  submitBtn.textContent = origText;
+                }
+              });
+          });
+        })();
         </script>
       </div>
 

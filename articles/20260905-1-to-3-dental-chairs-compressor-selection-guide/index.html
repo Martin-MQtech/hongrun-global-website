@@ -182,7 +182,7 @@
       "name": "How much air flow (CFM / L/min) is required for 1 to 3 dental chairs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For preliminary dental planning, use Q = chairs × 50 L/min × k, with k = 0.70 as a project assumption rather than an ISO or NFPA rule. This gives 35 L/min for 1 chair, 70 L/min for 2 chairs and 105 L/min for 3 chairs. Confirm instrument demand, reference pressure and simultaneous use before selecting a compressor; catalogue candidates include HY-100, HY-200 and HY-300 subject to configuration and installed-condition verification."
+        "text": "A nominal allowance of 50 L/min per chair at the stated reference pressure is used only for preliminary planning. Applying a project diversity factor (k, default 0.70): · 1 Chair: Q = 1 × 50 × 0.70 = 35 L/min. · 2 Chairs: Q = 2 × 50 × 0.70 = 70 L/min. · 3 Chairs: Q = 3 × 50 × 0.70 = 105 L/min. These are planning loads, not a standard requirement; confirm the selected model against measured or credible peak demand, pressure losses and duty."
       }
     },
     {
@@ -190,7 +190,7 @@
       "name": "Why is a 38L air tank superior to a 24L tank for a 2-chair dental clinic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At the same pressure, a 38L receiver holds 58.3% more nominal air than a 24L receiver, which may moderate cycling and pressure fluctuation for the same demand and pressure band. The standard HY-200 receiver is 38L; 24L and 32L are OEM-confirmed custom options. Actual starts per hour, temperature and component life depend on demand, control settings, ventilation and maintenance, so no fixed cycle-rate or lifespan guarantee is implied."
+        "text": "The 38L receiver standard on the Hongrun HY-200 provides 58.3% more nominal air storage than a 24L receiver. Actual cycling frequency, motor temperature, pressure stability and component life depend on demand, pressure settings, ambient conditions and the complete installation; no fixed starts-per-hour, temperature reduction or service-life guarantee is implied."
       }
     },
     {
@@ -198,7 +198,7 @@
       "name": "What are the acoustic and cabinet ventilation requirements for under-counter dental compressors?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Under-counter installations must follow the selected model's clearance and ventilation instructions and the site HVAC design. Verify airflow, ambient temperature, service access and installed sound level; cabinet noise cannot be inferred solely from the catalogue sound-pressure value."
+        "text": "Under-counter installations require at least 150 mm perimeter clearance and dual diagonal ventilation louvers of at least 300 × 200 mm (bottom intake, top exhaust fan rated for ≥ 180 m^3/h). Operating ambient cabinet temperature must remain below 40°C to prevent desiccant dryer saturation and thermal protection trips, maintaining sound emissions at ≤ 55 dB(A)."
       }
     },
     {
@@ -206,7 +206,7 @@
       "name": "What does ISO 8573-1 Class 0 mean for small dental clinics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ISO 8573-1 Class 0 is a total-oil classification and does not establish sterility or microbial control. TÜV Rheinland certificate AK 50528335 0001, report CN21HFR2 001, documents total oil <0.003 mg/m³ for complete HW-200 through HW-3600 scroll units only. It does not cover HY/HYT/HYTG, HYG/HVTG, bare ZB/4V heads, HVS, HRC, competitors or unspecified OEM assemblies. Review each selected model's documentation and applicable dental air requirements."
+        "text": "Class 0 is an ISO purity classification for total oil, not a universal legal mandate for every installation. HY compressors are oil-free by design, which helps reduce aerosol contamination affecting bonding and handpiece bearings. Hongrun's TÜV Rheinland certificate AK 50528335 0001 documents total-oil Class 0 for complete HW-200 through HW-3600 scroll units; it does not cover the HY piston family. Review the selected HY model's test documentation and applicable dental air requirements."
       }
     }
   ]
@@ -488,7 +488,15 @@
     </div>
 
     <!-- Section 2 -->
-    <h2>2. Preliminary Dental Air Planning: Demand Before Watts</h2>
+    <div class="not-prose my-7 rounded-xl border border-slate-200 bg-slate-50/90 px-5 py-4 sm:flex sm:items-center sm:justify-between sm:gap-5">
+  <div class="min-w-0">
+    <p class="text-[11px] font-semibold uppercase tracking-wider text-sky-700 m-0">Interactive Sizing Tool</p>
+    <p class="text-sm font-semibold text-slate-900 mt-1 mb-0.5">Dental Air Compressor Calculator (1–12 Chairs)</p>
+    <p class="text-xs text-slate-600 m-0 leading-relaxed">Enter your chair count and diversity factor to estimate preliminary L/min and CFM demand before comparing HY-100 (24L) and HY-200 (38L).</p>
+  </div>
+  <a href="/tools/dental-air-compressor-calculator/" class="mt-3 sm:mt-0 inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white no-underline hover:bg-sky-700 transition-colors">Open Calculator &rarr;</a>
+</div>
+<h2>2. Preliminary Dental Air Planning: Demand Before Watts</h2>
     <p>
       A frequent error is sizing a compressor solely by motor power (for example, assuming "0.75 kW is always enough for 2 chairs"). Selection must start with the instrument list, operating pressure and plausible simultaneous use, then compare documented compressor delivery and the complete installation:
     </p>
@@ -562,7 +570,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 flex flex-col justify-between hover:border-brand-blue transition">
         <div>
           <div class="h-52 bg-slate-50 rounded-xl overflow-hidden mb-4 p-3 flex items-center justify-center border border-slate-100 relative">
-            <img data-zoom data-hd="../../assets/images/products/hd/HY-100.webp" src="../../assets/images/products/hd/HY-100.webp" alt="Hongrun HY-100 0.55kW 24L Dental Air Compressor" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1600" height="1600" />
+            <img data-zoom data-hd="../../assets/images/products/intl/HY-100.webp" src="../../assets/images/products/intl/HY-100.webp" alt="Hongrun HY-100 0.55kW 24L Dental Air Compressor" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1600" height="1600" />
             <span class="absolute top-3 left-3 bg-brand-blue text-white text-[11px] font-bold px-2 py-0.5 rounded uppercase">Solo Chair Benchmark</span>
           </div>
           <h3 class="font-display font-bold text-lg text-brand-dark mb-1">Hongrun HY-100 (0.55 kW / 0.75 HP)</h3>
@@ -596,7 +604,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 flex flex-col justify-between hover:border-emerald-600 transition">
         <div>
           <div class="h-52 bg-slate-50 rounded-xl overflow-hidden mb-4 p-3 flex items-center justify-center border border-slate-100 relative">
-            <img data-zoom data-hd="../../assets/images/products/hd/HY-200.webp" src="../../assets/images/products/hd/HY-200.webp" alt="Hongrun HY-200 0.75kW 38L Horizontal Dental Compressor" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1920" height="1534" />
+            <img data-zoom data-hd="../../assets/images/products/intl/HY-200.webp" src="../../assets/images/products/intl/HY-200.webp" alt="Hongrun HY-200 0.75kW 38L Horizontal Dental Compressor" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1920" height="1534" />
             <span class="absolute top-3 left-3 bg-emerald-700 text-white text-[11px] font-bold px-2 py-0.5 rounded uppercase">Dual-Chair Standard Benchmark</span>
           </div>
           <h4 class="font-display font-bold text-lg text-brand-dark mb-1">Hongrun HY-200 (0.75 kW / 1.0 HP)</h4>
@@ -898,7 +906,7 @@
         <div class="bg-white rounded-2xl border-2 border-slate-200 shadow-md p-6 flex flex-col justify-between hover:border-brand-blue transition">
           <div>
             <div class="h-48 bg-slate-50 rounded-xl overflow-hidden mb-4 p-3 flex items-center justify-center border border-slate-100 relative">
-              <img data-zoom data-hd="../../assets/images/products/hd/HY-100.webp" src="../../assets/images/products/hd/HY-100.webp" alt="HY-100 0.55kW 24L 卧式矮罐空压机" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1600" height="1600" />
+              <img data-zoom data-hd="../../assets/images/products/intl/HY-100.webp" src="../../assets/images/products/intl/HY-100.webp" alt="HY-100 0.55kW 24L 卧式矮罐空压机" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1600" height="1600" />
               <span class="absolute top-3 left-3 bg-brand-blue text-white text-[11px] font-bold px-2 py-0.5 rounded">单椅移动/地柜专家</span>
             </div>
             <h4 class="font-bold text-base text-slate-900 mb-1 font-sans">HY-100（0.55 kW · 24L 卧式矮罐）</h4>
@@ -935,7 +943,7 @@
         <div class="bg-white rounded-2xl border-2 border-emerald-500/50 shadow-md p-6 flex flex-col justify-between hover:border-emerald-600 transition">
           <div>
             <div class="h-48 bg-slate-50 rounded-xl overflow-hidden mb-4 p-3 flex items-center justify-center border border-slate-100 relative">
-              <img data-zoom data-hd="../../assets/images/products/hd/HY-200.webp" src="../../assets/images/products/hd/HY-200.webp" alt="HY-200 0.75kW 38L 卧式储气罐空压机" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1920" height="1534" />
+              <img data-zoom data-hd="../../assets/images/products/intl/HY-200.webp" src="../../assets/images/products/intl/HY-200.webp" alt="HY-200 0.75kW 38L 卧式储气罐空压机" class="max-h-full max-w-full object-contain cursor-pointer hover:scale-105 transition duration-300" decoding="async" loading="lazy" width="1920" height="1534" />
               <span class="absolute top-3 left-3 bg-emerald-700 text-white text-[11px] font-bold px-2 py-0.5 rounded">双椅标准基准机型</span>
             </div>
             <h4 class="font-bold text-base text-slate-900 mb-1 font-sans">HY-200（0.75 kW · 38L 升级卧式罐）</h4>

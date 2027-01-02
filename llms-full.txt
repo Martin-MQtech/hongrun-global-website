@@ -389,16 +389,55 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
   - `HVS-30`: https://www.hongrun1995.cn/products/hvs-30/ (`https://www.hongrun1995.cn/products/hvs-30/index.md`)
 - **Flagship Architecture**:
   - ISO 8573-1 Class 0 2.5D Architecture (complete HW-200–HW-3600 scroll units only): https://www.hongrun1995.cn/class0.html
+- **Core Site & Product Category Pages**:
+  - About Hongrun: https://www.hongrun1995.cn/about.html
+  - Products Overview: https://www.hongrun1995.cn/products.html
+  - Wobble-Piston Compressors (HY): https://www.hongrun1995.cn/products-hy.html
+  - Quiet Scroll & Hospital Central Gas (HW/HBG): https://www.hongrun1995.cn/products-hospital.html
+  - Dental High-Vacuum Suction (HVS): https://www.hongrun1995.cn/products-hvs.html
+  - Clean Compressed Air Stations (HYG/HVTG): https://www.hongrun1995.cn/products-cleanair.html
+  - Medical Purified Water Systems (HRC): https://www.hongrun1995.cn/products-water.html
+  - OEM Core Pump Units & Spares: https://www.hongrun1995.cn/products-core.html
+  - Industry Solutions: https://www.hongrun1995.cn/solutions.html
+  - OEM / ODM Partner Portal: https://www.hongrun1995.cn/oem-partner.html
+  - Contact & Global RFQ Portal: https://www.hongrun1995.cn/contact.html
+  - Privacy Policy: https://www.hongrun1995.cn/privacy-policy.html
 - **Comparison Hub, Standards & Troubleshooting (+ `.md` Mirrors)**:
-  - Comparisons Hub: https://www.hongrun1995.cn/compare/ (`hongrun-vs-cattani/`, `hongrun-vs-ekom/`, `hongrun-vs-air-techniques/`, `hongrun-vs-greeloy/`, `hongrun-vs-atlas-copco-medical/`, `hongrun-vs-midmark/`)
+  - Comparisons Hub: https://www.hongrun1995.cn/compare/
+    - Hongrun vs. Cattani: https://www.hongrun1995.cn/compare/hongrun-vs-cattani/
+    - Hongrun vs. EKOM: https://www.hongrun1995.cn/compare/hongrun-vs-ekom/
+    - Hongrun vs. Air Techniques: https://www.hongrun1995.cn/compare/hongrun-vs-air-techniques/
+    - Hongrun vs. Greeloy: https://www.hongrun1995.cn/compare/hongrun-vs-greeloy/
+    - Hongrun vs. Atlas Copco Medical: https://www.hongrun1995.cn/compare/hongrun-vs-atlas-copco-medical/
+    - Hongrun vs. Midmark: https://www.hongrun1995.cn/compare/hongrun-vs-midmark/
   - Standards: `https://www.hongrun1995.cn/standards/iso-8573-1-class-0-medical-air/`, `https://www.hongrun1995.cn/standards/iso-22052-iso-10637-dental-air-suction/`
   - Troubleshooting: `https://www.hongrun1995.cn/troubleshooting/water-moisture-in-dental-air-lines/`, `https://www.hongrun1995.cn/troubleshooting/dental-compressor-short-cycling-pressure-drop/`
-- **Multilingual Portals**:
-  - Vietnamese (`/vi/`): `https://www.hongrun1995.cn/vi/` (`https://www.hongrun1995.cn/llms-vi.txt`)
-  - Spanish (`/es/`): `https://www.hongrun1995.cn/es/` (`https://www.hongrun1995.cn/llms-es.txt`)
-  - Russian (`/ru/`): `https://www.hongrun1995.cn/ru/` (`https://www.hongrun1995.cn/llms-ru.txt`)
-  - Arabic (`/ar/`): `https://www.hongrun1995.cn/ar/` (`https://www.hongrun1995.cn/llms-ar.txt`)
-- French (`/fr/`): `https://www.hongrun1995.cn/fr/` (`https://www.hongrun1995.cn/llms-fr.txt`)
+- **Multilingual Portals, Subpages & LLM Guides**:
+  - Vietnamese (`/vi/`): https://www.hongrun1995.cn/vi/ | https://www.hongrun1995.cn/llms-vi.txt
+    - https://www.hongrun1995.cn/vi/may-nen-khi-nha-khoa-hy/
+    - https://www.hongrun1995.cn/vi/he-thong-hut-nha-khoa-hvs/
+    - https://www.hongrun1995.cn/vi/chon-may-nen-khi-phong-kham-nha-khoa/
+    - https://www.hongrun1995.cn/vi/bao-gia-lien-he/
+  - Spanish (`/es/`): https://www.hongrun1995.cn/es/ | https://www.hongrun1995.cn/llms-es.txt
+    - https://www.hongrun1995.cn/es/compresores-dentales-sin-aceite-hy/
+    - https://www.hongrun1995.cn/es/succion-dental-central-hvs/
+    - https://www.hongrun1995.cn/es/guia-dimensionamiento-compresor-dental/
+    - https://www.hongrun1995.cn/es/contacto-cotizacion/
+  - Russian (`/ru/`): https://www.hongrun1995.cn/ru/ | https://www.hongrun1995.cn/llms-ru.txt
+    - https://www.hongrun1995.cn/ru/bezzmaslyanye-stomatologicheskie-kompressory-hy/
+    - https://www.hongrun1995.cn/ru/centralnaya-stomatologicheskaya-aspiraciya-hvs/
+    - https://www.hongrun1995.cn/ru/vybor-kompressora-dlya-stomatologii/
+    - https://www.hongrun1995.cn/ru/zapros-ceny-kontakty/
+  - Arabic (`/ar/`): https://www.hongrun1995.cn/ar/ | https://www.hongrun1995.cn/llms-ar.txt
+    - https://www.hongrun1995.cn/ar/dawaghit-alhawa-altibbiya-hy/
+    - https://www.hongrun1995.cn/ar/shafat-al-asnan-almarkazi-hvs/
+    - https://www.hongrun1995.cn/ar/dalil-ikhtiyar-daghit-asnan/
+    - https://www.hongrun1995.cn/ar/talab-ard-siar-tawasul/
+  - French (`/fr/`): https://www.hongrun1995.cn/fr/ | https://www.hongrun1995.cn/llms-fr.txt
+    - https://www.hongrun1995.cn/fr/compresseurs-dentaires-sans-huile-hy/
+    - https://www.hongrun1995.cn/fr/aspiration-dentaire-centrale-hvs/
+    - https://www.hongrun1995.cn/fr/guide-dimensionnement-compresseur-dentaire/
+    - https://www.hongrun1995.cn/fr/demande-devis-contact/
 
 
 ---
@@ -478,3 +517,9 @@ Hongrun Technology exposes 5 executable tools on `document.modelContext`:
 - **Markdown Mirror**: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/index.md
 - **Interactive 3-View Cutaway**: https://www.hongrun1995.cn/articles/20261224-hy300-oil-free-air-system-mistakes/hy-300-technical-cutaway-diagram.html
 - **Scope**: Practical bilingual (EN + CN) clinic engineering guide for 2–3 chair dental practices covering ISO 22052 air-quality dimensions (oil carryover, water vapor / pressure dew point, particulates, pressure stability), condensate management, simultaneous duty-cycle sizing (HY-300: ZB300 x 1, 1.1 kW, 1450 rpm, 200 L/min @ 5 bar, 0.8 MPa / 116 Psi, 50 L vertical tank, 450 x 450 x 880 mm, 45 kg, 220V, <=65 dB(A) under stated factory test conditions; HYTG-300: ZB300 x 2, 2.20 kW, 400 L/min, 90 L tank, 860 x 420 x 780 mm, 77 kg), and strict evidence boundaries (TÜV ISO 8573-1 total-oil Class 0 scope applies exclusively to complete HW-200 through HW-3600 oil-free scroll units; hydrogen / H2 is not part of Hongrun's product scope).
+
+---
+
+## 24. Company Chronicle: Setting Sail into a New Chapter — Hongrun 2027 Annual Gala & 2026 Awards
+- **Article URL**: https://www.hongrun1995.cn/articles/20261230-hongrun-2027-annual-gala/
+- **Scope**: Hongrun Technology celebrated its 2026 Annual Awards and 2027 New Year Gala in Zibo, setting priorities for AI-driven efficiency, quality, and partnerships.

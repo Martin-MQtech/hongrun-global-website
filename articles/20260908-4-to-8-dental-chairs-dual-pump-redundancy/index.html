@@ -161,7 +161,7 @@
       "name": "Why do 4 to 8 chair dental clinics require dual-pump redundancy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A single compressor represents a single point of failure for a multi-chair practice. The HYTG-300 has two ZB300 heads, 400 L/min total air delivery and a 90L receiver. With one head unavailable, the remaining head provides approximately 200 L/min. That degraded capacity is below the preliminary eight-chair planning load of 280 L/min, so an eight-chair N+1 design requires a larger multi-head system such as HYT-400, whose remaining two heads provide approximately 400 L/min."
+        "text": "A single compressor is a single point of failure for a multi-chair practice. Hongrun HYTG-300 has two ZB300 heads, 400 L/min total air delivery and a 90L receiver. With one head unavailable, the remaining head provides about 200 L/min. That is below the preliminary eight-chair load of 280 L/min, so eight-chair N+1 planning calls for a larger system such as HYT-400, which retains about 400 L/min with one of three heads unavailable."
       }
     },
     {
@@ -169,7 +169,7 @@
       "name": "How does the diversity factor (k) calculate air flow for 4 to 8 dental chairs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For preliminary planning, this guide uses the same transparent assumption as the site calculator: Q = chairs × 50 L/min × k, with k=0.70. This gives 4 chairs = 140 L/min (about 4.9 CFM), 6 chairs = 210 L/min (about 7.4 CFM), and 8 chairs = 280 L/min (about 9.9 CFM). The factor is a project-specific planning assumption, not an NFPA-prescribed value. Final sizing must use measured or manufacturer-rated instrument demand, duty cycle, pressure, pipe losses, dryer/filter losses and the required operating reserve."
+        "text": "This guide uses a transparent preliminary assumption: 50 L/min per chair and k = 0.70. It is not a universal code factor; final sizing must use actual instrument demand, duty cycle, pressure and system losses: · 4 Chairs: Q = 4 × 50 × 0.70 = 140 L/min, about 4.9 CFM. · 6 Chairs: Q = 6 × 50 × 0.70 = 210 L/min, about 7.4 CFM. · 8 Chairs: Q = 8 × 50 × 0.70 = 280 L/min, about 9.9 CFM. HYTG-300 has 400 L/min total but only 200 L/min with one head out; HYT-400 retains about 400 L/min with one head out."
       }
     },
     {
@@ -177,7 +177,7 @@
       "name": "What is the recommended piping diameter and loop configuration for 4 to 8 dental chairs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A closed-loop ring can improve pressure uniformity and provide two feed paths, but it does not guarantee a fixed pressure drop or halve velocity. DN25 is only a preliminary header assumption for this 4–8-chair example. Confirm pipe size using the actual simultaneous flow, internal diameter, length, fittings, allowable velocity and calculated pressure loss; verify terminal pressure under peak and degraded operating conditions."
+        "text": "A closed-loop ring manifold can improve pressure uniformity and provide two feed paths. DN25 is a preliminary example, not a universal minimum. Pipe size and routing must be calculated from actual flow, internal diameter, length, fittings, allowable velocity and pressure loss, then verified at the terminal under peak and degraded operation."
       }
     },
     {
@@ -185,15 +185,15 @@
       "name": "Is a 90L receiver required for the HYTG-300 rather than a 50L tank?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The HYTG-300 uses a 90L receiver; receiver size should be selected from compressor control strategy, actual demand profile, allowable pressure swing and cycling limits. A larger receiver can reduce cycling frequency and pressure fluctuation, but 90L is not universally essential and does not guarantee terminal pressure. Any antibacterial, coating or antimicrobial performance claim requires model-specific evidence; none is assumed here."
+        "text": "HYTG-300 uses a 90L receiver, but 90L is not universally essential. Receiver sizing depends on control strategy, demand profile, allowable pressure swing and cycling limits. A larger receiver can reduce cycling and pressure fluctuation but cannot guarantee terminal pressure. Antibacterial or coating performance requires model-specific evidence and is not assumed here."
       }
     },
     {
       "@type": "Question",
-      "name": "What size air compressor is needed for an 8-chair dental clinic in CFM?",
+      "name": "What size compressor is needed for an 8-chair dental clinic in CFM and HP?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Using this guide's preliminary 50 L/min per-chair baseline and k=0.70, eight chairs require 280 L/min, approximately 9.9 CFM. HYTG-300 provides 400 L/min in normal operation but only about 200 L/min with one head unavailable, so it cannot preserve the full eight-chair planning load in that condition. HYT-400 provides 600 L/min total with three ZB300 heads and a 120L receiver; two remaining heads provide about 400 L/min, above the preliminary 280 L/min load. Final redundancy and equipment selection require project-specific engineering validation."
+        "text": "With the preliminary 50 L/min per-chair baseline and k = 0.70, eight chairs require 280 L/min (about 9.9 CFM). HYTG-300 delivers 400 L/min normally but about 200 L/min with one head out, so it cannot retain the full eight-chair planning load in degraded mode. HYT-400 delivers 600 L/min total with three ZB300 heads and a 120L receiver; two remaining heads provide about 400 L/min. Final selection must validate the project pressure, losses, reserve and operating strategy."
       }
     }
   ]
@@ -765,7 +765,7 @@
         <i class="fa-solid fa-snowflake text-brand-blue text-lg mt-0.5 flex-shrink-0"></i>
         <div>
           <strong class="text-slate-900">Desiccant Drying &amp; Micro-Filtration Loop:</strong>
-          Pair the HYTG-300 with an integrated twin-tower heatless desiccant dryer and 3-stage filtration (5 μm water separator &rarr; 0.01 μm particulate filter &rarr; 0.003 ppm active carbon vapor trap) to support moisture, particulate, and odor control. The HYTG-300 requires its own model-specific total-oil documentation and installed-configuration validation; it is not covered by TÜV certificate AK 50528335 0001. ISO 8573-1 Class 0 addresses total oil only and does not certify sterility or microbial control.
+          Pair the HYTG-300 with an integrated twin-tower heatless desiccant dryer and 3-stage filtration (application-matched particulate &amp; vapor filtration verified per configuration) to support moisture, particulate, and odor control. The HYTG-300 requires its own model-specific total-oil documentation and installed-configuration validation; it is not covered by TÜV certificate AK 50528335 0001. ISO 8573-1 Class 0 addresses total oil only and does not certify sterility or microbial control.
         </div>
       </li>
     </ul>
@@ -1194,7 +1194,7 @@
           <i class="fa-solid fa-snowflake text-brand-blue text-lg mt-0.5 flex-shrink-0"></i>
           <div>
             <strong class="text-slate-900">双塔吸附干燥与三级精密微滤：</strong>
-            HYTG-300 可配置深冷冷干系统、双塔吸附干燥器与 0.01 μm 精密微滤芯，以支持 ≤ -40°C 压力露点等设计目标。其总含油等级须以 HYTG-300 专属测试文件及现场配置验证结果为准，不适用 TÜV Rheinland 证书 AK 50528335 0001。ISO 8573-1 Class 0 仅规定总含油量，不代表无菌或微生物控制。
+            HYTG-300 可配置深冷冷干系统、双塔吸附干燥器与配套精密微滤芯，以支持按项目工况验证的压力露点等设计目标。其总含油等级须以 HYTG-300 专属测试文件及现场配置验证结果为准，不适用 TÜV Rheinland 证书 AK 50528335 0001。ISO 8573-1 Class 0 仅规定总含油量，不代表无菌或微生物控制。
           </div>
         </li>
       </ul>

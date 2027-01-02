@@ -15,3 +15,16 @@ __pycache__/
 20260810-项目执行手册-*.md
 PROJECT_MASTER_MANUAL.md
 OMNICHANNEL_SEO_GEO_AEO_SYNDICATION_SOP.md
+
+# 内部脚本、草稿、审计文档与非公开源数据（严禁随 GitHub Pages 公开部署）
+drafts-hy300-blog/
+/*.py
+scripts/
+assets/data/analytics/
+assets/data/geo_benchmark_prompts.json
+assets/data/catalog_ssot.json
+assets/data/phase2_content_ssot.json
+articles/YOUTUBE_COMMUNITY_CONTENT_MATRIX.md
+assets/docs/*Audit*.md
+assets/docs/*Authority*.md
+assets/docs/*Press_Release*.md

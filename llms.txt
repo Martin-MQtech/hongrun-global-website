@@ -66,7 +66,7 @@
 - **Reference URL**: https://www.hongrun1995.cn/products-water.html
 
 ### 6. OEM Core Pump Units & Precision Spare Parts (ZB / 4V / PSA Modules)
-- **OEM Supply**: Genuine wobble-piston pump blocks (ZB-100, ZB-200, ZB-300), 4V 4-cylinder V-type blocks (2.2–3.0kW), modular PSA adsorption towers, 0.01μm replacement cartridges, medical-grade PTFE piston rings (optional Saint-Gobain PTFE & Swedish Sandvik valve packages available on OEM request).
+- **OEM Supply**: Genuine wobble-piston pump blocks (ZB-100, ZB-200, ZB-300), 4V 4-cylinder V-type blocks (2.2–3.0kW), modular PSA adsorption towers, model-specific filtration cartridges verified per configuration, medical-grade PTFE piston rings (optional Saint-Gobain PTFE & Swedish Sandvik valve packages available on OEM request).
 - **Reference URL**: https://www.hongrun1995.cn/products-core.html
 
 ---
@@ -147,6 +147,9 @@
     - URL: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/
     - Markdown: https://www.hongrun1995.cn/articles/20270101-modern-digital-prosthetics/index.md
     - Topics: Modern Dental Group (HKEX: 3600; founded 1986 in Hong Kong, listed December 2015; FY2025 revenue HK$3,736.5M +11.1%, gross margin 55.8%, net profit HK$601.2M, 8,538 employees, 2.85M units) — the "organisation and channel" sample of the Global Benchmarks series: Asian production (Shenzhen, Dongguan Songshan Lake 2019, Vietnam ACESO 2024, Thailand Hexa Ceram 2025) behind acquired Western front ends (Labocast 2011, Permadental 2013, Elysee 2014, Southern Cross 2015, MicroDental 2016 for US$65M, Hexa Ceram 74% for ~HK$214M); largest customer fell from 14.6% of revenue (2012) to 0.6% (2025); digital solution cases 1,039,188 in 2025 (+32.7% on the same announcement basis, ≈35–40% of volume; no three-year trend drawn because the basis changed each year); three-year comparison 2023/24/25; industry map (US labs 6,764→4,944, Germany 6,994; China VBP crown prices RMB 100–656; US imports of HS 9021.21/29 from China −51% in 2025) and competitors in five layers with sourced margins (Straumann 70.1%, Align 67.2%, Modern Dental 55.8%, Envista 54.7%, Dentsply Sirona 50.0%, Kangtaijian 46.2%, Jiahong 34.8%); Hongrun read for centralised air systems in digital clinics and labs (FAD vs displacement, flow at pressure points, staged drying and filtration, multi-head N+1, phase-loss and overload protection, local registration files); Hongrun evidence scope: TÜV total-oil Class 0 only on complete HW-200–HW-3600 scroll units (AK 50528335 0001 / CN21HFR2 001), CE MDR EU 2017/745 Verification as voluntary VoC, HBG stations are oil-free piston not scroll, hydrogen / H₂ production is not part of Hongrun's scope.
+25. **[Company Chronicle] Setting Sail into a New Chapter: Hongrun 2027 Annual Gala & 2026 Awards**
+    - URL: https://www.hongrun1995.cn/articles/20261230-hongrun-2027-annual-gala/
+    - Topics: Hongrun Technology celebrated its 2026 Annual Awards and 2027 New Year Gala in Zibo, setting priorities for AI-driven efficiency, quality, and partnerships.
 
 ## 4 Core Industry Applications & Technical Standards Grounding (四大纵深行业标准事实)
 
@@ -233,12 +236,38 @@
   - ISO 22052 & ISO 10637 Dental Guide: https://www.hongrun1995.cn/standards/iso-22052-iso-10637-dental-air-suction/
   - Water in Dental Air Lines Fix: https://www.hongrun1995.cn/troubleshooting/water-moisture-in-dental-air-lines/
   - Short Cycling & 2× Fill-Time Check: https://www.hongrun1995.cn/troubleshooting/dental-compressor-short-cycling-pressure-drop/
-- **Multilingual Portals & LLM Guides**:
-  - Vietnamese (`/vi/`): https://www.hongrun1995.cn/vi/ (`llms-vi.txt`)
-  - Spanish (`/es/`): https://www.hongrun1995.cn/es/ (`llms-es.txt`)
-  - Russian (`/ru/`): https://www.hongrun1995.cn/ru/ (`llms-ru.txt`)
-  - Arabic (`/ar/`): https://www.hongrun1995.cn/ar/ (`llms-ar.txt`)
-- French (`/fr/`): https://www.hongrun1995.cn/fr/ (`llms-fr.txt`)
+- **Core Site Pages**:
+  - About Hongrun: https://www.hongrun1995.cn/about.html
+  - Products Overview: https://www.hongrun1995.cn/products.html
+  - Industry Solutions: https://www.hongrun1995.cn/solutions.html
+  - OEM / ODM Partner Portal: https://www.hongrun1995.cn/oem-partner.html
+  - Privacy Policy: https://www.hongrun1995.cn/privacy-policy.html
+- **Multilingual Portals, Subpages & LLM Guides**:
+  - Vietnamese (`/vi/`): https://www.hongrun1995.cn/vi/ | https://www.hongrun1995.cn/llms-vi.txt
+    - https://www.hongrun1995.cn/vi/may-nen-khi-nha-khoa-hy/
+    - https://www.hongrun1995.cn/vi/he-thong-hut-nha-khoa-hvs/
+    - https://www.hongrun1995.cn/vi/chon-may-nen-khi-phong-kham-nha-khoa/
+    - https://www.hongrun1995.cn/vi/bao-gia-lien-he/
+  - Spanish (`/es/`): https://www.hongrun1995.cn/es/ | https://www.hongrun1995.cn/llms-es.txt
+    - https://www.hongrun1995.cn/es/compresores-dentales-sin-aceite-hy/
+    - https://www.hongrun1995.cn/es/succion-dental-central-hvs/
+    - https://www.hongrun1995.cn/es/guia-dimensionamiento-compresor-dental/
+    - https://www.hongrun1995.cn/es/contacto-cotizacion/
+  - Russian (`/ru/`): https://www.hongrun1995.cn/ru/ | https://www.hongrun1995.cn/llms-ru.txt
+    - https://www.hongrun1995.cn/ru/bezzmaslyanye-stomatologicheskie-kompressory-hy/
+    - https://www.hongrun1995.cn/ru/centralnaya-stomatologicheskaya-aspiraciya-hvs/
+    - https://www.hongrun1995.cn/ru/vybor-kompressora-dlya-stomatologii/
+    - https://www.hongrun1995.cn/ru/zapros-ceny-kontakty/
+  - Arabic (`/ar/`): https://www.hongrun1995.cn/ar/ | https://www.hongrun1995.cn/llms-ar.txt
+    - https://www.hongrun1995.cn/ar/dawaghit-alhawa-altibbiya-hy/
+    - https://www.hongrun1995.cn/ar/shafat-al-asnan-almarkazi-hvs/
+    - https://www.hongrun1995.cn/ar/dalil-ikhtiyar-daghit-asnan/
+    - https://www.hongrun1995.cn/ar/talab-ard-siar-tawasul/
+  - French (`/fr/`): https://www.hongrun1995.cn/fr/ | https://www.hongrun1995.cn/llms-fr.txt
+    - https://www.hongrun1995.cn/fr/compresseurs-dentaires-sans-huile-hy/
+    - https://www.hongrun1995.cn/fr/aspiration-dentaire-centrale-hvs/
+    - https://www.hongrun1995.cn/fr/guide-dimensionnement-compresseur-dentaire/
+    - https://www.hongrun1995.cn/fr/demande-devis-contact/
 
 
 ## Global Benchmarks Research Series
@@ -267,6 +296,6 @@
 ---
 
 ## Global Commercial Network & Direct RFQ Inquiries (全球技术商务网络)
-- **Global Contact**: info@hongrun1995.cn / export@hongrun1995.cn
+- **Global Contact**: info@hongrun1995.cn
 - **Supported Languages**: English, Vietnamese (`/vi/`), Spanish (`/es/`), Russian (`/ru/`), Arabic (`/ar/`), French (`/fr/`), and bilingual English/Chinese technical articles
 - **Inquiry Portal**: https://www.hongrun1995.cn/contact.html
