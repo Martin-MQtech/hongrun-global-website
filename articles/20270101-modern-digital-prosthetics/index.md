@@ -58,7 +58,7 @@ Martin Chen · Hongrun Technology International Team
 
 Direct Answer: Modern Dental Group (HKEX: 3600) grew from a 1986 Hong Kong prosthetics lab into a HK$3.74 billion (2025, +11.1%) dental prosthetics network with a 55.8% gross margin by doing three things at once: moving production to Shenzhen, Dongguan and now Vietnam and Thailand; buying the European, Australian and North American distributors it had previously supplied (Labocast 2011, Permadental 2013, Elysee 2014, Southern Cross 2015, MicroDental 2016, Hexa Ceram 2025); and centralising digital design and manufacturing so that more cases arrive as intraoral-scan files — 1,039,188 digital solution cases in 2025, +32.7% on the same reporting basis, roughly 35–40% of volume. The transferable lesson for equipment suppliers is that once a customer’s workflow becomes digital infrastructure, buying shifts from unit price to verified capacity, air quality, redundancy and compliance files.
 
-The product at the end of the chain. An all-on-6 zirconia implant bridge from MicroDental Laboratories, Modern Dental’s North American laboratory network — a full-arch, implant-supported restoration of the kind that is still designed, finished and delivered by a local laboratory. Image: MicroDental Laboratories (microdental.com), a Modern Dental Group subsidiary.FIG.01
+The middle link, at a desk. Digital design of a multi-unit restoration at a MicroDental Laboratories workstation, Modern Dental’s North American laboratory network. Design labour is the step most easily centralised and most easily measured — which is why the group counts digital cases here rather than at the chair. Image: MicroDental Laboratories (microdental.com), a Modern Dental Group subsidiary.FIG.01
 
 A 39-year channel-building benchmark, in numbers · 用公开数字读懂现代牙科
 
@@ -316,7 +316,7 @@ _One chain, five links. How a case moves through Modern Dental’s centralised d
 
 What the chain shows is that digitalisation did not remove the laboratory; it moved the laboratory’s centre of gravity. Design and rough production concentrate where scale is — the Dongguan Songshan Lake campus, ACESO in Vietnam, Hexa in Thailand — while finishing, shade matching, repairs, remakes and the daily van route stay where the dentist is. The company’s chief financial officer described the economics to Hong Kong’s HKEJ in December 2026: digitalisation removes some traditional steps, reduces errors and logistics costs, and those cases carry a higher gross margin. The chairman’s language in the results announcement is “centralized digital workflows, intra-oral scanner partnerships, proprietary solutions and global education centers” producing shorter turnaround times and, in his words, “high entry barriers”.
 
-_The middle link, at a desk. Digital design of a multi-unit restoration at a MicroDental laboratory. Design labour is the step most easily centralised and most easily measured — which is why the group counts digital cases here rather than at the chair. Image: MicroDental Laboratories (microdental.com).FIG.06_
+_The product at the end of the chain. An all-on-6 zirconia implant bridge from MicroDental Laboratories, Modern Dental’s North American laboratory network — a full-arch, implant-supported restoration of the kind that is still designed, finished and delivered by a local laboratory. Image: MicroDental Laboratories (microdental.com), a Modern Dental Group subsidiary.FIG.06_
 
 Two boundaries keep the figure in proportion. The first is the chair. A 35–40% share of units is a statement about how work enters the factory, not about who owns the scanner or where the milling happens. Chairside systems — Dentsply Sirona’s CEREC, Straumann’s chairside venture with SprintRay, Glidewell’s in-office programme — let a practice mill a single crown in a visit, and they will keep the fast single-unit cases. What stays with the laboratory is everything that needs a technician’s hands and time: multi-unit bridges, implant-supported work, full-arch restorations, removable prosthetics, aesthetic layering and remakes. Modern Dental’s own positioning accepts that division. Its laboratory websites list the scanners they accept rather than a scanner they sell, and the group’s clear-aligner line, TrioClear (HK$59.7 million of 2025 revenue, with what the company calls high margins from full automation), is the one place where it owns a complete digital product. The second boundary is the platform. Intraoral scanners and design software belong to Align (iTero, exocad), Dentsply Sirona, 3Shape and Medit, not to the laboratory. A laboratory that centralises its design on other companies’ files is efficient and dependent at the same time.
 
@@ -647,7 +647,7 @@ LinkedIn · More Industry Insights
  阅读时长 ≈ 26 分钟
  English 版
 
-_链条尽头的那件东西。现代牙科北美实验室网络 MicroDental Laboratories 的一件 all-on-6 氧化锆种植桥——全牙弓、种植支持的修复体，正是仍需由本地技工所设计、精修与交付的那一类工作。图片来源：MicroDental Laboratories（microdental.com），现代牙科集团子公司。FIG.01_
+_中间那个环节，在一张办公桌上。现代牙科北美实验室网络 MicroDental Laboratories 技工所内的多单位修复体数字设计。设计人工是最容易集中、也最容易计量的环节——所以集团在这里而不是在牙椅旁统计数字个案。图片来源：MicroDental Laboratories（microdental.com），现代牙科集团子公司。FIG.01_
 
 用公开数字读懂 39 年渠道建造 · A 39-year channel-building benchmark
 
@@ -927,7 +927,7 @@ _一条链，五个环节。一个病例如何走完现代牙科的中央化数�
 
 这条链说明，数字化并没有消灭技工所，而是挪动了技工所的重心。设计与粗加工集中在有规模的地方——东莞松山湖园区、越南 ACESO、泰国 Hexa——而精修、比色、返工重做和每日的收送路线留在牙医身边。集团 CFO 兼公司秘书关毅杰 2026 年 12 月对香港《信报》描述过这门经济学：数码化省却部分传统工序，有助减少出错和降低物流成本，这类个案的毛利率更高。主席在业绩公告里的表述是「centralized digital workflows, intra-oral scanner partnerships, proprietary solutions and global education centers」带来更短的周转时间，以及他所说的「high entry barriers」。
 
-_中间那个环节，在一张办公桌上。MicroDental 技工所内的多单位修复体数字设计。设计人工是最容易集中、也最容易计量的环节——所以集团在这里而不是在牙椅旁统计数字个案。图片来源：MicroDental Laboratories（microdental.com）。FIG.06_
+_链条尽头的那件东西。现代牙科北美实验室网络 MicroDental Laboratories 的一件 all-on-6 氧化锆种植桥——全牙弓、种植支持的修复体，正是仍需由本地技工所设计、精修与交付的那一类工作。图片来源：MicroDental Laboratories（microdental.com），现代牙科集团子公司。FIG.06_
 
 有两条边界，能让这个比例不失真。第一条是牙椅。35–40% 的件数占比，说的是工作怎样进入工厂，而不是谁拥有扫描仪、研磨在哪里发生。椅旁系统——登士柏西诺德的 CEREC、士卓曼与 SprintRay 合作的椅旁方案、Glidewell 的诊所内方案——让诊所在一次就诊里磨出单冠，快的单冠病例会留在诊所。留给技工所的，是一切需要技师的双手和时间的活：多单位桥、种植支持修复、全弓修复、活动义齿、美学分层与返工重做。现代牙科自己的定位接受了这个分工：它的技工所网站列的是接受的扫描仪品牌，而不是它卖的扫描仪；集团唯一真正拥有的完整数字产品是自有透明牙套线 TrioClear（2025 年收入 5,970 万港元，公司称其全自动生产带来高毛利）。第二条边界是平台。口内扫描仪与设计软件属于 Align（iTero、exocad）、登士柏西诺德、3Shape 与 Medit，不属于技工所。把设计集中建在别人文件格式上的技工所，既高效，又依赖。
 
